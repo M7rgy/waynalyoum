@@ -1,0 +1,484 @@
+{
+  "date": "2026-11-29",
+  "posts": [
+    {
+      "post_id": "D32-02",
+      "format": "story",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "12:00",
+      "topic_key": "doha-film-festival-winners",
+      "title_internal": "Doha Film Festival announces winners",
+      "hook": "الدوحة تعلن فائزيها بالأفلام 🎬",
+      "frames": [
+        {
+          "n": 1,
+          "text": "الدوحة، قطر 🎬\nأُعلنت أسماء الفائزين",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "Empty cinema hall with red seats and a glowing projector beam, Doha-inspired modern architecture feel, evening, cinematic, photorealistic, 35mm, warm golden light, pearl white and sunset coral, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "«مهرجان الدوحة للأفلام» أعلن قائمة الفائزين\nأي فيلم تنتظر تشوفه؟\nالقائمة بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Quiz/poll: تفضل أفلام وثائقية ولا روائية؟",
+          "visual_prompt": "Film reel and clapperboard blank on a wooden table, hands out of frame, soft warm light, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sand gold, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "الدوحة، قطر 🎬\n«مهرجان الدوحة للأفلام» أعلن أسماء الفائزين.\nشوفوا القائمة في الرابط بالبايو.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#الخليج",
+        "#قطر",
+        "#وجهات_سياحية"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "Empty cinema hall with red seats and a glowing projector beam, Doha-inspired modern architecture feel, evening, cinematic, photorealistic, 35mm, warm golden light, pearl white and sunset coral, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "cinema hall empty seats",
+        "film projector light beam",
+        "film festival red carpet silhouette"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWGFHUzJ4R3g1aGNSQU45ME1RYVVXOGE2Q25CalRDVllELUlHajNsVDY2MDRsb2tHcVNxcmpYbmtMakd5a3l3aHVYdW5ab3ZzUWdlZGVKLTBlb21OY2x3TENfYm5oOWlPTVlGVC15TUUxT3VEYjFadmVuUnlidVM4MUM0SHRUSFd4c2xzcUhB?oc=5"
+      ]
+    },
+    {
+      "post_id": "D32-03",
+      "format": "carousel",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "14:00",
+      "topic_key": "gulf-air-amsterdam-nonstop",
+      "title_internal": "Gulf Air adds Bahrain–Amsterdam nonstop",
+      "hook": "أمستردام بدون توقف من البحرين؟ ✈️",
+      "slides": [
+        {
+          "n": 1,
+          "headline": "أمستردام بدون توقف من البحرين؟ ✈️",
+          "body": "خبر جديد لمحبي السفر",
+          "visual_prompt": "Passenger jet wing over turquoise sea at golden hour, Bahrain, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "رحلات مباشرة جديدة",
+          "body": "طيران الخليج يضيف رحلات مباشرة بدون توقف بين البحرين وأمستردام.",
+          "visual_prompt": "Airport runway at sunset with an airliner silhouette taking off, Bahrain, cinematic, photorealistic, 35mm, warm golden light, sunset coral and pearl white, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "بدون توقف يعني",
+          "body": "من البحرين لأمستردام مباشرة، بدون محطة بالطريق.",
+          "visual_prompt": "Departure hall large windows facing a plane at dusk, seen from behind as empty seats and suitcases, Bahrain, cinematic, photorealistic, 35mm, warm golden light, pearl white and sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "المواعيد والأسعار؟",
+          "body": "التفاصيل في الرابط بالبايو.",
+          "visual_prompt": "Open passport and boarding pass on a table, hands only, warm light, Bahrain, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "وجهة جديدة بقائمتك",
+          "body": "وين تحط أمستردام في خطط سفرك الجاية؟",
+          "visual_prompt": "Canal-city inspired skyline with narrow brick houses and a bicycle against a railing at golden hour, cinematic, photorealistic, 35mm, warm golden light, sunset coral and palm green, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "احفظ المنشور وشاركه",
+          "body": "شاركه مع ربعك اللي يحب السفر، وتابعنا لكل جديد.",
+          "visual_prompt": "Bahrain skyline at golden hour with a plane crossing the sky, cinematic, photorealistic, 35mm, warm golden light, pearl white and deep sea blue, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "caption_instagram": "أمستردام بدون توقف من البحرين؟ ✈️\nطيران الخليج يضيف رحلات مباشرة بين البحرين وأمستردام.\nوجهة جديدة على خريطة سفراتك.\nالمواعيد والتفاصيل في الرابط بالبايو.\nاحفظ المنشور وشاركه مع ربعك المسافر.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#سياحة_البحرين",
+        "#وجهات_سياحية",
+        "#VisitBahrain"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "Passenger jet wing over turquoise sea at golden hour, Bahrain, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sunset coral, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "airplane wing sunset",
+        "airport runway takeoff dusk",
+        "Amsterdam canal houses golden hour"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLVVibVYwM0E2clhHUjJJMzRicGFLd05QX3dsVFF5bXpsWHJDalVKdVBaQm9JSEFuM2ZLUm5RaEZPQmFScGZNTFJlQ2hPQ3BWS0RjNkEzSExjcWJnZTR6WGZGb29GeXRhUDRqckw0ejBES1VWWTEwejVLODRWSjZhY1poV0FjSVVtMVBwZmswYTlyaVk?oc=5"
+      ]
+    },
+    {
+      "post_id": "D32-04",
+      "format": "carousel",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "16:00",
+      "topic_key": "kuwait-book-fair-49-491k",
+      "title_internal": "Kuwait Book Fair 49th: 491,000 visitors",
+      "hook": "كم زائر دخل معرض الكويت للكتاب؟ 📚",
+      "slides": [
+        {
+          "n": 1,
+          "headline": "كم زائر دخل معرض الكويت للكتاب؟ 📚",
+          "body": "الرقم يستاهل تعرفه",
+          "visual_prompt": "Rows of books on wooden shelves in warm light, Kuwait, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "491 ألف زائر",
+          "body": "سجّلت الدورة 49 من «معرض الكويت الدولي للكتاب» 491 ألف زائر.",
+          "visual_prompt": "Wide exhibition hall with blurred crowd out of focus walking between book stands, warm light, cinematic, photorealistic, 35mm, warm golden light, pearl white and sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "الدورة رقم 49",
+          "body": "تسع وأربعون دورة، وتقليد ثقافي مستمر في الكويت.",
+          "visual_prompt": "Stack of books with an open page, hand turning the page, warm light, cinematic, photorealistic, 35mm, warm golden light, sand gold and palm green, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "رقم له معنى",
+          "body": "491 ألف زائر يقولون إن الكتاب ما زال له جمهور كبير.",
+          "visual_prompt": "Silhouettes from behind of visitors browsing book aisles, soft backlight, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "تحب الكتب؟",
+          "body": "معارض الكتاب في الخليج تستاهل مكان في خطتك الثقافية.",
+          "visual_prompt": "Coffee cup next to an open book on a cafe table at golden hour, hands only, cinematic, photorealistic, 35mm, warm golden light, sand gold and pearl white, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "احفظ وشارك",
+          "body": "شارك المنشور مع ربعك القراء، وتابعنا لأخبار الخليج الحلوة.",
+          "visual_prompt": "Open book with soft sunset light over the Gulf sea in the background, Kuwait, cinematic, photorealistic, 35mm, warm golden light, turquoise water and sand gold, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "caption_instagram": "كم زائر دخل معرض الكويت للكتاب؟ 📚\nالدورة 49 من «معرض الكويت الدولي للكتاب» سجّلت 491 ألف زائر.\nرقم يستاهل التصفيق للثقافة في الكويت.\nاحفظ المنشور وشاركه مع ربعك القراء.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#الكويت",
+        "#الخليج",
+        "#وجهات_سياحية"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "Rows of books on wooden shelves in warm light, Kuwait, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "book fair crowd blurred",
+        "bookshelves warm light",
+        "reading book cafe golden hour"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMikwRBVV95cUxQS0xFN3NIZ3oxTC1XblVZLVhLTlhKVVFYVmU0VTJVLVg3ZkJIdlhURlA0REtQWUpRcFlQamNvNnQ5MTBOMFo5YXRCbVdjckEtRW1ENzVxVUJOS1doZzVSeGZrT0dmajFFVFowRVdUUmtPbXR2cDQ0N0JTZmVsUHVkaGlvcUFhczNhODg1ZlhwVEsyR2lTRjZyYnVXWDN4bW5fWFRHaWtyY1hacGp3dFp4aTRiT2NpRTlScTl5aXd3M05IeWQzbUNEc0xheWVkd0hLZjlTN1d2LXpaZWZXMWFNSzVVbWlkRUYtaUlSN2RwV3BnLWtVS2REMDd4bDhiLUlpSnhLRUhid3NuZ2JJOUF3TmdsYU5NRGNTVm9KOHJicXAwZUoxdEphM3plcXJyS2QyMVc0QWdoeUhBV2liYUstSnlrdEJJNThZOHYtenpjUWZlX25ZcHJhZmZ2a29CRlhiSHdSaHJuXzZDdE9UVVFaamtMQjV0VHZhMTRhUUwtLTJGUGhVbzB4NGpPaVVTaU5BS21yY3pHVW9BaEFkSXV6Mkpxc3JSMGFDN0hnQ3JaN2RwTV9pMFJkc1VtQXBxU1c4NzFRY0tlSlFPZzJwQzk2aGlLUWl2LVBvak8xMGV6UW5JRXo1ejFQMlRMRW9WcjNOajRKbWluRGlhNVRSZzdweWdkMDZkempQbUttUElXcDdERE3SAV5BVV95cUxNYjMtTTQ3VjFMSDNpQzh4X3VCNTczdWpxLXJpWVpfS1hLMkZxdndZRlBtb2hUSHZhZ2RmdzR5VHN3Uk1YZDhCQ1JIQ2EyLWZnNm0zWWtQUzExTFBIUTFB?oc=5",
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kVnhNYUFsYV9YWkMwckh0VnRRREVyUWFETVBIcHpLN19pYUxTcjFPeWV0WFNVZUtOMFZZQ19tbXFLaU1CdDhZaU9BS0R2LVlGeXJhV1VHWFFyUW92WlJMYXBVVFcydGpUY0RxTlNjZkpndEV0a1RxWmJMSFI?oc=5"
+      ]
+    },
+    {
+      "post_id": "D32-05",
+      "format": "story",
+      "region": "bahrain",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "18:00",
+      "topic_key": "nigeria-para-powerlifting-gold-bahrain",
+      "title_internal": "Nigeria's first para powerlifting gold in Bahrain",
+      "hook": "ذهبية تاريخية على أرض البحرين 🥇",
+      "frames": [
+        {
+          "n": 1,
+          "text": "ذهبية تاريخية على أرض البحرين 🥇",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "Gold medal resting on a barbell plate in a sports hall, Bahrain, warm evening light, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "نيجيريا تحقق أول ذهبية لها\nفي رفع القوة البارالمبي\nوكانت في البحرين",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "Hands gripping a barbell, close-up, sports hall with soft golden light, Bahrain, cinematic, photorealistic, 35mm, warm golden light, pearl white and sunset coral, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "البحرين تحتضن الأبطال 💪\nمن رياضي ملهم تعرفه؟",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Question box: من رياضي بارالمبي ملهم عندك؟",
+          "visual_prompt": "Silhouette from behind of an athlete facing a stadium at sunset, Bahrain, cinematic, photorealistic, 35mm, warm golden light, sunset coral and palm green, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "ذهبية تاريخية على أرض البحرين 🥇\nنيجيريا تحقق أول ذهبية لها في رفع القوة البارالمبي، وكانت في البحرين.\nمن رياضي ملهم تعرفه؟",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#إيجابية_البحرين",
+        "#الخليج",
+        "#Bahrain"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "Gold medal resting on a barbell plate in a sports hall, Bahrain, warm evening light, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "barbell close up hands",
+        "gold medal sports hall",
+        "athlete silhouette stadium sunset"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdU9qdWR3UjlTcFAzRTJmNmxDZ2lxV1M5S2RLbWphc0NDbGVPWTlaVVNtMTdJVktnLVFLNUR4Ql9KMWNJb25JakFZTVpkV3U4b2tDWXJzUEFtMExxbU95eEdyNkg0SmxrRlM2MC1CLXhZN3E0aVhrcVdHMmNuYm42SWtVVjVxUU1QZDc5Si01TlBYQVd6NFVTdXFkcw?oc=5"
+      ]
+    },
+    {
+      "post_id": "D32-06",
+      "format": "reel",
+      "region": "bahrain",
+      "post_type": "info",
+      "platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "time_local": "20:30",
+      "topic_key": "firdous-archive-dilmun-exhibition",
+      "title_internal": "Firdous Archive: Dilmun to modern Bahrain",
+      "hook": "من دلمون للحين… في معرض واحد",
+      "script": [
+        {
+          "t": "0-4s",
+          "on_screen": "من دلمون للحين… بمعرض 🏺",
+          "vo": "تدري إن حكاية البحرين من دلمون للحين صارت في معرض؟",
+          "visual": "Slow push-in on textured ancient stone wall at golden hour, warm light, Bahrain heritage feel, no people"
+        },
+        {
+          "t": "4-10s",
+          "on_screen": "معرض «أرشيف فردوس»\nافتتح أبوابه",
+          "vo": "معرض «أرشيف فردوس» افتتح أبوابه.",
+          "visual": "Hands gently opening an old archive folder on a wooden table, soft warm light, no faces"
+        },
+        {
+          "t": "10-17s",
+          "on_screen": "قصة البحرين كاملة\nدلمون | العصر الحديث",
+          "vo": "يحكي قصة البحرين، من دلمون لين وصلنا العصر الحديث.",
+          "visual": "Montage: ancient stone textures dissolving into a clean modern Bahrain skyline at golden hour, turquoise water"
+        },
+        {
+          "t": "17-24s",
+          "on_screen": "رحلة عبر الزمن 🕰️",
+          "vo": "رحلة عبر الزمن تخليك تشوف البحرين بعيون ثانية.",
+          "visual": "Dhow sail silhouette on turquoise sea at sunset, slow pan, no people"
+        },
+        {
+          "t": "24-30s",
+          "on_screen": "المواعيد والموقع\nالتفاصيل في الرابط بالبايو",
+          "vo": "المواعيد والموقع؟ التفاصيل في الرابط بالبايو.",
+          "visual": "Archive photographs spread on a table, hands only, warm golden light, shallow depth of field"
+        },
+        {
+          "t": "30-35s",
+          "on_screen": "احفظ وشارك ربعك 🔖",
+          "vo": "احفظ الفيديو، وشاركه مع ربعك محبي التراث.",
+          "visual": "Pull-back wide shot of heritage stone architecture and modern skyline together at golden hour"
+        }
+      ],
+      "caption_instagram": "من دلمون للحين… في معرض واحد 🏺\nمعرض «أرشيف فردوس» افتتح أبوابه ويحكي قصة البحرين من دلمون إلى العصر الحديث.\nالمواعيد والموقع في الرابط بالبايو.\nاحفظ وشارك ربعك محبي التراث.",
+      "caption_tiktok": "من دلمون للحين… في معرض واحد 🏺 معرض «أرشيف فردوس» يحكي قصة البحرين. التفاصيل بالبايو.",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#تراث_البحرين",
+        "#فعاليات_البحرين",
+        "#VisitBahrain"
+      ],
+      "audio_suggestion": "cinematic ambient oud with soft khaleeji percussion, slow build",
+      "visual_prompts": [
+        "Textured ancient stone wall, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue, no people faces, no text, no logos --ar 9:16",
+        "Dhow sail silhouette on turquoise sea, Bahrain, sunset, cinematic, photorealistic, 35mm, warm golden light, sunset coral and turquoise, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "ancient stone wall golden hour",
+        "old archive photographs hands",
+        "dhow sail sunset",
+        "Bahrain skyline golden hour"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGakJsQ3RiNVhxVTllWHZub2JsRFZkVXUyRUs3aUt5U0w2X081N2YxUllwUFpVNWw5cFBBTTVlUlAxWU03aUZ3WFE3N05yaXJ4TDhOT0FlYzJTYWVKQjg4LURYZ0RPYV83bmRqc2Z0OGE?oc=5"
+      ]
+    },
+    {
+      "post_id": "D32-07",
+      "format": "story",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "21:30",
+      "topic_key": "expo-city-dubai-liveable-city",
+      "title_internal": "Expo City Dubai wins Liveable City award",
+      "hook": "دبي تتوّج بجائزة مدينة صالحة للعيش 🏙️",
+      "frames": [
+        {
+          "n": 1,
+          "text": "دبي، الإمارات 🏙️\nإكسبو سيتي دبي يتوّج",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "Modern Dubai-style futuristic city district with open plazas and greenery at dusk, cinematic, photorealistic, 35mm, warm golden light, pearl white and deep sea blue, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "إكسبو سيتي دبي نال جائزة\nأفضل مبادرة لمدينة صالحة للعيش",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "Wide pedestrian walkway with trees and soft evening lights in a modern city, blurred crowd out of focus, cinematic, photorealistic, 35mm, warm golden light, palm green and sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "شنو تبي في مدينتك المثالية؟\nمساحات خضراء ولا مواصلات؟",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: مساحات خضراء / مواصلات سهلة",
+          "visual_prompt": "Green park beside a modern skyline at sunset, empty bench in foreground, cinematic, photorealistic, 35mm, warm golden light, palm green and sunset coral, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "دبي، الإمارات 🏙️\nإكسبو سيتي دبي توّج بجائزة أفضل مبادرة لمدينة صالحة للعيش.\nشنو تبي في مدينتك المثالية؟",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#الامارات",
+        "#الخليج",
+        "#وجهات_سياحية"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "Modern Dubai-style futuristic city district with open plazas and greenery at dusk, cinematic, photorealistic, 35mm, warm golden light, pearl white and deep sea blue, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "modern city plaza dusk",
+        "green park skyline sunset",
+        "Dubai skyline golden hour"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUUlkVmswWlppbFZCUkV0YW52RFNBMUN2aEZyVm84dVRUNWVfUDdMYUhRblNHT1AwZzRNN29QWk1SNmpBTUl5YXJXdFdjWDdVVk82UnJhSTdUMFdsRmRKSk9KN2VfclQ4NXNyc3lyM0ZERWNzTFpsOTkzTk1SckV3TUVyTGFJSldybjNWOHZ1d2t4VzV3bzRXOU5XOFZSaVBESjBaeXVR?oc=5"
+      ]
+    },
+    {
+      "post_id": "D32-08",
+      "format": "carousel",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "22:30",
+      "topic_key": "icamp-2026-alsalam-injaz",
+      "title_internal": "60+ students join iCamp 2026",
+      "hook": "60+ طالب جامعي في برنامج واحد 🎓",
+      "slides": [
+        {
+          "n": 1,
+          "headline": "60+ طالب جامعي في برنامج واحد 🎓",
+          "body": "شباب البحرين يبنون فرصهم",
+          "visual_prompt": "Modern bright workshop room with laptops and notebooks on a large table, empty chairs, Bahrain, golden hour window light, cinematic, photorealistic, 35mm, warm golden light, pearl white and deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "«آي كامب 2026»",
+          "body": "برنامج يستضيف أكثر من 60 طالباً جامعياً.",
+          "visual_prompt": "Row of notebooks and pens on a conference table, hands writing, Bahrain, warm light, cinematic, photorealistic, 35mm, warm golden light, sand gold and palm green, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "مين المستضيف؟",
+          "body": "بنك السلام يستضيف الطلاب ضمن البرنامج.",
+          "visual_prompt": "Modern Manama office tower exterior at golden hour, glass facade reflecting sunset, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "بالتعاون مع إنجاز البحرين",
+          "body": "البرنامج ينفَّذ بالتعاون مع «إنجاز البحرين».",
+          "visual_prompt": "Hands shaking over a table in a bright meeting room, silhouettes from behind, Bahrain, cinematic, photorealistic, 35mm, warm golden light, pearl white and sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "خبرة من بدري",
+          "body": "طلاب الجامعات يقتربون من عالم الأعمال قبل التخرج.",
+          "visual_prompt": "Group of students silhouettes from behind looking at a city skyline through a large window at sunset, Bahrain, cinematic, photorealistic, 35mm, warm golden light, sunset coral and deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "شارك مع ربعك الجامعي",
+          "body": "التفاصيل في الرابط بالبايو. احفظ المنشور وتابعنا.",
+          "visual_prompt": "Open laptop and coffee on a desk near a window with Bahrain skyline at golden hour, hands only, cinematic, photorealistic, 35mm, warm golden light, sand gold and pearl white, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "caption_instagram": "60+ طالب جامعي في برنامج واحد 🎓\nبنك السلام يستضيف أكثر من 60 طالباً جامعياً ضمن برنامج «آي كامب 2026».\nبالتعاون مع «إنجاز البحرين».\nالتفاصيل في الرابط بالبايو.\nشارك المنشور مع ربعك في الجامعة.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#ريادة_اعمال",
+        "#إيجابية_البحرين",
+        "#Bahrain"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "Modern bright workshop room with laptops and notebooks on a large table, empty chairs, Bahrain, golden hour window light, cinematic, photorealistic, 35mm, warm golden light, pearl white and deep sea blue, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "university students workshop hands",
+        "conference table notebooks",
+        "young professionals silhouette window sunset"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE5IWWhVSkF2S2VXTzJiQ2xCUkJQdzFDLW5tMlRwcTVpUmptblRkNTd3aVFpMjFubkVRaEVENFViSFl6N2I5T2tva3ZESkJYOXNSUWdadHY4OXRfTXdMNGRMd3F3MnhzQWZGOG5pUXc1YnVBQQ?oc=5"
+      ]
+    }
+  ],
+  "day_theme": "تدري إن… heritage & surprising facts (applies to the Bahrain posts)",
+  "held_topics": [
+    {
+      "topic": "Plumb wins, earns DP World Tour Bahrain start",
+      "reason": "unverified names: ['كأس الملك حمد']"
+    }
+  ]
+}

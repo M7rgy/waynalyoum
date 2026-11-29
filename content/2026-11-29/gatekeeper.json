@@ -1,0 +1,416 @@
+[
+  {
+    "id": "d5e52b8c",
+    "decision": "approve",
+    "reason": "Muharraq festival on Pearling Path, dates still TBC; positive event.",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Muharraq Nights festival takes place on the Pearling Path in December 2026 (dates TBC).",
+        "source_url": "https://www.bahrain-confidential.com/bahrain-events-2026-guide/"
+      }
+    ],
+    "event_date": null,
+    "venue": "Pearling Path",
+    "angle": "ليالي المحرق قادمة على طريق اللؤلؤ في ديسمبر، والتواريخ بالبايو قريباً"
+  },
+  {
+    "id": "37cbc127",
+    "decision": "approve",
+    "reason": "Jewellery Arabia 2026 concluded; verifiable Bahrain trade event news.",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Jewellery Arabia 2026 has drawn to a close.",
+        "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeFRNQV9jM2tYRmJZYWhXVF9keE1nVTZHbjY1djNsUmZnOC1jRGdiLWhOM2NDV0s5aDdCR0pUZFNnT1JsU0Fsb2h4ejZwQ0RxMHdfdDRZejZyU3BBZlFOZDJrTGhGX1FLMDdNOW43cEQ1SkQtOUNSZFhDRjZpdS1YV0pXaWZLUQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "معرض جوهرة العرب 2026 اختتم أبوابه، وش اللي شفتوه فيه؟"
+  },
+  {
+    "id": "e7c445c8",
+    "decision": "approve",
+    "reason": "Over 60 university students join iCamp 2026 programme; youth-focused positive news.",
+    "category": "youth",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Alsalam Bank hosts more than 60 university students under the iCamp 2026 programme.",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IWWhVSkF2S2VXTzJiQ2xCUkJQdzFDLW5tMlRwcTVpUmptblRkNTd3aVFpMjFubkVRaEVENFViSFl6N2I5T2tva3ZESkJYOXNSUWdadHY4OXRfTXdMNGRMd3F3MnhzQWZGOG5pUXc1YnVBQQ?oc=5"
+      },
+      {
+        "fact": "The programme is run in cooperation with Injaz Bahrain.",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IWWhVSkF2S2VXTzJiQ2xCUkJQdzFDLW5tMlRwcTVpUmptblRkNTd3aVFpMjFubkVRaEVENFViSFl6N2I5T2tva3ZESkJYOXNSUWdadHY4OXRfTXdMNGRMd3F3MnhzQWZGOG5pUXc1YnVBQQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "60+ طالب جامعي يشاركون في آي كامب 2026، شباب البحرين يصنعون فرصهم"
+  },
+  {
+    "id": "df38735b",
+    "decision": "approve",
+    "reason": "Para powerlifting gold won in Bahrain; sports achievement, positive.",
+    "category": "sport",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Wanogho won Nigeria's first gold medal in para powerlifting in Bahrain.",
+        "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdU9qdWR3UjlTcFAzRTJmNmxDZ2lxV1M5S2RLbWphc0NDbGVPWTlaVVNtMTdJVktnLVFLNUR4Ql9KMWNJb25JakFZTVpkV3U4b2tDWXJzUEFtMExxbU95eEdyNkg0SmxrRlM2MC1CLXhZN3E0aVhrcVdHMmNuYm42SWtVVjVxUU1QZDc5Si01TlBYQVd6NFVTdXFkcw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "البحرين تستضيف بطولات تصنع الأبطال، وذهبية تاريخية لنيجيريا على أرضنا"
+  },
+  {
+    "id": "37a4c55e",
+    "decision": "reject",
+    "reason": "Diplomatic/political statement about Bahrain.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "الأمين العام لمجلس التعاون الخليجي يدين الإساءة إلى البحرين - Alsaudia today",
+        "source_url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPOThJcDBKanhLZlFfTHlOZzdrWk1pMkNfNUxNV1hkSkpBalQ2VjlXU3h3ZF84Sm9jOTVzbVp0WDVubTFpMHFMajBVWlRBa0ZEQjVWQnVRMzJyYnRGQktEWlB2ejQzR21TZnJ4Q3pHV3FoaWJrM2RGNnRfMmdOMGh6LVZ1TGxFamlvU2hoUk5KTzBQdWtLeGxwblBENkRjc25YODI4LXBDUnp0b1dyM2MwVUxuQmhiM0MyMXZJekpGbEtwNGs1cXlOY1FGSEtYWENCZlFRT056bnB5anJoRU9oemtYeC1fNUo1VVp4Y0hSaVNscEIxOHR2NGVEb0k5WDhzaDd1Z2xWQ2Y0S0UyWU9Cazg5N0diY3F0eS05ZGZrYUhQZTNLQkVZT2lCM1ZjdUpBUUlJTl9IclR3aEQ3WlloUmh1Qmg4cmVlZi1JelM4eHZuVk9TbTBUOENrdkFva0dmbFBTbmNwUFBrOXlRYVZoTkx3NXRfVlQyd3pQd3JSUzdsQ0ZWTkF5VUtqUmhMX0tpanNkalpaa2xRVzJVb1FOcF8xZE83ZGVXOHE2dWZyUnV2MVVuSTBXR1lGVmdHc2lLRWVuZTU1cnhtRlA3N2VlUHpzTkdPMEJyQkUxdXVfZTVFeVhzSDBSdDdlWXEwb1lYTEl1NE5n?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "25276cfb",
+    "decision": "reject",
+    "reason": "Political statement on internal affairs and solidarity.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "الإمارات تؤكد تضامنها مع البحرين وترفض التدخل في شؤونها الداخلية - Alsaudia today",
+        "source_url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxPVDYtWUpibWtkS2JHMDFZSjdacXJXOVZnUms3S1ZwdDM1d0dCZ085S2t0eDBiakVTR1VLWlpWNlJDMGhFZmd6T3l1cjlKMDBBVl9Hb3ZVa3o2OVBhRUkzR3JnaDFTWU1lTTdfSmoyQmF5TVQyZUJnX0E5aDdXQldZd0I5MkNfSVpBWmRSaTAyNlQ1dnhPTjhRY19EcFJvUmFTaHdoMjhuRkl1S0NOVzVHaDRwV0xhRjI5Z2xOUXFkc0pPb01jY21UYzdjSkh3bWNDeGMtREZVZWxJZWppQkFLQmZzR3FpaHdKNjc5UTdqTEtBVEJRSUVMaE9uOUhsQVlPMlBCamQ2RklCLTBPNm9XSzl2bThQNTBhZzNWaTBfSmsyZWFVQVNkM3FsRGMyNVlxZE0yWUhwNnFiWUFxS2ZDcEhnSVZPQ25GYVRhZVZQR1pxamJKNHFnb0hrZ2p3bThhSnRpcnlzTlQ5Q3lWSGJQbG5DSFVucm1Oc3VfdS1HUFRiRURlQ1J4cWVkRVUtc2d4cG9pNU4wV3lkVm9RZjVCcHN1Sklsa1Z1bGpoeXBNeFlxejJ4Rm9vRURhSVpjNFI2NjlzQzNadVRheTc4UnA3dWlEX1UtZmR5VFFuTVRqNGhXZ0Y2VU9lbXFFMzJOZDMyYnBFajJmRUxXenZhX0lJbmNNZVV0TjRCUTJ0d2trZV8wT3o3b0E?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "da3d6f3f",
+    "decision": "approve",
+    "reason": "Heritage exhibition opening tracing Bahrain from Dilmun; positive culture news.",
+    "category": "heritage",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "The 'Firdous Archive' exhibition opened, telling Bahrain's story from Dilmun to modern times.",
+        "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGakJsQ3RiNVhxVTllWHZub2JsRFZkVXUyRUs3aUt5U0w2X081N2YxUllwUFpVNWw5cFBBTTVlUlAxWU03aUZ3WFE3N05yaXJ4TDhOT0FlYzJTYWVKQjg4LURYZ0RPYV83bmRqc2Z0OGE?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "من دلمون للحين: معرض أرشيف فردوس يحكي حكاية البحرين، شفتوه؟"
+  },
+  {
+    "id": "dccd8b0a",
+    "decision": "approve",
+    "reason": "Expo City Dubai wins Liveable City Initiative of the Year; positive GCC achievement.",
+    "category": "community",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Expo City Dubai was crowned Liveable City Initiative of the Year.",
+        "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUUlkVmswWlppbFZCUkV0YW52RFNBMUN2aEZyVm84dVRUNWVfUDdMYUhRblNHT1AwZzRNN29QWk1SNmpBTUl5YXJXdFdjWDdVVk82UnJhSTdUMFdsRmRKSk9KN2VfclQ4NXNyc3lyM0ZERWNzTFpsOTkzTk1SckV3TUVyTGFJSldybjNWOHZ1d2t4VzV3bzRXOU5XOFZSaVBESjBaeXVR?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "Expo City Dubai",
+    "angle": "إكسبو سيتي دبي يتوج بجائزة أفضل مبادرة لمدينة صالحة للعيش، المدن الخليجية تتقدم"
+  },
+  {
+    "id": "d956ca3f",
+    "decision": "reject",
+    "reason": "Out of GCC scope; negative penalty story.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "F1 rookie Rafael Câmara penalised! Nico Hülkenberg (Audi) benefits - SPEEDWEEK.com",
+        "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUXdBenlkbDBGREFuZVNpc0ZPX3dubk9FOE5aMzc1VkRUNWJiNk94cWJGb0Qza2x3QWJqa3MtOVYxYzVlX0kxTUxaeUlWWXBNZWw1X3Z1UWxra1FobGFsRG9KeVRobWptNjNpQ1p1TUtWb1dnd1hlQnBoZlFubU9zdm94Qjd1cWVxWHcw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "6517ee5e",
+    "decision": "approve",
+    "reason": "New nonstop Bahrain-Amsterdam route; positive tourism and travel news.",
+    "category": "tourism",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Gulf Air is adding nonstop flights between Bahrain and Amsterdam.",
+        "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLVVibVYwM0E2clhHUjJJMzRicGFLd05QX3dsVFF5bXpsWHJDalVKdVBaQm9JSEFuM2ZLUm5RaEZPQmFScGZNTFJlQ2hPQ3BWS0RjNkEzSExjcWJnZTR6WGZGb29GeXRhUDRqckw0ejBES1VWWTEwejVLODRWSjZhY1poV0FjSVVtMVBwZmswYTlyaVk?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "رحلات مباشرة من البحرين لأمستردام، وجهة جديدة على خريطة ويكندك القادم"
+  },
+  {
+    "id": "1a4a4a83",
+    "decision": "reject",
+    "reason": "Outside scope: US restaurant in Taos",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Toribio’s owners open new restaurant Mi Rancho Grill in Taos - Santa Fe New Mexican",
+        "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZTR1cHZhVHYyWWY1UEZSazM0clY0MzRadmI2d0hScDhIUjNQMGNwR2JtRzRjTWNnMEg3S0xZTV9TWmVWV05aaHZQMmdOWUc0MS12aVZ4blJlcEstQ2RESTNCZnRjLXdXUkpieXV1ZndBcThNdWs3dS1CNDcxVTBKNEZNaXR6RXlMUnIzZ0IwcEotN2pCbUd3UGVmQzNoZmdaUDRwdVZseUdaa185V2sxZFI2VVhONGs0SFkyVVRoNnZfQnZvd0ZaV3VZUmk5RkxRUlQydVhfMnJrT3ZBOWNHMWRKNEpSalV3dHE3OUcwcnRuQQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "3a646012",
+    "decision": "reject",
+    "reason": "Nigerian athletes; no GCC link in text",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "2026 World Para Powerlifting Championships: Nigeria wins another gold, other medals - Blueprint Newspapers",
+        "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdWdSNXJyMWpZUW9XOV9JOHFGMmRjckZaNUlfcDhWZzctbTlMSDV0a2xZc2dKWXB2akpJb201M0J2TWNRTUwzQnI5SmwxSXV0WjZhNmNadWZ2bGs3MjVreDNrM0ZzQnFRNFQxdEwzby1yTjFKVllycHI5cUwyTkFEWHBIUGU1OUhxb05iUnlfMUd4UDUxejFGOU0xZE0wbUJHMS1ESWZ3?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "afa374cd",
+    "decision": "approve",
+    "reason": "Positive Bahrain golf achievement; tournament start in Bahrain",
+    "category": "sport",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Thomas Plumb won the King Hamad Trophy event, earning a DP World Tour start in Bahrain.",
+        "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObVBCMW9UbHRuTHJwaDE4cFJvOHdHeUc4MFl1ZTRFdWdBQllJcWZ0MXJUNmFaRHV1dV96V3M2V2Uxc05sS29JS0NRNmY2dy1oWExWcWxxaldRSkVsZ1pmcDNRSi1TbDVnc1Zmck1nMU9SRHR1OTZmcWRrU3RyRWJ3VERTcE5LQ2lvWTJSb2FkSmdxa3N6QlpDa1BCd1pBLVN2bWE2dWFReml5SFNXc2FBVzRwV2RDdw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "بطل الجولة يكسب فرصة يلعب في البحرين، والتفاصيل بالبايو"
+  },
+  {
+    "id": "2ea53f39",
+    "decision": "reject",
+    "reason": "Nigerian athletes; no GCC link in text",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Wanogho wins debut gold as Nigeria take four medals at World Para Powerlifting Championships - News of Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSERSTVBpaWJ3c29vemsxN0NZczZZcFpkM0p2WFJNVEN0eXFjd2lRQko4SEJsY3JETC1Rb0tEX0hzb1FEMmFOSnJWb2RQWlY0T3E2SHIzZlNvdWJTamZ0Y1ZBNHlhdmtmRWJQQ1V1OE03WWxYNE1pbWdacW9ZYTZXbXpoTWxtOG0tT29Sam9IYlVLNVpCNllkRkYySXQ0SDd3bEFfNWJybVdGYUd1VzdvbC03M2tsOEk2WlhLMVotYXhmOEpPbkVPZ010Y1ZVQQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "7584e986",
+    "decision": "approve",
+    "reason": "Positive Bahrain handball preview; no date given",
+    "category": "sport",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Al Ahli aims to reach its first Gulf handball final since 2013.",
+        "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHhneUtVVGpaTkRsZ01CMGowMmJ3T0ZUOEo0Mzl3dXgyU3BKWS1wbjRCS0RibVhfdENhSmtwTkRHamhzcUFTREFDaTQ1WElYVlp0Q291cHByQ1ZDU1BSa2lFczRJblR0RWdXbkFxRENFb2RxOVRIYjFwb2ZtRnhWSHZEWmNoUW95aHNPZjhXOGNka3pvRk1z?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "نادي الأهلي يحلم بأول نهائي خليجي لكرة اليد منذ 2013"
+  },
+  {
+    "id": "7a65d19f",
+    "decision": "reject",
+    "reason": "Diplomatic statement; political content",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "الإمارات تؤكد تضامنها مع البحرين وتستنكر الإساءات الصادرة من بيروت - صحيفة جدة 24",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zaDd4Vk5DdDVGWXFhTWRkUGU4QTRmVGZPOEFDa00yWFg5YVd4bHpGQ2RpNGxvMzY3YV9MdzcwXzdla0xFRUtSNVEyYndkeDd3b3g5QThvaXRCVEk?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "d468a9cd",
+    "decision": "reject",
+    "reason": "Outside scope: Malaysia SEA Games",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Malaysia open to extra events for SEA Games - The Star",
+        "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRjFVN0lHQlFFWTBJMlJUTVRUZFZJVVNRSlI2dTF4dGZFWjFab01Ldks5MVp1REU1cS1qbFR1WXRyNzlHR0ZJdUR3allqbXhEaTFyS2kzQzFPTmFsa3czX2ZZT1pTcDB3YXNvSEZyeEF3bzhrRHJRREV0Y18tVEh0cGVzWERWb01Dc1RMNF9hd3l3eE9JRE5B?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "92d91afe",
+    "decision": "approve",
+    "reason": "Positive Bahrain cultural festival recap",
+    "category": "art",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "مهرجان البحرين الدولي للموسيقى يختتم نسخته الخامسة والثلاثين.",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOY1M1dDVtX3E2dE12SW1EbXZuM3UxSUppSXV1cVpnSEU1d1JpTmFMRTZMcGI4S1FFTkV0Y25uZGVNeGtmSEloREp0NnpxcFpYbjFiVUN4TzdQWHdfMlE?oc=5"
+      },
+      {
+        "fact": "The festival's 35th edition honours the career of artist Ahmed Al Jamiri.",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOY1M1dDVtX3E2dE12SW1EbXZuM3UxSUppSXV1cVpnSEU1d1JpTmFMRTZMcGI4S1FFTkV0Y25uZGVNeGtmSEloREp0NnpxcFpYbjFiVUN4TzdQWHdfMlE?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "ختام الدورة 35 والاحتفاء بمسيرة أحمد الجميري، التفاصيل بالبايو"
+  },
+  {
+    "id": "07dad95f",
+    "decision": "approve",
+    "reason": "Positive Qatari film festival results",
+    "category": "event",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Doha Film Festival has announced its winners.",
+        "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWGFHUzJ4R3g1aGNSQU45ME1RYVVXOGE2Q25CalRDVllELUlHajNsVDY2MDRsb2tHcVNxcmpYbmtMakd5a3l3aHVYdW5ab3ZzUWdlZGVKLTBlb21OY2x3TENfYm5oOWlPTVlGVC15TUUxT3VEYjFadmVuUnlidVM4MUM0SHRUSFd4c2xzcUhB?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "أسماء الفائزين بمهرجان الدوحة للأفلام، شوفوا القائمة بالبايو"
+  },
+  {
+    "id": "5b085f29",
+    "decision": "approve",
+    "reason": "Positive Kuwaiti book fair attendance milestone",
+    "category": "event",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "The 49th Kuwait Book Fair welcomed 491 thousand visitors.",
+        "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kVnhNYUFsYV9YWkMwckh0VnRRREVyUWFETVBIcHpLN19pYUxTcjFPeWV0WFNVZUtOMFZZQ19tbXFLaU1CdDhZaU9BS0R2LVlGeXJhV1VHWFFyUW92WlJMYXBVVFcydGpUY0RxTlNjZkpndEV0a1RxWmJMSFI?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "491 ألف زائر لمعرض الكويت للكتاب، والويكند جاي"
+  },
+  {
+    "id": "87f199c5",
+    "decision": "approve",
+    "reason": "Positive cultural milestone with verifiable attendance figure",
+    "category": "art",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "49th edition of the Kuwait International Book Fair recorded 491,000 visitors",
+        "source_url": "https://news.google.com/rss/articles/CBMikwRBVV95cUxQS0xFN3NIZ3oxTC1XblVZLVhLTlhKVVFYVmU0VTJVLVg3ZkJIdlhURlA0REtQWUpRcFlQamNvNnQ5MTBOMFo5YXRCbVdjckEtRW1ENzVxVUJOS1doZzVSeGZrT0dmajFFVFowRVdUUmtPbXR2cDQ0N0JTZmVsUHVkaGlvcUFhczNhODg1ZlhwVEsyR2lTRjZyYnVXWDN4bW5fWFRHaWtyY1hacGp3dFp4aTRiT2NpRTlScTl5aXd3M05IeWQzbUNEc0xheWVkd0hLZjlTN1d2LXpaZWZXMWFNSzVVbWlkRUYtaUlSN2RwV3BnLWtVS2REMDd4bDhiLUlpSnhLRUhid3NuZ2JJOUF3TmdsYU5NRGNTVm9KOHJicXAwZUoxdEphM3plcXJyS2QyMVc0QWdoeUhBV2liYUstSnlrdEJJNThZOHYtenpjUWZlX25ZcHJhZmZ2a29CRlhiSHdSaHJuXzZDdE9UVVFaamtMQjV0VHZhMTRhUUwtLTJGUGhVbzB4NGpPaVVTaU5BS21yY3pHVW9BaEFkSXV6Mkpxc3JSMGFDN0hnQ3JaN2RwTV9pMFJkc1VtQXBxU1c4NzFRY0tlSlFPZzJwQzk2aGlLUWl2LVBvak8xMGV6UW5JRXo1ejFQMlRMRW9WcjNOajRKbWluRGlhNVRSZzdweWdkMDZkempQbUttUElXcDdERE3SAV5BVV95cUxNYjMtTTQ3VjFMSDNpQzh4X3VCNTczdWpxLXJpWVpfS1hLMkZxdndZRlBtb2hUSHZhZ2RmdzR5VHN3Uk1YZDhCQ1JIQ2EyLWZnNm0zWWtQUzExTFBIUTFB?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "491 ألف زائر! معرض الكويت للكتاب يكسر الأرقام، فخطط لويكندك الثقافي"
+  },
+  {
+    "id": "fe442d43",
+    "decision": "approve",
+    "reason": "Positive family-focused national celebration events listed",
+    "category": "event",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Family-focused UAE National Day events have been announced",
+        "source_url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPMU5hWUptRjNEdmR6QUZGM09uLXpIdThjZ3dOU3ZibFBuTm5FcW9NNVJjZGtndmxwdkR2TUxiSlVjLXRVNEtKSGk2ZVVHRUJGRjRCQUJsS0dSS2NjS2VWMWUyUE5yQlZ3VE40ZVg0LWxfWG5ya2cwOGxnbFJCSTc2aVNEeXExSGFlTkttZ3VmbENHaWZYa2dqM08zXzlvQ1o1N1ZoaThVcFJuMjJFZ0Y3d3U0dzEwaGJSNmxxdFV3eWVhV0EwVnN4STMyRTlQdVR4ZEFoTHpaTXhkXzlYand5QXhuNlY2VEtjVEFEU2xvZEdjalRDZW1MbWpiZVdBQkRmSjBiMWpockozR3FsYXhSY3JmTDVFblZNWFc1aDZHc3p4UWoyS3VuUi1admdtZHhhYTZ4M2ZLVnpfMnd1NEQ2QlZWRm51T0VfbkdoWGl2VFBKX3lfV28waEtjNWxfVU5rRl9B0gHoAkFVX3lxTE9JajVCb3lZcmFBa3l1TEYyNE10eGxqQTl6ZkRxaG5hQzBtakhrMG5MVjZDM2pyVkVGV3VlS1FjZHJqZm5qV1prcGdZSFBtUTNZTDl3VEk3YmF0eDdvSzBvLXhyeVBaajl5NUFaQ0xIR1hCTlpXc1NoN3hSZVZrejNzM3ZFYXV1T0R1M2dVdms2WGYzWUV4SnJ1Tm9pSHZWQXFnYzZIemF0VDNQVjRrSTFxYnJGQ3BOMWVFNkY0UjBjcFhKdzlGbmVqNnZBeFphaGdXeHpFVDdGejVzVUVmcmFfSktaRExhM014THhSbVF2TmpQWDJRbTVQM0tRbVhKeWhrYy1mWkltT1NaNVZCQ3dqc2F5NzRfMkNpTUcwTzFCQ1BLdzktVG9uMUhacjhKTGdOdkxsSHc4TmhYNkZfOG1IVVNnbk5lZ1RJNDVDMmRLX0FOVjlqRHNJby1vVVEwc2Rwa21yQWRQTA?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "عيالكم يبون يحتفلون؟ فعاليات العيد الوطني الإماراتي للعائلة، التفاصيل بالبايو"
+  },
+  {
+    "id": "b4c01180",
+    "decision": "reject",
+    "reason": "Vague corporate PR, no event or venue",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "\"أعيان للإجارة\" توقع مذكرة تفاهم لتأسيس شركة تنظيم وإدارة فعاليات - Mubasher",
+        "source_url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxQV2VIeC1NZ0p4VWFtbDU5aEVRcWhDVmdyUzJrSG5aaXF6OVdGeExHUnVLc1VmRjZxMTltcDNoVF9PbVlUd2RLaVVKQUJILVBDdmxsQW5CVzVYM0hSNzBsU1Z3bDRZRHh2SmVZQmRCejk4b1gzMkZobzVzaGNDR0ZINWhheHJXMEl5cE9mZC1PVXBsY05rclhiOEpVX2xxajdGeG40Zzd5Q2p3cjR2OEsxNGtfMi1ERkhoa1JDM0ptbE9XLWdwRkdaZnZKU2o4ZDN5Zk9hVUZWWVEwUTRqMTNWal9CMlhpa2hmTEJ0bExmQ3E2cFNQLXFPMllwanJqRHRWTXhkTEVaS01tYTU3ZmhCak1fQWQ2XzZiOFA0ZENJbElkWkFIUElpV0tjMTJXbHk5MmNBdFEwR2o3NmRoeHBFaTFlRXlmLVFrNUhLNjIwZDhnX01lSXhEQ1pEbDhXZFVfUGhGeDdCT0ljeW9WY0t2NTRYc2laQ002aHI1S0xjQ1ZoSkxrV2lZbXpjQ0gycnBPTWt5M0l4ZGxoM20ycEU1UU1RN0Z5U0dfeUJIa1VnYlNJeVFkRjMyQnJqOFlhamtvcnQtd3VhZTMyZHg0N2VUczBUV0xnckstY3lVeDBRREc4MVN5Z0ExUGFVWGkxdThQWHBXeWtJWi16V050Y3Z1RFJDY3Y3OHp3OUpGdGZR?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "b37a8f10",
+    "decision": "approve",
+    "reason": "Positive Oman winter tourism and events preparations",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "North A’Sharqiyah Gears Up for Winter Season with Distinctive Events, Tourism Projects - وكالة الأنباء العمانية (العمانية)",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tVUVCZlJFWnM4ZDFBMDJiaURYWmpYeExpeVl1RWcwRk1LZXl5TmJZU3VRcW01WDV3T3k1MGpzaXpIbWFQU2F6aW1RcEphWUlzSDZ3M01MdTEwVUZrNnhub2FOZw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "d8f6e879",
+    "decision": "approve",
+    "reason": "Positive sport achievement at inaugural tournament",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Kuwait Shooting Sport Club crowns winners at inaugural tournament - Kuwait Times",
+        "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTG5nMWxwU1ZVWDlOX3Njbm1uQi13bnNwSXRTSTJ5UVI1clVUNjM0RkR4WFViOVF1eG9ZamstSWVpdV8zRUlwYVBvQXhNOXVWLWQ0bXozZTNLa2hGOUptUVZkTWJ4VUYtWGR6QlRUQ3luZUVEcGhwX0YxUjZfeWVvaHpmdzNBV3FoMk8tSkFuLWdhLWoxMFVMWlZkTWFBQ01sMHAwMUtpRFhleUNpczFwRdIBtAFBVV95cUxQSFpBaWllbk5LT0d5YTRMNmYyMzZJZHZjZXJmZ2oweXU3WS1kWTN2YUtyMzdkS2lZVGJJNFJWNEVHOVZoYTJ1MmlraUVPVTN6bVR2SW00aE9LOE5LWlpKTVp2aHBSR1RmWGNYTktJcm9xRXBhZmpjZGQ3LWpBWkhaZUhvM3NHTzctSTluNDRld2k4YmFLeElMa1ZFN3pQbk05TU9BWjdKMG8tMnZlYy1xQ3dxbEk?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "2f5c7857",
+    "decision": "approve",
+    "reason": "Positive community celebration of workers across emirates",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "الإمارات تحتفي بالعمال في 40 موقعاً - صحيفة الخليج",
+        "source_url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxPQktPTFF0Njd5Y2xPdE0yOGtDdjR0RjFrTVlpU3VSWllsaXRrXzNrejF5UXUyVWtFVktoUEVLT09USFhZSUxlcXlpb3NSVGlKY1NjTmdvVERMbFFYdXg1TEZqTGhNMk5pMXRCMDhDWUZJV0VFbWRjYlE2cHBNanRORlVRMFQzbzFfb0FGTHFvcS1KZlNOcHg3T3huMjJCdy1ybDBJYXg2aFVvZ3preVItNUl5WGhac1pxZjlRZlpYSlF0T1ZOTTNiMFpPY1E0VjEtMXI4c3NtemJScHN6VHZ3TEM2Z0NfRzhZYkVaMko5UWVsSHRra2hvYjZXWWJwLWI3TmtIUmc0YXlXNEU1WkdHMUdVVGdSakU0WkpaV3RqUG10STQ3Y1RRNlR2UFRVYkpjRy12cnhQQ3JMWEJROUowRkhtTUptWGcyeEVxU2RJZS1QWFJVU25ibEMyRGd4Nmt1Q052VlB1UGl6OUVlMTlmS01RRjlHenlSZURnYWVuYVFuNU1rUjFqck82a2JUTFUwOUFmX0ZvNjU3bThTaVl3UVI1c0p4SGpnQVAxSUpfamZrZkJlNmxRVkx0WDR3dGRUekE?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "e71cc785",
+    "decision": "reject",
+    "reason": "Vague participation PR, no concrete details",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "«تريندز» تختتم مشاركتها في معرض الكويت للكتاب - الإمارات اليوم",
+        "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DOG5Nc1pfZ0oxYnA3ajJOb1JSY1hnYkhRTUE0SUVJWF9rNlduWTdDRXpJVW5zRjNrTG8yRkhjQlY5YUVQMTRyRHZTb2wtWGpOUFh0XzIzbzIzZ1hnYklubF8zc0FVak9lN0Y1NGJ0cVc4TkZGYVc4cVMxbGk?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "245c896e",
+    "decision": "reject",
+    "reason": "Event name truncated, cannot verify or copy exactly",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "كلية العلوم بجامعة الكويت تواصل إعداد الفرق لبطولة الكويت الوط.. - alwatan.kuwait.tt",
+        "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBRGEzMFNuNTdNM0lKcU5STk13VmI1WjJ2ZHRzTm0xT0pvRk9rYUd0eFhkSnhZUWU2STVpQ1A1SXZPWHF4WVlaN0RqWU4zSThpcG9zdmU4ektjaHVHdTJIQ0U5ajU?oc=5"
+      }
+    ]
+  }
+]
