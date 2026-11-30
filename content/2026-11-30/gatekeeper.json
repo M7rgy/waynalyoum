@@ -1,0 +1,407 @@
+[
+  {
+    "id": "d5e52b8c",
+    "decision": "approve",
+    "reason": "Positive festival listing; dates still unconfirmed in source.",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Muharraq Nights festival is planned on the Pearling Path in December 2026; dates to be confirmed.",
+        "source_url": "https://www.bahrain-confidential.com/bahrain-events-2026-guide/"
+      }
+    ],
+    "event_date": null,
+    "venue": "Pearling Path",
+    "angle": "ليالي المحرق على ممر اللؤلؤ، ديسمبر الجاي. التفاصيل بالبايو"
+  },
+  {
+    "id": "061f20ba",
+    "decision": "approve",
+    "reason": "Positive motorsport achievement at Qatar Grand Prix.",
+    "category": "sport",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Andrea Kimi Antonelli won the Qatar Grand Prix in a dramatic race.",
+        "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qdFhhTHFpb0pwdEtNc2M4cVluTF92Y2I0blBXMlFCRGlWLVQ3NnJtU1ZNM1pRNEFvb2x0ajltRXlNRGRMWkdhTHM5eTBxZk9kZ21NRVhfQnVST2NDalNVUFNSaUJZRzl0WlcwYmdxZWdPRjk0SFZiYThNQ3ZNQQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "سباق قطر الكبير يشهد نهاية درامية.. تفاصيل الفوز بالبايو"
+  },
+  {
+    "id": "3655b600",
+    "decision": "reject",
+    "reason": "Official meeting with ambassador; diplomacy and government figures.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "سمو محافظ المحافظة الجنوبية يستقبل السفير الألماني لدى مملكة البحرين - Alayam.com",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10SXRjOTRLMVNIdDF1S0stckpfZFNqNU9sWTc3MGFaeXEzc0k3Sm5lYVh0YjBtcDFLeUFTakJOSnJQQlg1aDh3QjAxd3RwR2tGbnhhQ1BJd1Y3bHNsQVpXN2NTYw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "ee954ce2",
+    "decision": "approve",
+    "reason": "Positive heritage hotel reopening in Dubai, tourism-related.",
+    "category": "tourism",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Al Seef Heritage Hotel Dubai has reopened following its November relaunch.",
+        "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT2RkUVZJUWNNRVQzenFfUTMtTHRwdFBoOEpWaVNzZmtROWk4ZkZyWmhwVThhRllLUmNOb2EzZmFpZl9vMjE2VDJCaDNuazNoZFhic3o4UGlpQTlYRUF5WXRnMU5tWHpDanFWSDAtRnprMjdGbEtDbnhOZk1LRVBWTjY5dnBNQ0lvOURZZ1NKMGpTdWQtSVFLUjFNeklSLVVrYU5lSGdGeUQ2UQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "Al Seef Heritage Hotel, Dubai",
+    "angle": "فندق السيف التراثي في دبي يرجع يفتح أبوابه. التفاصيل بالبايو"
+  },
+  {
+    "id": "5e9b4c89",
+    "decision": "reject",
+    "reason": "Government body platform launch; vague corporate PR.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "DCT Abu Dhabi launches crowdsourcing platform to drive innovation in culture, tourism - Travel & Tourism News Middle East",
+        "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM0lvNXJjQk01N2ktSmZnbzJpYU03U1M1QWVId0xUZXZHaHdpV1VZN3VSeGtpZ3NDOGo2eDRVS25EZU9UR3lwYXNPSFN0ckJlMDJwSHN0T1B6VEs3cE94NEhCc2l0N3dOX1h0S19fY2l2alJRbUI2Qzl5YjgyNlg1WEV5ejUyMHNxYzl2Q3oyd3MxcnYtck5LcDNYVDY5NV8xQWgwVUhvODEzbllaandhYVR2aFFKU1RoWG5RSERqSzhxajhzM1V1RmVONA?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "97509979",
+    "decision": "reject",
+    "reason": "Minister's statement; government figure as subject.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "وزير الداخلية يستقبل ممثلي الإدارات المشاركة في تنظيم معرض الجواهر ويشيد بدوره في تأكيد مكانة البحرين وقدراتها في تنظيم الفعاليات الكبرى - Alayam.com",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWb0ZmX0lwNWJNSWZGRHAzMnV3Wk9hTTRrcGZCRURGYXE0Z0lKbFFZOGFrQjk3ampPLWgxY1JQZEtKV2JGdTZQSXlWTHZwQURrY0RYMmtURE9yekc4SEhlU0dKTQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "b4876b65",
+    "decision": "approve",
+    "reason": "Positive professional conference hosted in Bahrain.",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Bahrain is hosting a veterinary conference focused on animal health.",
+        "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV01kbjVMRWtfR1B5SWdCN1dzbGc2UmNVajlnYV92cUU3M2FMWmhhYkFLVlF2RlVLeU9pb2Z1eHlLZUxFRG9Lb3V3RXFVRWVsWXRmZG5CX0lsc3ZEVk5GZFVjV3dBbExuRmp2dmVZd0NKRWNHYXZrQUVrd2s2V1BMLWx2WGQ0WXNLa1Y0ajY2ak9qeHktWDZtaw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "البحرين تستضيف مؤتمر طب البيطرة.. التفاصيل بالبايو"
+  },
+  {
+    "id": "7ff05f6b",
+    "decision": "reject",
+    "reason": "Minister receiving delegation; government figure as subject.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "وزير الداخلية يستقبل ممثلي الإدارات المشاركة في تنظيم معرض الجواهر العربية - جريدة البلاد",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WS3FvbmR1QkJNYVIwdUhjSUljNmIzVnV3Q1ExTjd1ZERKZngtdzJtSk8wbVRna3dEVFFhcmRmUjk1cWotY2I3UE4yZWlpS0ZiaXlFMk1RdkJQQzYtY2tlOThsbHg2cUNxaGdGQ2w4T3lZdw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "368f6621",
+    "decision": "approve",
+    "reason": "Positive three-day food festival in Dubai.",
+    "category": "food",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Dubai is hosting a three-day chocolate festival.",
+        "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU2lwWldVVkt2MEtFVDBMYlJEZ2VOR2ZVYXVUbGRGVEFNdjVueHlsX0hBWnl5OU1tVmI4UkcxVmZlc1VMQWpNcXNIaEFqWnJXdl9oZVB6b1o5N0RBM0Zlb0V4el8xTzRoOHk2eTVvVmhCTUg2cjZrZ2d1YkNtaVd2RmxkVy1HcFRX?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "مهرجان الشوكولاتة في دبي لمدة ثلاثة أيام. هل بتروح؟ التفاصيل بالبايو"
+  },
+  {
+    "id": "eae3f215",
+    "decision": "approve",
+    "reason": "Positive sport achievement: world record at Bahrain 2026.",
+    "category": "sport",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Mark broke a World Record at Bahrain 2026.",
+        "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWlBnd21HUVl1dWFlMmI2MC1IQU9WY1d3ZFMwSHc3V2lxd2RLc3F1UnBGR2lsSi1aRi1aRkhQRnBNLTBfX3gwNUpzTDZVZlZPYTBhanN1V0U4RlIxUHJtSXlnWU5pUXRPRmh5a1duZDJmZXBMMU0zWFh5bF8yNE12dWtRSmZqREozdVNhYTRPTkxqaktyWFBIQkR5Zw?oc=5"
+      },
+      {
+        "fact": "Nigeria won two gold medals at Bahrain 2026.",
+        "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWlBnd21HUVl1dWFlMmI2MC1IQU9WY1d3ZFMwSHc3V2lxd2RLc3F1UnBGR2lsSi1aRi1aRkhQRnBNLTBfX3gwNUpzTDZVZlZPYTBhanN1V0U4RlIxUHJtSXlnWU5pUXRPRmh5a1duZDJmZXBMMU0zWFh5bF8yNE12dWtRSmZqREozdVNhYTRPTkxqaktyWFBIQkR5Zw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "رقم عالمي جديد في البحرين 2026. شوف التفاصيل بالبايو"
+  },
+  {
+    "id": "162c94b8",
+    "decision": "reject",
+    "reason": "Outside Bahrain and GCC scope (London)",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Breadstall: One of London’s Best Pizza Restaurants is Opening a New Hackney Slice Shop - Time Out Worldwide",
+        "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ2tuWlJWY2JHS3Bqa2I3UWVHUDNNRHdOWEJUV0RUQ0Nack9VOW5aUmw2TWZSa1g0N2VQdWJuMl92SkE4VExZbjlyTTY3WGR0LW4tYXZoWC1KYVpYWTVEQXJmazFvM01HMnRqbExSeXBDQ3ZGR25KUDJwWUd1Yks2S3c1eGdzcG9hMDJYc09PVlMtQ3BD?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "b32e5bee",
+    "decision": "reject",
+    "reason": "Ministerial statement, official as subject",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "خلال افتتاح مؤتمر ومعرض البحرين الثاني للطب البيطري والحيوانات الأليفة 2026 وزير شؤون البلديات والزراعة: تطوير الخدمات البيطرية ركيزة لحماية الصحة العامة وتعزيز الأمن الغذائي - شبكة تواصل الإخبارية",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRX2RyYkpUQ0xsWHYySTlPdzV0UnVjcVgxOVRLNDdzOU93cUlUTHVkUWhNM3FPMWhWanBHZ25lZi12ajFhUHhETnNTMUtzN0ZucVZV?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "eeda9016",
+    "decision": "reject",
+    "reason": "Accident involving injured fan",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Celebs: Harry Styles fan injured after falling from balcony at concert - Gulf Daily News (Bahrain)",
+        "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNekhtTmIwYUR5VDltbzd5am84NG92OHBNc3dpeG45bS0wMEZOVnVwc0Fldy05aFhLZ3JnVkViVWJPME1oOXdKU3hlaktFbVdZbHJVWGZuNHExckE5MjZfNXhpU2NZQmlXVXdSTXBnWjctamJmWDQxbnZJZFN1UFMxNC10SWk3THpyUHV5aDFTcVBJMS03blotakU4UWtyWDlRNDhVcDV1aw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "714f58b0",
+    "decision": "approve",
+    "reason": "Verified positive UAE tech expo news, no date given",
+    "category": "tech",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "GITEX GLOBAL 2026 converges 6,000+ exhibitors in Dubai",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBhUF81N2N5T2NPZ2x0RUV2a0dOckRwYmt6QXc5V0pZSHJmZ0QxUTAwZ0lOSkNzVG5RSjFBaERNTFNIdExBMURaYjNLQ1kwbmlyOTdZ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "٦٬٠٠٠+ عارض في دبي! شنو أكثر شي بيلفت انتباهك في هذا الحدث التقني الكبير؟"
+  },
+  {
+    "id": "7fbb1525",
+    "decision": "approve",
+    "reason": "Bahrain architecture event concluded, positive youth achievement",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "«معماريو الغد» concluded its fourth edition within «سيتي سكيب البحرين 2026»",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ORDNuOWxrUUpXdUFyX0pKV3JLRFdvamMyR29fSHlzYVh2YXZUOENEYVBmQ0U4ZXZzdWQtTUFqYmd2UTl2bUMzWUNlalZ2STdDTk5n?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "مبدعين بحرينيين يحلمون بمدن الغد! تعرف على تفاصيل «معماريو الغد» في التفاصيل بالبايو"
+  },
+  {
+    "id": "70c32193",
+    "decision": "approve",
+    "reason": "Positive Qatar car event results, verifiable achievement",
+    "category": "event",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Qatar Classic Car Contest Honors Twenty Winners",
+        "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGJ0Y000R3hiUDJRX1FIRHVVZW1ROWNuMmh5YmJQUkRfd0I2V1IxVGRRbVhzRm1YOW8yOUpNSk54LWI3VDk5Y1o1YXpuTnVjLUVNcllrdTdtRVJUelBBUEtZT3hPZFpydmhWc01tcEFadXFrem81Y0l2TGozelRFMHVaQkFNcG1DN1VJQWZlWQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "عشرين فايز في مسابقة السيارات الكلاسيكية بقطر! هل تعرف سيارتك المفضلة من بينهم؟"
+  },
+  {
+    "id": "d0f8b61a",
+    "decision": "reject",
+    "reason": "Vague corporate PR, no concrete event details",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Qatar Media Joins Gulf Radio Festival Preparations - Wisevoter",
+        "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOVl0TzZTZS1weTJYaU9GMjdzLWtaVFBrOVFyRkJSZWszVThzTy1wdU12RWxXY3FSYlk3QlRfWlZNMjZCX0pQSV9WWmlSbjZqTDgxUmFldDVOREVqS2Nta0lLSTVhNG5Ldm5WWV9iWmFET2JsTkhPUHd3d2tfWmNiMllQZnNKQ2xFSE1iLTZVc3JCZw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "63fa1438",
+    "decision": "reject",
+    "reason": "Outside GCC scope (Singapore)",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "What the country pavilions at Singapore Fintech Festival reveal - The Fintech Times",
+        "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNzN1Q05wVXhvYUE3Y0pRMUI1dDFXMjNxRlNlNUNDQy1LN1RlaXR6MWJ4ZGJta2IwaGZJcUZkVTBSdWMyNFhpV2ZwcUpDOUIwXzZNV0Q5bklmLWtjMlJZMm9nS0ZleHRSakx1SHl2bVA1aUlYRjJsRWNmZDQ2TVlrLW9GNFpDc2QyUFJjdl9aUnN2QkJJR0g4?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "1c48d768",
+    "decision": "approve",
+    "reason": "Positive Saudi heritage festival news, verifiable and cultural",
+    "category": "heritage",
+    "region": "gcc",
+    "risk": 2,
+    "facts": [
+      {
+        "fact": "Falcon beauty contest concludes at King Abdulaziz Falcon Festival",
+        "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTW5fYzRxRktBNWVWMWRjYUFUVVNKaVJQXzhBanpKVXhBYlFQYmxIMVBEQnh5Nlk3eC1QZC05SmJ3Q2Zramc4UEtaY3dJWE5zRnNGcllpUkExbkM2MlBCSkxCMWtDT25pU3lrVEhhd2tEeHJPNEhtOXFpVUZ4NjFodkxPQVc3NlFnNURyckVFcHJrNEtKRmFMaWxjUk4xNi16eDlZd3c3TlVfb005OEVVWQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "مسابقة الصقور في مهرجان الصقور بالسعودية! تراث أصيل يستاهل الزيارة، التفاصيل بالبايو"
+  },
+  {
+    "id": "a0699477",
+    "decision": "approve",
+    "reason": "Positive Doha film festival news; officials stripped from facts",
+    "category": "art",
+    "region": "gcc",
+    "risk": 2,
+    "facts": [
+      {
+        "fact": "Doha Film Festival and Industry Days this year's edition supports Arab creators",
+        "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb0xvczQwZ2ZBZGdtcU9WNzdtZjVNemFDX3g4RGZFaUNyRDN0UWV6bUJXbVl6RG9lWUl2M0pXQ1paQzRQVkRkVzlmRTM0d0VCbC1IUjIxVGNVc0JOTC1uYTB4bDUzOE5KcVI2bGVYNDAxR1JmMi01aXNQaHdKUDBMRi1Sd1B6TDdUYWZWVUZoRTBMZkc2bkpCQl9hY1RrM3VVenNHSEU3UnRPTXQxOW8tS01nbUdEQXJ1YmVzS3FWaFA2U2hTdUNIWjl1Q2dSZFA4VVNoVmp3?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "مهرجان الدوحة السينمائي يدعم صنّاع الأفلام العرب! شنو الفيلم اللي تتوقع يلمع هالسنة؟"
+  },
+  {
+    "id": "3a10fd5b",
+    "decision": "approve",
+    "reason": "Positive Riyadh tourism listing of winter farms, Saudi Arabia, no red-line topics.",
+    "category": "tourism",
+    "region": "gcc",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Time Out Riyadh lists 6 winter farms in Riyadh worth visiting now.",
+        "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZ3FPU0lRb1FyYTU1VzNEczMxSWM2ZTJUczItY1VReE9wdm1yYW1TYW5oZjRjTVUtd2htbVF6WjVrM2YtTXhYbHJFNGtFN1BiNmRjeDFwUG9NSXdWUkRpVVRWQzFReGc0SVAyWDJLaHFXa3Z6aVl3WWdXSHRkRjJBQ2drdXJEQmVRQ0xfZlluRzZmbVpCQkZkS1Jsa0h4RTNpaTlFRFY0UFFvazFFYWZCUW40T0lnQlc0NlJJQ1ZLamVoYWkzQWpZa2c5SDBNTUtsYmdoZU5Xa2lQV2p2a2JSbE50a28zcGNua3c?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "6 مزارع شتوية في الرياض تستاهل زيارتك هالويكند.. وين بتروح؟"
+  },
+  {
+    "id": "778ff2a9",
+    "decision": "approve",
+    "reason": "Positive UAE public event listing at a named Dubai venue.",
+    "category": "event",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Eid Al Etihad events are taking place at Mercato Mall in Dubai.",
+        "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wTlBCTGNtdzNlVE45VXh6dkJjRl9ncVhDRU9tbU1MNXd6Y3NvdHhvdHRoWTI3djBUclRhNDVyMFpxNDRXc0NHV2hCdm40b1VTZTM4VDhEc2hHT2tZVmJPeU5oQjRQZTA?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "مركز ميركاتو، دبي",
+    "angle": "فعاليات عيد الاتحاد في ميركاتو دبي.. يا هلا بالويكند الوطني، التفاصيل بالبايو"
+  },
+  {
+    "id": "053d2e47",
+    "decision": "reject",
+    "reason": "Official government project inaugurations; government-led, outside brand scope.",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Oman Inaugurates Development Projects Worth RO 2.2 Billion Coinciding with National Day Celebrations - وكالة الأنباء العمانية (العمانية)",
+        "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13eEdBb3dSRTQzbXFSNlNvck5WSUQtRF9ya3dONmROVVZJeEVLMlhUcUpIR0tXZEhCdUs2bHpBQkdUNzlLVmxjRmN0d3lZVGhjUm5UczRLSVZwc2xz?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "b743c505",
+    "decision": "reject",
+    "reason": "Political figures meeting; diplomacy.",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Lukashenko Meets Oman's Sultan on Gulf Tour - Wisevoter",
+        "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOVY0bkJ1dFMzNTFqTVc0czB6MTlmeGxvVnRLd0hGUU1Ra3d3WVN3amxXLWFzSnhuWWtMcUhDZ3hOODU5Yms5bGpER21EQXB1TmF4RlRIcUhVUmNTNnhMSFVhUk1sVm1YVmJmSjAtZ1ZiMDdtUk04VzV3NmNwdVNOekM0NA?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "a2365e99",
+    "decision": "reject",
+    "reason": "Pakistan-focused story; Muscat event incidental, out of scope.",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Pakistan announces biggest-ever snooker talent hunt after Muscat triumph - The Express Tribune",
+        "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbnJTeTZnWDdCOEtoTFgybWlFaW8tOXdVUl9yeHpESTVyQ1NjQUNtMTJZU3BQbTlFa0FtbFZ1dlA5Qjk2WG96WnQzcWlNZllOMW9jVGdteWd4ZWg0cWJuSi11TFZ0MmNiOURCYS1paERvWjFOMk1wV3dnM2JtR1NPclRhc0ZGdG1uWmJGa25fd3NDempKeVVVMXFQVndHTWQ4NnNlWko0QU5EcEkwUUHSAbYBQVVfeXFMTXY0d21iZjJOMmFUaXJyTFB0Qkk1X3hWM0xsRnJ4QVhubERlazFQRUpxWVhSaFlVY2M1cXdZdUlVbThmLXoyNTdOSnBtM1k0RkZiUUU1ME9XcHJnS3BteUhyTkNvS0Fxb2dpbnJPc1p3a0E4ZnlKS09JS1laMVJaMjF6NWhNZkRlMkEzTmJnQ0JwX2RONHMzZkVOa1FOSXFYYUlDc2ZYZE1MTXI4dVlWUFNmWnc5V0E?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "3c4c60b6",
+    "decision": "reject",
+    "reason": "Vague corporate partnership PR with no event or detail.",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "«بوبيان» يوقع شراكة استراتيجية مع Jon الكويت - جريدة الجريدة الكويتية",
+        "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VUjZ6VmplNDJ1MFo2dVJrTTQyUS1WVE12MGdSSk5YQlJVTHVyeGRWZ1YtbHBPTnhnNWd3S1YtMnBCY19nTkp2eXEyOW15d21lelBEc2F30gFWQVVfeXFMT1VSNnpWamU0MnUwWjZ1UmtNNDJRLVZUTXYwZ1JKTlhCUlVMdXJ4ZFZnVi1scE9OeGc1Z3dLVi0ycEJjX2dOSnZ5cTI5bXl3bWV6UERzYXc?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "d499b1c2",
+    "decision": "reject",
+    "reason": "Celebrity and ticket-price focus; no verifiable event details.",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "حفلة تامر عاشور بموسم الرياض 2026.. ما هي أسعار التذكر؟ - الرئيس نيوز",
+        "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9oYVpfQ0ZBNEJMd1N0WF9SR0ZuM0ZfN3dzMHk5Rno0S2lETWpSSVpiN29SaUg3cEcxMUFRd2FodDQwcnRzZW55TXpR?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "3052af90",
+    "decision": "reject",
+    "reason": "Gaza-related content; regional tensions red line.",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Doha Festival Premieres Film on Gaza Healthcare - Wisevoter",
+        "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWFU2dUpHMHFtZXdkRm9sT0t6X1dtLW9ja0doWDVPRlZpWHVBNDVKRUZXM1BYLUZ4QVU2MDZ5RkZSdXM0QzJ5UElTcmwzWHk1bmxtOHFHWFVkeEJDV3ljaHhnNVZ4SDFzdnZxUU5xeEhvQWFGWUpTZWJIVTdMaUsySFlkc2d0Nmlnc2xIbUpZQ285MDBI?oc=5"
+      }
+    ]
+  }
+]
