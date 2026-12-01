@@ -1,0 +1,416 @@
+[
+  {
+    "id": "d5e52b8c",
+    "decision": "approve",
+    "reason": "Festival on Pearling Path, dates to be confirmed, not cancelled",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Muharraq Nights festival on the Pearling Path, December 2026; dates to be confirmed.",
+        "source_url": "https://www.bahrain-confidential.com/bahrain-events-2026-guide/"
+      }
+    ],
+    "event_date": null,
+    "venue": "Pearling Path",
+    "angle": "ليالي المحرق على درب اللؤلؤ هذا ديسمبر، والتفاصيل بالبايو"
+  },
+  {
+    "id": "a3eb64c8",
+    "decision": "approve",
+    "reason": "Positive Bahrain festival launch, fifth edition, no political subject",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "انطلاق النسخة الخامسة من مهرجان ليالي المحرق ضمن موسم أعياد البحرين.",
+        "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmMzJpWGFTTk5teVlCV0lNN0ZuOWdwTmFLcTRvMXJYLWs4T1dxbFEybkU0c3BEOWtyeXA4T2dPaVc4RXdHeWg4eEpjU09ING1KREowNmUxWkxVR2dpcnAyMzNMOVJSaUZvVFp5ZzM3cXNwUUdoTzdVWlNoRTE?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "النسخة الخامسة من ليالي المحرق انطلقت، وين بتكون سهرتك؟"
+  },
+  {
+    "id": "d2a37d71",
+    "decision": "reject",
+    "reason": "Royal figure as subject; patronage-only news",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "سمو الشيخ محمد بن سلمان بن حمد يشهد انطلاق مهرجان ليالي المحرق - Alayam.com",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqSGpFZzI5ZjRFMW5rT21ab1EwSVFmcVVNLWkzRXJsM0RzcC1rTURaNjY0eU94VmNWa21QWG1vd1BnZXo4MzFnTGh3UW9venUxY3FRQUtCRXRMTTFTcjdkdHBWdw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "72b09ce5",
+    "decision": "reject",
+    "reason": "Royal figure as subject; duplicate story",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "سمو الشيخ محمد بن سلمان بن حمد يشهد انطلاق مهرجان ليالي المحرق - جريدة البلاد",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11UjZmWGxnTXA2ZHN3ZGU0a3ViTkJ2cWRXN0ZDM2RWMU5pTXZ0dVRockg2V2xJYWx3UW9XVDFiaXl2cVhLX3VoMnZCWGxxOHdSY0wtVElDcGVWVGo2SlNYdURZalllQ1M5NkpIUlJIb09rQQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "62014baa",
+    "decision": "reject",
+    "reason": "Government entry restrictions; out of scope",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Worldwide: Temporary Ebola-Related Entry Restrictions Introduced - Fragomen",
+        "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ19nMnBtZVRSWjltTERDLTExVWpoeWFzVnB6NERSdVBlUmVLNXN3bk9aenM5QU93cmJLWXBsd3VUMkJSejY4SlRyWlZoaml3YjMwWS1IS0FIVHdZU2pkY25uc3dvb0xlS1lMemZtdXNvTzZFelZZYTJXZFh4UnlBeFZYbTE5NHR2dk1ocnI5R1dBM21oSWFCLWJ4aTRicnJyMGdRTVV0UHUwa21UcE9n?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "8e58da0e",
+    "decision": "approve",
+    "reason": "Positive Kuwaiti sport achievement, Gulf clubs champion welcome",
+    "category": "sport",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Kuwait handball club «يد الكويت» received a warm welcome as Gulf clubs champion.",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fcm5TSUhDSXhYbEQwMUlKbm5mMkk4VEJlenY2cnEtR0lmTXZuTjA0UDBjaUdUV3B4VXZrSy1KampLcndZM2p4RWg1emJGaFIza3ZJ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "يد الكويت بطل أندية الخليج، والاستقبال كان حافل"
+  },
+  {
+    "id": "d7ce3b12",
+    "decision": "approve",
+    "reason": "Positive Bahrain sport achievement, fifth world title",
+    "category": "sport",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Oluwafemiayo wins fifth world title, claiming double gold in Bahrain.",
+        "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOME85WTVva1BPMmdRUWhWSWVLeVUyNy02UUQ0VUk3SFJJaUdLUkw2WERzclBwNXk5UzdfYzRJcVRHa1ZLeHFlVzMyd0pRR1p3RE9lc3BkOGU5R0kwbGpuc1I0TWE0NGpYLVcyMzhKb09oZnF3bUFiOTEtNEtxcDVUN0hNb3Y1ckM1bnUweGdHWi1pS3c?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "خمس بطولات عالمية وذهبيتين في البحرين، هذا هو الإنجاز"
+  },
+  {
+    "id": "87542ecd",
+    "decision": "reject",
+    "reason": "Vague corporate PR award",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Zain honored with 6th consecutive World Finance award for Best Corporate Governance in Kuwait - Kuwait Times",
+        "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPM2VoLWFKZ2tFZEFvSTNJQnRvUm94djVRNlVRcU5fd3RpOWtaX25Jbjh5OXBtbEcwdlFtWWVvcURsd1gtQlhCTnI1QkM2Zkk0TjQ1N2NTOGpWaldTeGtFaHZZa2lFeUhwS0ktVUFval9UbXliUjJTRDNDVzhIMXpSQzNXcjdHX1QtamVoV1pkYUJGcjk1RjJ1OTF3REpWczVLcE5SM19QYmlfNmVNZEpyMXpoZ1ZuT3RWUXhzVVVIWWNIQ3ljcXRoMjFMYmNnOTZyQ2k3UTF0T0bSAdwBQVVfeXFMUHoySHFqdFpwMGVWZnBlMGxTaXFLNVcxUG9NWDRRZ0tibUpmSzZHQk5qQURmVTZDS1loc1lPM0tzdXVnTUZIeEhGSDlBZFJWbEhZZUZiV3B1T1EyUVhNc3ZPWTluc3dIUnBRSmdSVS1VM3Y3RXJqVWRQMW9lLURlU2xkcEt2S0o5QV91T25vRklyZmNwRmhNbm0xaTA4eGp2NWJWS3ozczJ4LTBMYUdzbXk2dzJmNnlFQU50SlRyVWtkT3AtVDdDYUtUam1RbEZfaENPcG9zLUNqX2NERw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "d03bfd1e",
+    "decision": "reject",
+    "reason": "Government official statement on state sports support",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "بشار عبدالله: تتويج نادي الكويت يؤكد نجاح الدعم الحكومي للرياضة الكويتية - الراي",
+        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ieVZIQ3FCX2RQRW1tNWJZQXlYQ3lpVDEtQ3Zhc0k2MDRfazlZQWNMei0ycFE3VURfbFhWNldZd2F2ZGFRN2RwXzU2cUNnci1RbkxJRm5XNFkwUdIBWkFVX3lxTE5ieVZIQ3FCX2RQRW1tNWJZQXlYQ3lpVDEtQ3Zhc0k2MDRfazlZQWNMei0ycFE3VURfbFhWNldZd2F2ZGFRN2RwXzU2cUNnci1RbkxJRm5XNFkwUQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "c09375c7",
+    "decision": "reject",
+    "reason": "Duplicate of approved Bahrain sport story",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Oluwafemilayo Wins 5th World Title With Double Gold In Bahrain - Head Topics",
+        "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNFRqWlJtX3VReTN0cE1fX09qMWFYOUlGM1dLZmYtRDZFX2dTSGhRN0tXM010U1lJMWkwSkNBSllCY3A5bTZVSzBGZ19HSDQ1SnJCNnZlZUYxV3MtVERNWG9YeWtLRWlUdklTTnJEek5kM1pad0pCRTNHamE3ZDJDSFZHSUhNbHB2M3M3NWpRXzItZUZsZDY4SzFR?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "c16ce702",
+    "decision": "approve",
+    "reason": "Positive sport achievement held in Bahrain, verifiable in source",
+    "category": "sport",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Oluwafemilayo wins 5th world title with double gold in Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc2NBcHl3Yzk5WGxEdWdsREhzdTdFSjJpdkJzN21qb2tSTFJVb1ZrSHZ3RDNrdDBSanBfc0lyd0xKcEJtTjlubUViUHNuT1FnbDhkMmJBZDB5RUEyV09vUS1tY092SW5Ca24welRvcHJraF95ZzhRT2JOLXpmME1pTGVSS09feU9nam52OWdn?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "بطل عالمي يحصد لقبه الخامس في البحرين بذهبيتين، وهذي الروح الرياضية تستاهل الفخر"
+  },
+  {
+    "id": "343e8843",
+    "decision": "approve",
+    "reason": "Bahrain national event launch, positive and verifiable from title",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Celebrate Bahrain 2026 has begun",
+        "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc3NaUmZ1TjFicEVJZlNPRjhwb1VGRjNHU0dyb3B0WU1fMzB1bHNQLTlTTUtHZzVpenRWOG5scnlXZnQyVC16Slh4UkZWWlY5QktzOUZ0YTVBejdwWjIzRW9US0JYLTBwN1IyWUFSbGhkaEg3N0Y0TGd5emVEVkh0SW9qVGpaWDdjSUlNbUxsZERWUEE?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "احتفالية Celebrate Bahrain 2026 انطلقت، وش الفعاليات اللي لازم تشوفها؟ التفاصيل بالبايو"
+  },
+  {
+    "id": "27f95e0e",
+    "decision": "approve",
+    "reason": "Bahrain festival in final preparations, positive event coverage",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Final preparations underway for the «وندر فاستفال (وين وبكم 7)» festival",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oMEVRNlFia3dacTQySk1QbkJzd2hxSmJHNmFGWDktY0l0M2otdTc1MGtqZDhlN2pmOUl3R3JYUDBZbmdHUzZSWkxEWjdTY1pFZ1pTWnJORHJocS1RZGdCblBoYmZOVzd2aHMtdFlRQlk5QQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "«وندر فاستفال (وين وبكم 7)» على الأبواب، جهّز نفسك للويكند، التفاصيل بالبايو"
+  },
+  {
+    "id": "0924f1a7",
+    "decision": "approve",
+    "reason": "Heritage recognition, positive cultural news for Bahrain and region",
+    "category": "heritage",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "UNESCO adds the oud to its intangible cultural heritage list",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IT0Q1SzdHdEZQUzRXSFlvcDZzajVDcEhzT01NQ3FnU1ZSVmtyRmtBOWN0a3FodHpEc1lWY3E5cVFveUEzbHBqUVhZZm5NaUVPUWJsLW9sU2x6d1FRRlp2cWh3Zw?oc=5"
+      },
+      {
+        "fact": "The listing was requested by Bahrain and 15 Arab countries",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IT0Q1SzdHdEZQUzRXSFlvcDZzajVDcEhzT01NQ3FnU1ZSVmtyRmtBOWN0a3FodHpEc1lWY3E5cVFveUEzbHBqUVhZZm5NaUVPUWJsLW9sU2x6d1FRRlp2cWh3Zw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "آلة العود تدخل قائمة اليونسكو للتراث غير المادي، صوت أجدادنا يوصل العالم"
+  },
+  {
+    "id": "d6adc47c",
+    "decision": "reject",
+    "reason": "Duplicate of an already-approved athlete story",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Nigerian Oluwafemiayo wins fifth world para powerlifting title in Bahrain - Vanguard News",
+        "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcEZPMkFIRnNKX1h2Mm9lQXZIS2RpQndtZmRJQXNJS2s2YTdHSEJ0c3NnWkk4NlltQ25uM0laMnc3Rm04bmVsYkJGWmM3NkR6Mk1Zc0pfT1NHWk1jRThDakcxM2V3ODdORkJocGo0QV9kOVZFa1VfQWJYZ2lEQ0NDNjZKRExtNHY4X0N5RGRyN0VEaGsySDNVdURJVjNQT3U0YWhUdnRiQVZmdUhYcDh30gG0AUFVX3lxTE5IeHY4QThFbGNZaVZOSy1WSFVjOHlyTGxpS2s2bzVfX1RkNzYydVhLbzltdGF1X0pnaXBVNFJyYUl2c3R0Qlo2YzRFUGtsaktfX21sU0FYbERac1lhYTJFWE1wQ3hiTGZMdWUwU1lNNjd6QXpaS1hFd0U1RU1ETFVLLUZVRFRCOVV1dmtTcl9RWGhTdTVJRWFhUjFialBZaTZOb2IzNmpBTk5nYkpPbzlyZDB0Sg?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "798c41bd",
+    "decision": "reject",
+    "reason": "Celebrity award news without Bahrain event or place",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Celebs: Michael Palin, of 'Monty Python' fame, gets lifetime achievement award - Gulf Daily News (Bahrain)",
+        "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLWNyWUtVQVJDQUlhYndWSy02Q1JaeUp2Nmluak9oazhtbHNqRFYtWWFodEhaZW5YY05memhiblBwa2d4VFd2bV9faVdtYnA3ZGY2QS1IWExNd0JQMDdRSXh3ZkhMbi0wY2JSQ2tLZmJqdHNTVEZVNjl1emJveG5GdEpDb19rWVZhazI3TkxuRFJuSmtkcTZDdmw5ZC1KWFljNzNkbzBucHlvVURSM2Rj?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "6a9ba0ae",
+    "decision": "reject",
+    "reason": "Out of scope: space technology, not Bahrain or GCC",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Scientists to Test Robotic Welding in Space - News of Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVDdQNVVsLXktTEZ6NjREdTNZcW8zenpwbW5rRlpndjRSaWtHNWU5Z1JOS3RlcGRJNmlvdmc3ZTBHQjRxRVQ2ZVlGcTNOaVdWM19pR1FVTy03ZG5sTEJPdk1jWXFJZnkxRnFxN0VKUHkwVUJKa3lSY043dWlVSG0xM29YUUROVHRhQmc?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "1ba5f83c",
+    "decision": "approve",
+    "reason": "Positive Bahrain heritage feature, no red-line content",
+    "category": "heritage",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Feature on Bahraini women as heritage keepers and economic pioneers before oil",
+        "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR0FBX1FfSjNrTG5lNFllbW16YUlhN2JYWTdXOWFUSE9fQlZINnJXbmFERzZuZUlEa2JUbW5QN3lNY0ZmaUxTcnllUXE3NmRhcXFCRlZhZzJpbVlzOXQ2VFF5STNxZjBrNDkySXA0RnoyUzRtalRfMlpYLWJscEZwTmZ0ckZFT3BCQ25LTl90aS16dTFvaE9uZlY5UExWbk5PcVdseVFSamk?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "قبل النفط كانت المرأة البحرينية حارسة للتراث ورايدة اقتصاد، تعرف على قصصهن"
+  },
+  {
+    "id": "366e6889",
+    "decision": "reject",
+    "reason": "Vague corporate sponsorship; no location or event details",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "«الخليج» يدعم 4 فعاليات طلابية جامعية - الراي",
+        "source_url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxOajdlc09Mc09NVURNaTRKcGZvTGM5QjhnMXlncG02ZllITXAtRy1fN1VVWXhNQktmb1ZERjJDWktEQW0xQW9BdkVXVlJsYVRYbFZ3aUZiTTVsOVp2Tl9ocUpYV0wtWjJTR1ZMcHE1cGxsRjQtS1MtdWZHSmZTQVYtT0E3TWRTejBXTWh3QnhrS05GaUlwZFBUZ1Z6b05ldGV5RjJHRGQ4d3VLYWpJQkpYUmZfTkI2djI3Zl9QTDQtbTlkSUdkZEc4WGlQZU1UdXNNYnZ0cXNHY2pkSzBvN0J4ZTMyZVBTYXc5VTNaYkRmZ2JmSmhzZGdMX191ZF9Xem9oUUEtbEwyc2VMekJkbG9ZU2sxTGpGaFQta2xiQlNmdFpxcDVYTDZXcTJ1UjB0U1JhM0QtQl9HZHlTTFJBSmQwclg0V3loVk9Kck1QemwzQ3NXR0tKSjJDTmxvcEc2b1lyTHpaZS1jczhLVVV0WjA2dUFDRTNhc3k0RjNpZmFwT0U5dFNWSVNIazBrc0Voa0tieWpfUjhCZVkxd9IBWkFVX3lxTE10OWlGcjJob2E1MHhaSTk0NUctR0xXNVoyT2VfTUVkWHJfRnJlZXBmdGoyOW5kRmlvaFJ5dzF2ZkV2NnZMbnJOTThrUjVnM09nNnVvVTNDZDFRZw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "3abe883f",
+    "decision": "reject",
+    "reason": "Celebrity-focused coverage, not an event-led story",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "من بينهن مي عمر.. نجمات يقفن على خشبة المسرح للمرة الأولى بموسم الرياض - شبكة تواصل الإخبارية",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81cG9uX0I0SjFvYUZIYUI4QzA2RmJsTXpaYlZILTdyQ2NGbnlyZlg0Qi1JZVVMejlfTHFRSk9Pc19ycngzSWluRUlfSWV4a2t6UlZn?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "e6d25675",
+    "decision": "approve",
+    "reason": "Dubai Shopping Festival 32nd edition programme announced, positive event news",
+    "category": "event",
+    "region": "gcc",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "مهرجان دبي للتسوق أعلن برنامج دورته الـ32 بفعاليات وتجارب متنوعة على مدار 45 يوماً",
+        "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NMjZHWDkxYklvYUNkRmoyX1IwdnFiWHhKU2NmU01WTlhnNGdwd3pDbFdiY09UVFA5RERKT2JtMWRsUUdlUUUxdVRibEY2WjBOV190MVNlX1BoemlYNHNqQS1ncU1jZw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "٤٥ يوم من التسوق والتجارب في دبي؟ جهّز خطة الويكند من هذي الحين"
+  },
+  {
+    "id": "2f24dc31",
+    "decision": "approve",
+    "reason": "Doha Film Festival industry days with international filmmakers, positive culture news",
+    "category": "art",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Doha Film Festival Industry Days featured director James Gray, actor Nandita Das and director Ameer Fakher Eldin",
+        "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNUZxSnNjenBNbHdGRUNsdEpWVDFCdlRRMGo0bmdIQi1jSHV5b2dpRVZmZGJuV2pHYUpBcnVuZnFnS1VJaWY1VF9ybk9uWUF5c2ZEN2RkT0otRGJtNU10ell2NHI1SlZiUzdWY3VFUjFwZGJuNjRlZUNjYmlSRk1OS1lNUG0tZE9vSnBpRWt1Tk9nQ0EzdUFVWE1wVjVCNlJVYnZGUVdFVjM5VnZqOGJONnFJVGlXWlNyMkRfMkxSMnJrSU8yeDU3VlBKUkJsSzVqcWdGaEFn?oc=5"
+      },
+      {
+        "fact": "Paper Tiger, starring Scarlett Johansson and Adam Driver, was featured at the festival's industry days",
+        "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNUZxSnNjenBNbHdGRUNsdEpWVDFCdlRRMGo0bmdIQi1jSHV5b2dpRVZmZGJuV2pHYUpBcnVuZnFnS1VJaWY1VF9ybk9uWUF5c2ZEN2RkT0otRGJtNU10ell2NHI1SlZiUzdWY3VFUjFwZGJuNjRlZUNjYmlSRk1OS1lNUG0tZE9vSnBpRWt1Tk9nQ0EzdUFVWE1wVjVCNlJVYnZGUVdFVjM5VnZqOGJONnFJVGlXWlNyMkRfMkxSMnJrSU8yeDU3VlBKUkJsSzVqcWdGaEFn?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "Doha Film Institute",
+    "angle": "نجوم عالميين في الدوحة؟ تابع كواليس مهرجان الدوحة السينمائي"
+  },
+  {
+    "id": "c0c384d2",
+    "decision": "approve",
+    "reason": "Dubai Union Day 55th celebrations across six cultural and heritage sites",
+    "category": "community",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "فعاليات احتفاءً بعيد الاتحاد الـ55 في 6 مواقع ثقافية وتراثية في دبي",
+        "source_url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQSmVTdmVnT1VGZGZscVNVM3B2bFN1N0dTSnVWQkxOUlQzQWNZZ0YxYndONDlGQlJybzZtblZjOWdzRF9kaC1GSHpKWkNWZnhRODZlVjI5bWFIcjJKTzNXR0dDb0pScmhFU2ZBOVBFVzN3RmRlLXpFRTl3R3pFN2JSZ05PYWZiUENMTUQyNDF6SXFzd2dua1JJYVFiTzlGQXM2djUzOHlPaE5INHd3aTVJY0RCN0NJaXlpZlBHOHBrTWg4NXZyS0lSS3RLU1VSeHVUTEc5dnV5VDJZN1lTYm5YTXdrb1YwaERieXQ2clIyWTlFb0oyMGNqM3RDQS1EY193dll0c192cjdSM2pxUWNmNy1QU1o5YmtaYnFaWGVqRkUyd2J4cWpwXzAzVUhhYXRQZGNBTjhlT0VGWVBBZzQ1RDZ3ZVEwVlhnVUNvRVNDRDM3ZnViUUNHS2FlX1hBWTJWNE5uZWtvSUQ2ajBCR2kyVW53RWdsdHlwTlJFSnNsX2NUMlk?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "عيد الاتحاد الـ55 بفعاليات في 6 مواقع تراثية، وين تبدأ جولتك؟"
+  },
+  {
+    "id": "4f1f6472",
+    "decision": "approve",
+    "reason": "Riyadh Season theatre production with Mohamed Imam, positive arts event",
+    "category": "art",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "محمد إمام يخوض أولى تجاربه المسرحية بمسرحية برنس العالم في موسم الرياض",
+        "source_url": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxPendERkFRSElaREFTRTBrWXVCdk5aSWlnQkZ6U2RxcGZoRDA5b2U4YWI5N1RmVXlyZFF4dzEySWtCTmhGeTE0M1B6azVKTGN6aS1INXBQWGlUbUxLV1RFb2ZFSDkyYUlXSUZHcFBPbzRwT2k1MTNZVlpTdVNhWllNUGdISEl3TTFDeURMQU84YzBxdGdVZXVJSGdyZWk4Q0p0RFRrZzNvQUdsSXN0VDBYZWZhWUR5WDZGS2dTcnh1elBGU3dONzFpUWo2cEd0a0hPQzg0Z202bFdvLXc3bzY0UThmdHQ3eURvUF9jSnROanRZT3l3dXI1azJ2czhXU0QwdlZ2UXpEaHZab3ZaV2ZnMXBxQTc5OXYxX29JUnluREVINE1QNnpNSUdXQi1vWm45LV92ZnE3WHNoOFExM1dKbU5XUERLV1BTUDFpY0IyZkthMkF4cllzd0FUSUhwN3BaZ2VQZzlCZktVNDllTkJLRGg5VC1RYzdrU1VYa1BZazhCaHFEMTVXZXZna0ZBUzhZcGtvTllKbHlBckpUX1dxX3IyLVh5NE9jSXAzYmJMeHN3bVB5cHEtOU5ob3lLWnVVLWMwWUgtN2hWSTJGMUozVmxubi1Xak16SVYzR2VsbktyZUFiMFdxUjRUQnowMlJnaFR6a3NrNUJldF81dEFvMmJueFhlUzMyUGxkMjFuSU15SGZsb3RWRkxyNTVXWXI1bkF1dkF0R1RWa2M2M040NEhGeUNZTXFPQjhobmNUVnpmM2s?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "أول مسرحية في حياة محمد إمام، وين؟ موسم الرياض، التفاصيل بالبايو"
+  },
+  {
+    "id": "6a3e99ff",
+    "decision": "reject",
+    "reason": "Duplicate of an already-covered Riyadh Season theatre story",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "محمد إمام يخوض أولى تجاربه المسرحية بـ«برنس العالم» في موسم الرياض.. تعرف على التفاصيل - صدى البلد",
+        "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5XSjRrek00ZHpueGtraWFTV3BSa0lENUl4YWFBODIwSDFfOEdnUnNjd0hEZFM2VmZVVUVjb1BYUEhERUItVUUw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "2c0bc4d2",
+    "decision": "approve",
+    "reason": "Assala upcoming performances in Riyadh and Doha, positive entertainment event",
+    "category": "art",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "أصالة تستعد للغناء في الرياض والدوحة",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tdTNuZ0JJcFFlWnN4SGxDc0VRd3ZGYkZ0NmFpMldPQllCSFFmMjZUaGlTZVhzcGlzbVBIOE1ZTEVSWmhjblNLel9iNGd2Zk1xZTdz?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "حفلات في الرياض والدوحة؟ احفظ الخبر وتابع التفاصيل بالبايو"
+  },
+  {
+    "id": "ba30a9e4",
+    "decision": "reject",
+    "reason": "Duplicate of an already-covered Riyadh Season theatre story",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "بينهم محمد إمام.. نجوم يقفون على خشبة المسرح لأول مرة في موسم الرياض - المصري اليوم",
+        "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Gd2RaQmpaOGFFRUNNRkFhanBHQ19oaHp2NFRIdjFWU3dsZTN6X0tYb0xrSldNNDl4d19kS1dsUzU5d1VZdzNtOWNibDFNZkdLeEpiVUowWGRnQlJtaTJz?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "fbd53a21",
+    "decision": "reject",
+    "reason": "Congestion framing is ambiguous; not clearly positive news",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "مطار دبي الأول عالمياً في الازدحام 2026 - صحيفة الخليج",
+        "source_url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxQWFJjWFpWd1E0M0ZaY2M0WFhPclMyWjdtN01Sd0dES0dBcURacWFyZ0hvSzVDVmJFOGw2QU81R1pHWUtwR0NUMy1Ybi1TX3QwUDhCSk0tM1VBU1BzMGNtSFNpeVlPN0FveHo1Q0VLTUI0QVpMdjZxSUNuY0ZrV3p5UFhRNWVMekF5ajNsd21IUGJzVXpkV0VsR1JicTI5clZITzkwbEtXZnU4MEVCa0ppMzRxaWZHTWl5TVVTTVBEZXNBdHBrUkFCUWJ2SVR2VElzTUV1OGZ6VkFjV0RMYktqUWpDWkhkUWpUa05Lc0Y0MmlTZjFqWlhBcElILTA2LUs3eTM1WEE2ZHRZZk5FRFloR0RIZ09MWktnLTIydXFWMUpVMmdFWUZWLVBHeGp4RmxrSzA2M08xeVo4a2FBbEtvaUdjZEhxVVRfTUpJRjh2SFFUZU9NTlJOQjh1dGRrbDFiMXJJcUtqODNielpkdHdPS1RpN3JaeC11eDZhRGlHbHAxaTREUTZaWGRmdHZZMVd3WnRfVTRMRk5EejZrbWVLR09fczd5N1J4QjZJR3VyQ2lCekNTQV9QSm1PNFBIOUxXZ3ZDVzFn?oc=5"
+      }
+    ]
+  }
+]
