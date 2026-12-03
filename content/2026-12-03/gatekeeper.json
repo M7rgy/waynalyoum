@@ -1,0 +1,427 @@
+[
+  {
+    "id": "d5e52b8c",
+    "decision": "approve",
+    "reason": "Bahrain festival with confirmed name and location; dates still TBC",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Muharraq Nights festival takes place on the Pearling Path; December 2026 dates are still to be confirmed.",
+        "source_url": "https://www.bahrain-confidential.com/bahrain-events-2026-guide/"
+      }
+    ],
+    "event_date": null,
+    "venue": "Pearling Path",
+    "angle": "ليالي المحرق على درب اللؤلؤ... الموعد قريب، والتفاصيل بالبايو"
+  },
+  {
+    "id": "35000f1a",
+    "decision": "approve",
+    "reason": "Positive sporting achievement hosted in Bahrain; no political content",
+    "category": "sport",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Nigeria won 23 medals at the World Para Powerlifting Championships held in Bahrain.",
+        "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaVM3dnJLZ2o0S09BUnk4X3k2Y1hSWXZILW1CUzByMHhWcWZKdlIxZ0ZrTC02TE5IR295a0xUck1MeWdlZlF4WkVuMllrODhhQndzakFHZHJVQ2ZLS2RpYXd3V0F5S3M1QmFiQWtFYnI4eWRwUlVWbUVnNkY3WWFCZmdYYTNDWTRKSlFLdjgxcVBzc25KMjlXbm9WYVRpSzNHNXlXV213?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "بطولة عالمية في البحرين وأبطال يحصدون 23 ميدالية... البحرين أرض الإنجاز"
+  },
+  {
+    "id": "66204ba6",
+    "decision": "approve",
+    "reason": "Positive arts festival news with record ticket demand; Bahrain-hosted",
+    "category": "art",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "مهرجان بي إن بي باريبا البحرين للجاز celebrates its 10th edition amid record ticket demand before the closing concert.",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85NzRlQVMzUE9LMjBlUkxjQjRpdFBUeXVFZDJSUVdmZ0ZqM2xpeUlMQ05aZHk1TktuOTNhSVo2Z1hGaVp5RkRGa2FGMnlpYVFqeEx0VUxIZV9Qd0Vsbmc?oc=5"
+      },
+      {
+        "fact": "The jazz festival is part of the Bahrain Eids season (أعياد البحرين).",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85NzRlQVMzUE9LMjBlUkxjQjRpdFBUeXVFZDJSUVdmZ0ZqM2xpeUlMQ05aZHk1TktuOTNhSVo2Z1hGaVp5RkRGa2FGMnlpYVFqeEx0VUxIZV9Qd0Vsbmc?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "الجاز بالبحرين والتذاكر تخلص... الدورة العاشرة تستاهل الحضور"
+  },
+  {
+    "id": "292cde2e",
+    "decision": "approve",
+    "reason": "Positive heritage festival in Qatar; opening date confirmed by source",
+    "category": "heritage",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "The 16th edition of the Katara Traditional Dhow Festival opens Thursday.",
+        "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMkR4WlhxMXgtSXVsbllpVWVYUzZLVGJUcjhHX1Mxb0NOWjlKWWVOUkx6U3I2UVlXcEpEQ1d6a2J1RzBCRHFTRDZaZzFIcmVDb3Jzekc0LXBsVHNSSmVGNUN2cXd3UFVLblVQN3RxM2NuTHdWUWp4Nl9lZmozcjJXZHFxM3I1QW5obzNDSjJaUE5Mc1ZncjlFVU5ZWnFZRTc0cTFlNzNiWU0wdHpqenZLZVdBajJvYjBSRXYyeGFfWUdnMk5ERmdlaWhtNHNJQ0ItSGc?oc=5"
+      }
+    ],
+    "event_date": "2026-12-03",
+    "venue": "Katara",
+    "angle": "مهرجان البوم التقليدي يفتح أبوابه اليوم... سفن الخشب ترجع للواجهة"
+  },
+  {
+    "id": "b92d607d",
+    "decision": "reject",
+    "reason": "Hull City English football; no Bahrain or GCC link",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Ajayi Wins Hull City Player Of The Month Award - New National Star",
+        "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTXAzMVlIWDVERG5kMGlMUzllc3M0STJ2M2plWldoSzc0Y2lRYWgtTzlSU1drYVpDTU16aGJOMENwN0g5TU9nNnZISDNSeXJRYlUwUHd0TGlEemVoNk5OSUlZazBuckM2SnNBNm5wSHJyTDJMVk5BdmpkektUbGNhSA?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "7b5035b1",
+    "decision": "reject",
+    "reason": "Crown Prince and Prime Minister statement; government figure subject",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "ولي العهد رئيس الوزراء: إبراز التجارب الرائدة في مجالات تمكين المرأة - Alayam.com",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qb2pGaXk4QjVmTUtvZkNwOTJ2bTlmb0kxQU1kYXA1cjRqSUZJYV9TWFM5QkxrYXE3UlZlSHZITWY3Rl9BNi1nMlNqU3lSYWFKNFhQOW93cDdxZHJjRmRpalVHZw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "895e5fa3",
+    "decision": "reject",
+    "reason": "Government announcement with no named partners; vague",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "«السياحة» تعلن عن الشركاء الاستراتيجيين لـ «أعياد البحرين» - Alayam.com",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tc1htbWlKLUhzS0k5WDFyRXJZX2RZMUh6ZDZadXJtbklIbzNfYUZmRm5UdlRaOVF5TGNxREhOMXg3ZTdYTG4yU1RiQXNQcEh5SHJ6SlVpWTFtTmlrSlBlUVhpRQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "8dce3ff9",
+    "decision": "reject",
+    "reason": "Vague initiative piece; no concrete event or achievement",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "«بحريننا»... من المبادرة إلى العمل المؤسسي - Alayam.com",
+        "source_url": "https://news.google.com/rss/articles/CBMihANBVV95cUxNVXZrd2poVVc2aXE5VldtOFp3R1VsRHVid25kOVhKWEE2bmFaZFU1N3BTWmxCNlBMWVYzUjJ5cFZGcVIyUjRzemNSX3Ryanh5eUhmQ21GODBrWjZGNTkzZTNzTWxDY3J5blhDSW9NZmNVSWk0eXcxWlZReEdsT3RIUGxOREVURkp6YWpuM1pva2tnS1FaTW85YlNaaFpwSGR1TlpNdFl0UU1SMkplYmpDaHkxVmVzVDhmUWoxVDNqMEliQnRtcDE5RnFJZmZZeFV3N1N4bXY3UHZyYXdaN3YxM2Z1LWRfbFQ1bVVfN1BERTNoRm1QOVFqWXVMeWQ1UWdSdXc4R3V0SHdOMjVmOVNMV0Uwa1N2bEVtZmJtRmJ1QWRpa1JkbHJ2VVRsMVdTRU4yWE1QZ1ZlT0JsREdoTi01RHBwRXZYUWlYN3hhdEU3UnFUWkhTVVhaa3NGTURKVHVGeEljazBZcmw2WTNHc3h0MVBZaFVnNWtobWRDdE5tOTYyTzJm?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "67028d3c",
+    "decision": "reject",
+    "reason": "Corporate observance with no event details",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Bahrain Business: Bapco marks Bahraini Women’s Day - Gulf Daily News (Bahrain)",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VVWR1ZkZvZk9RcGxBajdsRzl0U2x1ZjZReU4wS01zOWNXQkgyaDFha1ROTEpCV1FCamJfRlBhVEZaTGFhQTYzRE1jOHpyQXd4TEs0?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "6ae80ba9",
+    "decision": "reject",
+    "reason": "Appointment of a named individual to an international motorsport body; not a place or event",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Bahrain’s Fayez Ramzy Elected FIA Circuits Commission Vice-President - News of Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONUNxSWt5anV3dzRSTU9vUnRSQWFvLW9FSldYb0dYWGVOT09tU19WbFotX1lrZnZna3ZnalVkMndBYXpBNnpTQmZxaVZ0LUE1S0p5cmYtLVZJbDczVTlTOXNPSE9HeDJlUTMxTkZHaHo0RFkxcHpST1RrZF9NaHY3WjJ1NjlTbmo3MzZmajhFWkxuT0xNV2hTYm1XX0dIbWJZbENZUkJRTU5aZV95?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "c0a96626",
+    "decision": "approve",
+    "reason": "Positive heritage news: oud listed as UNESCO intangible heritage with Arab partners.",
+    "category": "heritage",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Bahrain joins 16 Arab countries in UNESCO listing of oud as intangible cultural heritage.",
+        "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSTlqTUVVWTV6N3o2R1lSaDRZb0c1dFhyYzBWNzU0Q1dJc2VOTFR2bUhWeDZBeFA3ZFNibkphUGRRcG1tWTZGX3ZrdURiSExBM1owbGlSWTMweDRxR0ctZTFsSmxyY1lrYUw2aUNwOEwtYXpOMWNVZmN2RnpGRnBTMFJ4Y2h3Yy14TEs4SEx1OWF0ZkpxdHU0azdEdWI0UXVMSlFoekp3TDBnVk43aElaVHZLdnNfam9CbmVFb29FWUFUdFlFXy1qUQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "عود البحرين صار تراث عالمي، تعرف على السالفة كاملة"
+  },
+  {
+    "id": "1f2b46e8",
+    "decision": "approve",
+    "reason": "Positive art story about a family-memory artwork in Bahrain.",
+    "category": "art",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "The artwork \"أمي فاطمة\" embodies family memory in Bahrain.",
+        "source_url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQQTAzX1F5OFRfamNueHhBYlZKUWFQM3A0R0VrcEZ0TXdTNEx0TndJSXB5NWlWYWNXXy1lcDF2dEpOS1duSVo3SUtGS3RFTTV4c0hrY1QzTjhqRjVQczRSVU84N2tGQWhLOUJBNWtPUWd4U3JwYkhnX1hrcmtpVmFuNzUtUW1WNHlGdUtDM3lHMVNOQi1ZVFRhaDk4N3R3aEN6ajRpY3B6akNZVEZ6LVROWUhQVnktTlF2dU5PLU5lNjFfMDRBS2lyQ3NENDdLZFNBMHpXcEQ3dWhaOG0tem80Z0hXUXZpRXJZMHZ1QlBBTjlXWjg1LWhFTWgzUDI1STVMYnA2am44dGN4bWQwNGZvUVdUUTN2c19IN3lCTHNoYU9QNG9ESWtlQVVnQnRralA0ZFQtY1NoTDdURWtBSGZJbGVpMnRBS2o3OF9IQ2hqUm5OZ3IzRG91eFh4NE1zVENVVTZ3cGFDcE5aY1pkbWp4cnN5Q2hTQ0tyVnE5TGhfZC1ReFBHYUlqVXRKRDJQVWZSdlZVMmR1TlBkQWNLT0c3ald4X25hQXlHUnlUUXljRW1IMDBHeEHSAbsDQVVfeXFMTnFPMmI4cnZnZEhoQ05TWjdEal91T1FBS2ZhMXR1bHBwVW1ZQlA5d0NYVGlEWTRhYnM1dDhWeXJFSHhPRTlnZDNfN0lqWnhjdXA2bW1iendSMUxORG5OU21sNjhqTlAzTUNHNmZJbHUwS1lBdXBwWlZFNzZQRXBRWThUdmlwY2VoTWNRRHg1X0hwZXJyZmFsT2xiUkZyb2JEZkNYSEZMcFpaM2d1SV8yeFBwcHFmRms0a1lMWE5IRTJkQUlzMVZSX0xlcE5Oa0VVVFJ4VGY1Rzlab1dsY1FZU1hjTHhhdFJYYlV3NWR4OWNYaDJKQmoxOENTUzJYdUlkYzI1QV9wb2Q2d2ZDQkg5RWcwMjhTUlBSVllPZlU4RERyTXVJMXoySjhHR1lFX2dJY3hTWHZJbFpnejNLTE1QbTdJV1F3dlRmcGMyQ1lTTDlfa3BockcwOVU5dXROak1ra1hqSFZOM1paQm1ZUXRfRU5KWk1XVVVBTzhZMktSQlR3MzhtUW9qZnlDaDREVnYxWmY0aWVzUmJ1RktJUVNlaWx5WXVlQWNkY0hQc2NKNjhKSmphbUFWYWZ5QXc?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "لوحة تحكي ذاكرة البيت البحريني، شوفها قبل ما تفوتك"
+  },
+  {
+    "id": "cfd69f0e",
+    "decision": "approve",
+    "reason": "Concrete event sponsorship announcement: Bahrain veterinary and pet conference 2026.",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Delmon Poultry sponsors the second Bahrain Veterinary Medicine and Pet Animals Conference and Exhibition 2026.",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlTUJaT0tiYmxsZW52aUhMZDBhbnhrVERHNnJOTnd6Q0J2VlNIRDRfWWN3b1h3WTBEQVNPWHdyeVJNSWp3MDg3Zi1TcHBSRTAtUEVMa1VIVGJLS2ppdHRPSU9ieFJnQS1MT3FHMVdBUkNJUQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "مؤتمر الطب البيطري والحيوانات الأليفة يرجع للبحرين، التفاصيل بالبايو"
+  },
+  {
+    "id": "d690aae7",
+    "decision": "approve",
+    "reason": "Positive property achievement: triple recognition at Property Awards.",
+    "category": "community",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Madinat Al Irfan wins triple recognition at Property Awards.",
+        "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaWZUWENlN2tkX3A0V19EY1ZaZ3ZQdW1pdG5RU05ELVExNUU0ZE56ekxRM05QQ0JiN040dUhaSE5rZk1BVmIwSl9vWUlyejlCNWRKQlhTbmNuZ2ZGc0xlWVlJZF9ydlZvN1RBWUk2Q0MtMDRNbEpKRU95RW5NWTZxMnFJVWRrSEpackthZ1Bod1dDc2ZqVWRxZDQyNnZINmFZSEtV?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "مدينة العرفان تحصد ثلاث جوائز، شنو السالفة؟"
+  },
+  {
+    "id": "3edc51fd",
+    "decision": "approve",
+    "reason": "Sport news: Matchroom Pool plans a World Championship in Bahrain.",
+    "category": "sport",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Matchroom Pool plans to win over fans for a World Championship in Bahrain.",
+        "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWFVwSnJaOFV1a0x4Tk1SelFTWUZzaHBSeDViMm8tZ1l1TmNac2prV3N5V2dxUnhOcTdPc3Fic1g5WGgtbXRSU0xhUEpRTTJoX3Z0QW5vZTZlRVVKNVJtY05zTVk4QUVWS091NEVmZkRPMGoyVlJXN1FJbFd2cnBzUVBuaUxUMDJvVGU2Q2JXWFpNMFRJb1A3RmJxSGNfVFkyUmVpR2VnS2NWYzF2VDd1eDM2d2hSdUtacDY4ZDMydk5PbGlJVkZFNk1OVGZ3STg?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "بطولة عالم للبلياردو في البحرين؟ الخبر كامل بالبايو"
+  },
+  {
+    "id": "e18b34d4",
+    "decision": "approve",
+    "reason": "Events roundup for Bahrain this December; performers named, no gossip.",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Article lists 8 events to check out in Bahrain this December.",
+        "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdGxySzNVZHFiaGZwMUNqM1J0UXhBWVMxZzdORkJnUVBXWWtSUjdGeXFyZEh6QmZTaHZwcTFwWGRSZVhyaTVlR2pUc0xySGstUWxiTjdpSHFvMm1McEx0RGFYbzhYeWFWMnZnZEdvX1huOUlHOXZRU0QyUXotUTBqMFZxVllENTQ0QWJOWktCM3Y2OVktaXhOZnBiSnlJaE5jSk9jR0lpNEdrLXhMVnptd1dER0JoMDh4NVRyQi1VOFZ2eVhKTVJreVNR0gHPAUFVX3lxTFB0QVhOY2ZHSHFwMERHZ0lvRU1qdV85b05rOWN2MEpOX2IzeHl6YjZSQ2hyNHZqRU1OSzFaOXA2R0xobVpVUU1aRE45RThmYTdsakRBU2ZSQTZtWFNBNzFsWTZKUlZLakIzSlBoZ2ktZG9BSnRkcDJSTDdsOUFSUEN2WkZ1RGdYNE9IMU1sdVZkcm1RS25NemZIeVdoZlJYMGlpYlFNVEJCYWxYQW1WUlliT09IbHdtb2MwcnNhbDVzMXBUUDNkZ1o5R3pIT09KYw?oc=5"
+      },
+      {
+        "fact": "The events roundup includes Trevor Noah and Abdulmajeed Abdullah.",
+        "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdGxySzNVZHFiaGZwMUNqM1J0UXhBWVMxZzdORkJnUVBXWWtSUjdGeXFyZEh6QmZTaHZwcTFwWGRSZVhyaTVlR2pUc0xySGstUWxiTjdpSHFvMm1McEx0RGFYbzhYeWFWMnZnZEdvX1huOUlHOXZRU0QyUXotUTBqMFZxVllENTQ0QWJOWktCM3Y2OVktaXhOZnBiSnlJaE5jSk9jR0lpNEdrLXhMVnptd1dER0JoMDh4NVRyQi1VOFZ2eVhKTVJreVNR0gHPAUFVX3lxTFB0QVhOY2ZHSHFwMERHZ0lvRU1qdV85b05rOWN2MEpOX2IzeHl6YjZSQ2hyNHZqRU1OSzFaOXA2R0xobVpVUU1aRE45RThmYTdsakRBU2ZSQTZtWFNBNzFsWTZKUlZLakIzSlBoZ2ktZG9BSnRkcDJSTDdsOUFSUEN2WkZ1RGdYNE9IMU1sdVZkcm1RS25NemZIeVdoZlJYMGlpYlFNVEJCYWxYQW1WUlliT09IbHdtb2MwcnNhbDVzMXBUUDNkZ1o5R3pIT09KYw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "ديسمبر في البحرين: ثمان فعاليات تستاهل الويكند"
+  },
+  {
+    "id": "21771986",
+    "decision": "approve",
+    "reason": "Event season news: strategic partners announced for Bahrain Eids 2026.",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Strategic partners announced for the «أعياد البحرين 2026» season.",
+        "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VTXdsU1JHdjFST2FuYWh6YUdibHh3V1BNOEN3WDZGUmk2SVhEQ1V3WXUyZ3gxMUQ4TTZLeTZlM2tIQWFPWHZob2VIbW5TbElCN2E4eNIBVEFVX3lxTE5VTXdsU1JHdjFST2FuYWh6YUdibHh3V1BNOEN3WDZGUmk2SVhEQ1V3WXUyZ3gxMUQ4TTZLeTZlM2tIQWFPWHZob2VIbW5TbElCN2E4eA?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "أعياد البحرين 2026 بدأت تتشكل، تعرف على الشركاء"
+  },
+  {
+    "id": "5ab252fe",
+    "decision": "approve",
+    "reason": "Positive sports event: Riyadh Season brings three fight nights to The Venue.",
+    "category": "sport",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Riyadh Season lights up ذا فينيو with 3 fight nights.",
+        "source_url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxQeWw0Zm1UNDVkMnF1NVNmaEhpWFo2aDVfWHE5S3JXb0l3empBTTNOeUl3THBZMnAydTdtcGJKQXk1akhwdURwSkRqSlZ2Tjd2a3NFelBxbXRsbTJBX3ZDWWo5SEllaEpncGpaTmdSYndBdkZSbk90OUllUWdScDJpUmt3d2tqUlNFZkhOQ1dRM3c3WFk2VVNSWE1MclRZaE44cXhRMzlnSzl5bEdvclhJalNGZGw4Ymh2Nkk5TWJrd0VQZHczbzEzMmxnd3hnUzQtVm5YLVZmS3JBMk4wMlpBVlMtRGxkWTBncnh2T1o5TVkzYnU0c1FPYm9seUtHbm15T0ZlR2U5YjlQaTZ0VzlDMG14UEY1YzB5ZWVvcjNQbFgxSFlmSGpRUnZocEZzeS16RkFtU2J4V2tNck9FS1Q2UGdSdVYxUFV6SVpOTHlGV2NIYjVIb3BXbjhaTDItNk1BM3V5REQ2RjJTTnRzQXhFdm40V2JQRE1YNkVsRXVSQXNrU0JxOVVGQU5EbHJ6TkpoYzRmMU9sQ1lweFBCN3M3LS1aSk1aSmJnX2RBT2lPRmRfSzBPRkpIZWEtOTRKeEJoa1VYUHdJZmNOcUdLbUtYVFFJUVdwRjNPZENxX2JTQzFwNHhiRlZYSWo4RFJlaXc?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "ذا فينيو",
+    "angle": "٣ ليالٍ قتالية في ذا فينيو ضمن موسم الرياض"
+  },
+  {
+    "id": "bbf7da8a",
+    "decision": "approve",
+    "reason": "Positive bilateral sport news: Bahraini-Omani ground tennis twinning launches.",
+    "category": "sport",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Bahraini-Omani ground tennis twinning activities have launched.",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uOUdsRVpUNXBDOFBFZEhmbURzOEJsWEVpdEVuTHpyYWIwT252TEx4OUFNYzlhbHRJek12UnlZVGRUY3JfTkVOMkUzYUN1czdPNGdMMVppRG4tNHhUZkE?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "البحرين وعمان تلعبون تنس أرضي بتوأمة جديدة"
+  },
+  {
+    "id": "aafe7ad6",
+    "decision": "reject",
+    "reason": "Foreign film festival news; outside Bahrain/GCC scope and celebrity-focused.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Hollywood: Willem Dafoe to head jury at 2027 Berlin Film Festival - Gulf Daily News (Bahrain)",
+        "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYldRR2RnSGgyZEtMQ19JOE9HcWFTZE9tUzZhSktyTHg2aU10MjhCa2RTX1NlTTd2Zi1MTDJLQmxzenpGbE9YbW5oYWFwUzFkRmhpMkxqazd0dExPYUtqbk8tOW9rVnBmeGd6MFlWb3lXVXBDNl80TTZPTE82OTN2M3V3RENqLXdfQk82RzRVTWxGbjk3eUdQOFBwSVg?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "de58b7b6",
+    "decision": "reject",
+    "reason": "Diplomatic statement by an ambassador; political and diplomacy content",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "سفير الإمارات في الكويت يؤكد وحدة الشعبين وتاريخهما المشترك - الكويت بوست",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vVks4ZXlEbTRYa1NVNlBxQXFGWlVzSjJBLWtXdDZraXl6dEZWUHVaZm9MeTBiUVd4QnZoMW5HRW5fcTlGb3ZpRmh6cFYwTFQ3ZWpV?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "1eb36833",
+    "decision": "approve",
+    "category": "heritage",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "The 16th edition of the Katara Traditional Dhow Festival begins Thursday.",
+        "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNkxSTFlSV2dBSHRnU0NGT3h3ZTlPcTJ2ZWdJZ1FkUWo2TXc2bFVacDRKYlMxa2FGSkxOalRyT2I0c0hMc2s0VVpBdnFHclFIVWpZT0lKT1g1X3VVRFAtWHVVdlBxeXdBaGNDbWVJNVJGdkFaNXBGekF5QkM5cjRQMW8yVXhGTnBwLXlFMHQwUDdSdjhiWlRqcnpSUHlqUlY3MzRpT1NTOE1hUy1SMG8xOEZtcHpDMGF1XzhF?oc=5"
+      }
+    ],
+    "event_date": "2026-12-03",
+    "venue": "Katara",
+    "angle": "مهرجان الدهو التراثي في كتارا يبدأ اليوم، والبحر يناديك"
+  },
+  {
+    "id": "885eaf63",
+    "decision": "reject",
+    "reason": "Outside GCC; Florida theme park news",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "SeaBase Aquarium & The Seas Attractions Closing 2 Hours Early One Night in December - WDW News Today",
+        "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb1N6bjk0Q1ZRX3d2NEo5Um12eHJZRldJQklUd18zRmFWcFJ6SUF6dG9lWU1BUzlHX1ppRV9ENUg3WUNmS1ZzekNyS2tPVUx4UlY5bzNkczJfT2dJX0JRQlJtcnRERTR0Z2VyNzRsTm1rN1QwVFZBdGJSSFNSYWJRekY4NUtBWkZ6TGN0dE5ZZkJvNFhlQjIwdFdpTzA3MmNvTVVYOEZLSWVxUFpN?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "0d7cff9c",
+    "decision": "reject",
+    "reason": "Safety incident involving marshals; accident-related",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "F1 start procedure change after marshal incident at Qatar grand prix prompts FIA action - F1ingenerale",
+        "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5weklJV2dUeGJXc1p5VV9uSjF1MTVrT2JkZzhRZTlJSGZoRzFjbmh4MDV0ck9YVUZRMXV4R09rQlVzdlZUWUh2a0N3V3FVTG05dS10VnJkTXZtQXNiY1BBWUlyaHJ6NEIyLS1Gblg0RERXNFp5SlZobw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "e62bc8cb",
+    "decision": "approve",
+    "category": "community",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Nadi Al Khaleej and Alwan Al Tofola International Nursery launch «حقي أن أكون طفلاً».",
+        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QcmN0QW5QallmbG44QUV1S2NoUGo0ZEx0bWljY1UyQllnQkgtMXRTLVdZSklnb0NHdElSRDlqbVF6dE5FUHRsT1FEak5rcWZQeFBlT2RiaHhKZw?oc=5"
+      },
+      {
+        "fact": "The initiative is held in celebration of World Children's Day.",
+        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QcmN0QW5QallmbG44QUV1S2NoUGo0ZEx0bWljY1UyQllnQkgtMXRTLVdZSklnb0NHdElSRDlqbVF6dE5FUHRsT1FEak5rcWZQeFBlT2RiaHhKZw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "حق الطفل إنه يلعب ويكون طفل، وهذي مبادرة تحتفي فيه"
+  },
+  {
+    "id": "5b91a42d",
+    "decision": "approve",
+    "category": "sport",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Riyadh Season offers three consecutive nights of world-class fights this weekend.",
+        "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1xZXVid2c2MXRNbThtS3dTV1BmT05SRzNsRGJKcGRoQUh2ZHN1S2Q5T1dBdGdXekNmajVXUGRVaVlkZTVpazVoaU53?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "ثلاث ليالٍ نزالات عالمية في موسم الرياض، الويكند جاي، جهز حالك"
+  },
+  {
+    "id": "307f3d51",
+    "decision": "reject",
+    "reason": "Duplicate of approved Riyadh Season fights story",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "ثلاث ليالٍ من النزالات العالمية في موسم الرياض - https://www.aainnwes.com/",
+        "source_url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQdHhRdXdJZENpaDBSbTNnTXBhaEVsWVpZb2syckJvZ2thbG53ckExVjhscUN0X3p4RkhOdFNGdHpNbHR4SnNYTVotM2h3bWNhOWRsUW9ISDJ4bDdKa2ZSVjZDSUFFXzgzSkUzTHZ6Q0NCZGJUbzRtSlJpVVNHVVR0YkdSNGtYYUpXSVpCUFo1c3VhZmVSeDJqQnZtNFVPNFQySVBsSXVjRlgxTlVhU3otNHBHakcxZHU2dE5EVmNjNTNrX0hxTFdpaUR1OVRySHVqY1F2R2Q0bGo4Rlo2Y0JzaXdHeEtOQWt5NF9MakNXSU1wZ1R0cmhwVHV1LXBRSkRiUzZRZVJ2WWRkc0hEeElDelo1Z3ZkRWw0cHY4RDI0VklvQXU0cjRhM29SQU5JRkNjTjY0b2VqTU9kUWxnY3hCTUtVSVhTT1U?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "c1abe55f",
+    "decision": "reject",
+    "reason": "Meeting with a state representative to the Arab League; official diplomacy",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "المجلس العربي للمسؤولية المجتمعية يبحث التعاون التنموي مع ممثلة الكويت لدى الجامعة العربية - عالم المال",
+        "source_url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxNNXpuZUFFVmVEdnRfT0lHWko0b09RSm4ycFpHbS1Ycks3Z1ZaWnd0RmJWV2lnXzdVUWRGYWhCbS01T3N5NHVxOV9nQkRfSGV1cjg5RDlzV1lpU2xkUkE4Tjd6Y0pfb3laMjBVd3RZTGZvYzJHVTFtWkV5dHdST0dQZ3NwLS1adC1VQ0ZPeFpHek51LXAwd1huZEREbW5Ka3oxZ3RNNXZWVE1nSVpuSlFQVDBlU21hU2lydFIzaDNJODVSVWJ3T0VrVk5LeW9LcXp2cGhkNmhndnFSazRwaU1UUmk5bWxYM3lVeWdkRTBRczBwTGRGZUc0NmM0dmlqM1lSNnBtZWt0dmpwRV9mTmw3UjlBeEczTDE3RGI2bklPSERxSFl5b2JWNzRLbWVybXBmSk1NaDRHMEo1QWI4Z2pxbm1Ba19jNmlLYVRDMkROR1doSEpGOWlXS1JDWmdOams0UkFSeXN5dTV3QnJ1TmpsOVd1MGdoUU85MC1ZSjMwckdZZ2h6MElNMEF3M0Y1cG5lNHlzV1NqWjJaUmxvZXpwUlNvTHJCcEpQZXRXbmdoSVhac2ZfMGpkTURYZEsyaWN3MFZ1NjJuTjVCdG9vRFdmdGZFTXlsdw?oc=5"
+      }
+    ]
+  }
+]

@@ -1,0 +1,504 @@
+{
+  "date": "2026-12-03",
+  "posts": [
+    {
+      "post_id": "D36-01",
+      "format": "story",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "10:00",
+      "topic_key": "amy-fatima-artwork-family-memory",
+      "title_internal": "Artwork Ommi Fatima family memory",
+      "hook": "لوحة تحكي ذاكرة البيت البحريني",
+      "frames": [
+        {
+          "n": 1,
+          "text": "لوحة «أمي فاطمة» 🎨\nتحكي ذاكرة العائلة البحرينية",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "warm family living room details, vintage framed artwork on a textured stone wall, soft window light, Bahrain, morning, cinematic, photorealistic, 35mm, warm golden light, pearl white and sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "كل بيت عنده ركن يحمل ذكرياته\nشنو الشي اللي يرجعك لبيت أهلك؟",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Question box: شنو الشي اللي يرجعك لبيت أهلك؟",
+          "visual_prompt": "close-up of hands holding a vintage tea glass on a wooden table, Bahrain, morning, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "تفاصيل العمل الفني بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "traditional Bahraini door with carved wood detail, soft sunlight, Bahrain, morning, cinematic, photorealistic, 35mm, warm golden light, sand gold and palm green, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "لوحة «أمي فاطمة» تحمل ذاكرة العائلة في البحرين 🎨\nالتفاصيل في الرابط بالبايو.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#فعاليات_البحرين",
+        "#إيجابية_البحرين"
+      ],
+      "audio_suggestion": "soft oud ambient, warm and nostalgic",
+      "visual_prompts": [
+        "warm family living room details, vintage framed artwork on a textured stone wall, soft window light, Bahrain, morning, cinematic, photorealistic, 35mm, warm golden light, pearl white and sand gold, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "vintage framed art wall warm light",
+        "traditional arabic tea glass table",
+        "carved wooden door arabian"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMitgNBVV95cUxQQTAzX1F5OFRfamNueHhBYlZKUWFQM3A0R0VrcEZ0TXdTNEx0TndJSXB5NWlWYWNXXy1lcDF2dEpOS1duSVo3SUtGS3RFTTV4c0hrY1QzTjhqRjVQczRSVU84N2tGQWhLOUJBNWtPUWd4U3JwYkhnX1hrcmtpVmFuNzUtUW1WNHlGdUtDM3lHMVNOQi1ZVFRhaDk4N3R3aEN6ajRpY3B6akNZVEZ6LVROWUhQVnktTlF2dU5PLU5lNjFfMDRBS2lyQ3NENDdLZFNBMHpXcEQ3dWhaOG0tem80Z0hXUXZpRXJZMHZ1QlBBTjlXWjg1LWhFTWgzUDI1STVMYnA2am44dGN4bWQwNGZvUVdUUTN2c19IN3lCTHNoYU9QNG9ESWtlQVVnQnRralA0ZFQtY1NoTDdURWtBSGZJbGVpMnRBS2o3OF9IQ2hqUm5OZ3IzRG91eFh4NE1zVENVVTZ3cGFDcE5aY1pkbWp4cnN5Q2hTQ0tyVnE5TGhfZC1ReFBHYUlqVXRKRDJQVWZSdlZVMmR1TlBkQWNLT0c3ald4X25hQXlHUnlUUXljRW1IMDBHeEHSAbsDQVVfeXFMTnFPMmI4cnZnZEhoQ05TWjdEal91T1FBS2ZhMXR1bHBwVW1ZQlA5d0NYVGlEWTRhYnM1dDhWeXJFSHhPRTlnZDNfN0lqWnhjdXA2bW1iendSMUxORG5OU21sNjhqTlAzTUNHNmZJbHUwS1lBdXBwWlZFNzZQRXBRWThUdmlwY2VoTWNRRHg1X0hwZXJyZmFsT2xiUkZyb2JEZkNYSEZMcFpaM2d1SV8yeFBwcHFmRms0a1lMWE5IRTJkQUlzMVZSX0xlcE5Oa0VVVFJ4VGY1Rzlab1dsY1FZU1hjTHhhdFJYYlV3NWR4OWNYaDJKQmoxOENTUzJYdUlkYzI1QV9wb2Q2d2ZDQkg5RWcwMjhTUlBSVllPZlU4RERyTXVJMXoySjhHR1lFX2dJY3hTWHZJbFpnejNLTE1QbTdJV1F3dlRmcGMyQ1lTTDlfa3BockcwOVU5dXROak1ra1hqSFZOM1paQm1ZUXRfRU5KWk1XVVVBTzhZMktSQlR3MzhtUW9qZnlDaDREVnYxWmY0aWVzUmJ1RktJUVNlaWx5WXVlQWNkY0hQc2NKNjhKSmphbUFWYWZ5QXc?oc=5"
+      ]
+    },
+    {
+      "post_id": "D36-03",
+      "format": "carousel",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "14:00",
+      "topic_key": "bahrain-december-events-roundup-8",
+      "title_internal": "8 December events in Bahrain weekend guide",
+      "hook": "وين نروح الويكند؟ ديسمبر فيه 8 فعاليات",
+      "slides": [
+        {
+          "n": 1,
+          "headline": "وين نروح الويكند؟",
+          "body": "ديسمبر في البحرين فيه 8 فعاليات تستاهل. شنو فيها؟",
+          "visual_prompt": "Manama skyline at golden hour with turquoise water, Bahrain, sunset, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sunset coral and pearl white, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "8 فعاليات في ديسمبر",
+          "body": "قائمة جمعت 8 فعاليات تستحق الزيارة في البحرين هذا الشهر.",
+          "visual_prompt": "festive evening lights over a Bahrain waterfront promenade, dusk, cinematic, photorealistic, 35mm, warm golden light, sunset coral and deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "Trevor Noah",
+          "body": "من الأسماء اللي في القائمة: Trevor Noah.",
+          "visual_prompt": "empty theatre stage with warm spotlights and a lone microphone stand, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "عبدالمجيد عبدالله",
+          "body": "وفي القائمة كمان الفنان عبدالمجيد عبدالله.",
+          "visual_prompt": "concert hall seats from behind facing a lit stage, crowd silhouettes out of focus, Bahrain, night, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "التواريخ والتذاكر",
+          "body": "تواريخ كل فعالية وطريقة الحجز في الرابط بالبايو.",
+          "visual_prompt": "hand holding a phone near a Bahrain seaside café table, golden hour, cinematic, photorealistic, 35mm, warm golden light, pearl white and sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "رتّب ويكندك",
+          "body": "اختر فعاليتك وخذ ربعك معك، لا يفوتك.",
+          "visual_prompt": "friends' silhouettes from behind walking along a Bahrain corniche at sunset, out of focus, cinematic, photorealistic, 35mm, warm golden light, sunset coral and palm green, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 7,
+          "headline": "احفظ وشارك",
+          "body": "احفظ المنشور وشاركه مع ربعك، وتابعنا لكل جديد.",
+          "visual_prompt": "dhow sails over turquoise Bahrain waters at sunset, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sunset coral and sand gold, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "caption_instagram": "وين نروح الويكند؟ 🇧🇭\nديسمبر في البحرين فيه 8 فعاليات تستاهل.\nمن الأسماء في القائمة: Trevor Noah وعبدالمجيد عبدالله.\nالتواريخ والتذاكر في الرابط بالبايو.\nاحفظ المنشور وشاركه مع ربعك.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#فعاليات_البحرين",
+        "#ويكند",
+        "#VisitBahrain"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "Manama skyline at golden hour with turquoise water, Bahrain, sunset, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sunset coral and pearl white, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "Manama skyline sunset",
+        "concert stage lights empty",
+        "Bahrain corniche evening"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdGxySzNVZHFiaGZwMUNqM1J0UXhBWVMxZzdORkJnUVBXWWtSUjdGeXFyZEh6QmZTaHZwcTFwWGRSZVhyaTVlR2pUc0xySGstUWxiTjdpSHFvMm1McEx0RGFYbzhYeWFWMnZnZEdvX1huOUlHOXZRU0QyUXotUTBqMFZxVllENTQ0QWJOWktCM3Y2OVktaXhOZnBiSnlJaE5jSk9jR0lpNEdrLXhMVnptd1dER0JoMDh4NVRyQi1VOFZ2eVhKTVJreVNR0gHPAUFVX3lxTFB0QVhOY2ZHSHFwMERHZ0lvRU1qdV85b05rOWN2MEpOX2IzeHl6YjZSQ2hyNHZqRU1OSzFaOXA2R0xobVpVUU1aRE45RThmYTdsakRBU2ZSQTZtWFNBNzFsWTZKUlZLakIzSlBoZ2ktZG9BSnRkcDJSTDdsOUFSUEN2WkZ1RGdYNE9IMU1sdVZkcm1RS25NemZIeVdoZlJYMGlpYlFNVEJCYWxYQW1WUlliT09IbHdtb2MwcnNhbDVzMXBUUDNkZ1o5R3pIT09KYw?oc=5"
+      ]
+    },
+    {
+      "post_id": "D36-04",
+      "format": "carousel",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "16:00",
+      "topic_key": "riyadh-season-three-fight-nights-venue",
+      "title_internal": "Riyadh Season three fight nights The Venue",
+      "hook": "الرياض: 3 ليالٍ نزالات عالمية",
+      "slides": [
+        {
+          "n": 1,
+          "headline": "الرياض: 3 ليالٍ نزالات",
+          "body": "موسم الرياض يشعل ذا فينيو بنزالات عالمية. وين؟ ومتى؟",
+          "visual_prompt": "Riyadh city skyline at dusk with glowing lights, Saudi Arabia, golden hour to night, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sunset coral and sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "3 ليالٍ متتالية",
+          "body": "نزالات بمستوى عالمي ثلاث ليالٍ ورا بعض.",
+          "visual_prompt": "empty combat sports ring under dramatic warm spotlights, arena, Riyadh, night, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "المكان: ذا فينيو",
+          "body": "الحدث ضمن موسم الرياض في السعودية.",
+          "visual_prompt": "modern arena exterior glowing at dusk, Riyadh, Saudi Arabia, cinematic, photorealistic, 35mm, warm golden light, pearl white and deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "ويكندك فيه سالفة",
+          "body": "لو ربعك يحبون الرياضة، هذي خطة تستاهل.",
+          "visual_prompt": "crowd silhouettes out of focus in an arena with warm lights, Riyadh, night, cinematic, photorealistic, 35mm, warm golden light, sunset coral and sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "التواريخ والتذاكر",
+          "body": "التفاصيل كاملة في الرابط بالبايو.",
+          "visual_prompt": "hand holding a phone in front of a blurred arena entrance, Riyadh, dusk, cinematic, photorealistic, 35mm, warm golden light, pearl white and sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "احفظ وشارك",
+          "body": "احفظ المنشور وشاركه مع ربعك، وتابعنا لكل جديد في الخليج.",
+          "visual_prompt": "Riyadh skyline silhouette at sunset, cinematic, photorealistic, 35mm, warm golden light, sunset coral and sand gold, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "caption_instagram": "موسم الرياض يشعل ذا فينيو بـ3 ليالٍ من النزالات العالمية 🔥\nالرياض، السعودية.\n3 ليالٍ متتالية بمستوى عالمي.\nالتواريخ والتذاكر في الرابط بالبايو.\nاحفظ وشارك مع ربعك.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#الخليج",
+        "#السعودية",
+        "#ويكند"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "Riyadh city skyline at dusk with glowing lights, Saudi Arabia, golden hour to night, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sunset coral and sand gold, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "Riyadh skyline sunset",
+        "boxing ring spotlights empty arena",
+        "arena crowd silhouettes"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMi7wNBVV95cUxQeWw0Zm1UNDVkMnF1NVNmaEhpWFo2aDVfWHE5S3JXb0l3empBTTNOeUl3THBZMnAydTdtcGJKQXk1akhwdURwSkRqSlZ2Tjd2a3NFelBxbXRsbTJBX3ZDWWo5SEllaEpncGpaTmdSYndBdkZSbk90OUllUWdScDJpUmt3d2tqUlNFZkhOQ1dRM3c3WFk2VVNSWE1MclRZaE44cXhRMzlnSzl5bEdvclhJalNGZGw4Ymh2Nkk5TWJrd0VQZHczbzEzMmxnd3hnUzQtVm5YLVZmS3JBMk4wMlpBVlMtRGxkWTBncnh2T1o5TVkzYnU0c1FPYm9seUtHbm15T0ZlR2U5YjlQaTZ0VzlDMG14UEY1YzB5ZWVvcjNQbFgxSFlmSGpRUnZocEZzeS16RkFtU2J4V2tNck9FS1Q2UGdSdVYxUFV6SVpOTHlGV2NIYjVIb3BXbjhaTDItNk1BM3V5REQ2RjJTTnRzQXhFdm40V2JQRE1YNkVsRXVSQXNrU0JxOVVGQU5EbHJ6TkpoYzRmMU9sQ1lweFBCN3M3LS1aSk1aSmJnX2RBT2lPRmRfSzBPRkpIZWEtOTRKeEJoa1VYUHdJZmNOcUdLbUtYVFFJUVdwRjNPZENxX2JTQzFwNHhiRlZYSWo4RFJlaXc?oc=5",
+        "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1xZXVid2c2MXRNbThtS3dTV1BmT05SRzNsRGJKcGRoQUh2ZHN1S2Q5T1dBdGdXekNmajVXUGRVaVlkZTVpazVoaU53?oc=5"
+      ]
+    },
+    {
+      "post_id": "D36-05",
+      "format": "story",
+      "region": "bahrain",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "18:00",
+      "topic_key": "matchroom-pool-world-championship-bahrain",
+      "title_internal": "Matchroom Pool eyes Bahrain World Championship",
+      "hook": "بطولة عالم للبلياردو في البحرين؟ 🎱",
+      "frames": [
+        {
+          "n": 1,
+          "text": "بطولة عالم للبلياردو في البحرين؟ 🎱",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "pool table with colourful balls under warm lamp light, close-up, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, palm green and sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "Matchroom Pool تخطط لكسب الجماهير\nلبطولة عالم في البحرين",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "hand holding a cue stick over green felt, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, palm green and sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "التفاصيل بالبايو\nتحضرها لو صارت؟",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: تحضرها لو صارت؟ أكيد / أشوف",
+          "visual_prompt": "Manama skyline at dusk with turquoise water, Bahrain, sunset, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sunset coral, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "Matchroom Pool تخطط لكسب الجماهير لبطولة عالم في البحرين 🎱\nالتفاصيل في الرابط بالبايو.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#Bahrain",
+        "#إيجابية_البحرين"
+      ],
+      "audio_suggestion": "upbeat laid-back groove",
+      "visual_prompts": [
+        "pool table with colourful balls under warm lamp light, close-up, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, palm green and sand gold, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "pool table balls close up",
+        "billiards cue stick green felt",
+        "Manama skyline dusk"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWFVwSnJaOFV1a0x4Tk1SelFTWUZzaHBSeDViMm8tZ1l1TmNac2prV3N5V2dxUnhOcTdPc3Fic1g5WGgtbXRSU0xhUEpRTTJoX3Z0QW5vZTZlRVVKNVJtY05zTVk4QUVWS091NEVmZkRPMGoyVlJXN1FJbFd2cnBzUVBuaUxUMDJvVGU2Q2JXWFpNMFRJb1A3RmJxSGNfVFkyUmVpR2VnS2NWYzF2VDd1eDM2d2hSdUtacDY4ZDMydk5PbGlJVkZFNk1OVGZ3STg?oc=5"
+      ]
+    },
+    {
+      "post_id": "D36-06",
+      "format": "reel",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "time_local": "20:30",
+      "topic_key": "bahrain-jazz-festival-10th-edition",
+      "title_internal": "Bahrain Jazz Festival 10th edition demand",
+      "hook": "الجاز في البحرين… الدورة 10 🎷",
+      "script": [
+        {
+          "t": "0-4s",
+          "on_screen": "الجاز في البحرين… الدورة 10 🎷",
+          "vo": "وين نروح الويكند؟ الجاز له حضوره في البحرين!",
+          "visual": "saxophone silhouette against a golden sunset over Manama waterfront, no faces"
+        },
+        {
+          "t": "4-10s",
+          "on_screen": "الدورة 10 من المهرجان\n«مهرجان بي إن بي باريبا البحرين للجاز»",
+          "vo": "«مهرجان بي إن بي باريبا البحرين للجاز» يحتفل بدورته العاشرة.",
+          "visual": "slow push-in on stage lights and an empty jazz stage, warm tones, no faces"
+        },
+        {
+          "t": "10-17s",
+          "on_screen": "طلب قياسي على التذاكر 🎟️",
+          "vo": "والطلب على التذاكر قياسي قبل الحفل الختامي.",
+          "visual": "hands holding a phone and ticket-style cards, blurred venue lights behind, no faces"
+        },
+        {
+          "t": "17-24s",
+          "on_screen": "ضمن موسم «أعياد البحرين»",
+          "vo": "المهرجان جزء من موسم «أعياد البحرين».",
+          "visual": "festive lights along a Bahrain seaside promenade at dusk, crowd silhouettes out of focus"
+        },
+        {
+          "t": "24-30s",
+          "on_screen": "تفاصيل الحفل الختامي\nفي الرابط بالبايو",
+          "vo": "لو تدور على خطة موسيقية، شوف التفاصيل في الرابط بالبايو.",
+          "visual": "close-up of piano keys in warm light, no faces"
+        },
+        {
+          "t": "30-35s",
+          "on_screen": "احفظ وشارك مع ربعك 🎶",
+          "vo": "احفظ الريل وشاركه مع ربعك، وتابعنا لكل جديد.",
+          "visual": "dhow sails over turquoise water at sunset, Bahrain"
+        }
+      ],
+      "caption_instagram": "الجاز له حضوره في البحرين 🎷\n«مهرجان بي إن بي باريبا البحرين للجاز» يحتفل بدورته الـ10.\nطلب قياسي على التذاكر قبل الحفل الختامي.\nالمهرجان جزء من موسم «أعياد البحرين».\nالتفاصيل في الرابط بالبايو.\nاحفظ وشارك مع ربعك.",
+      "caption_tiktok": "«مهرجان بي إن بي باريبا البحرين للجاز» يحتفل بدورته الـ10 بطلب قياسي على التذاكر 🎷 التفاصيل في الرابط بالبايو.",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#فعاليات_البحرين",
+        "#ويكند",
+        "#VisitBahrain"
+      ],
+      "audio_suggestion": "smooth modern jazz with a light khaleeji groove",
+      "visual_prompts": [
+        "saxophone silhouette against golden sunset over Manama waterfront, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sunset coral and sand gold, no people faces, no text, no logos --ar 9:16",
+        "empty jazz stage with warm spotlights and a piano, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sand gold, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "saxophone silhouette sunset",
+        "jazz stage lights empty",
+        "piano keys close up warm light",
+        "Bahrain waterfront dusk lights"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85NzRlQVMzUE9LMjBlUkxjQjRpdFBUeXVFZDJSUVdmZ0ZqM2xpeUlMQ05aZHk1TktuOTNhSVo2Z1hGaVp5RkRGa2FGMnlpYVFqeEx0VUxIZV9Qd0Vsbmc?oc=5"
+      ]
+    },
+    {
+      "post_id": "D36-07",
+      "format": "story",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "21:30",
+      "topic_key": "bahrain-oman-ground-tennis-twinning",
+      "title_internal": "Bahrain-Oman ground tennis twinning launches",
+      "hook": "البحرين وعمان تلعبون تنس أرضي 🎾",
+      "frames": [
+        {
+          "n": 1,
+          "text": "البحرين وعمان 🇧🇭🇴🇲\nتوأمة جديدة بالتنس الأرضي 🎾",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "tennis court with a racket and balls on clean blue surface, Gulf, golden hour, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "انطلقت أنشطة التوأمة البحرينية العمانية\nللتنس الأرضي",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "tennis net and court lines seen from low angle at sunset, Gulf, cinematic, photorealistic, 35mm, warm golden light, sunset coral and deep sea blue, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "رياضة تجمع الخليج 🤝\nمين ربعك اللي تلعب معه تنس؟",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Question box: مين ربعك اللي تلعب معه تنس؟",
+          "visual_prompt": "two tennis rackets crossed on a court at golden hour, Gulf, cinematic, photorealistic, 35mm, warm golden light, sand gold and palm green, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "انطلقت أنشطة التوأمة البحرينية العمانية للتنس الأرضي 🎾\nرياضة تجمع الخليج.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#الخليج",
+        "#عمان",
+        "#إيجابية_البحرين"
+      ],
+      "audio_suggestion": "light upbeat percussion",
+      "visual_prompts": [
+        "tennis court with a racket and balls on clean blue surface, Gulf, golden hour, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sand gold, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "tennis court sunset",
+        "tennis balls racket close up",
+        "tennis net low angle"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uOUdsRVpUNXBDOFBFZEhmbURzOEJsWEVpdEVuTHpyYWIwT252TEx4OUFNYzlhbHRJek12UnlZVGRUY3JfTkVOMkUzYUN1czdPNGdMMVppRG4tNHhUZkE?oc=5"
+      ]
+    },
+    {
+      "post_id": "D36-08",
+      "format": "carousel",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "22:30",
+      "topic_key": "bahrain-eids-2026-partners",
+      "title_internal": "Bahrain Eids 2026 partners announced",
+      "hook": "«أعياد البحرين 2026» بدأت تتشكل",
+      "slides": [
+        {
+          "n": 1,
+          "headline": "«أعياد البحرين 2026» بدأت تتشكل",
+          "body": "الموسم الجاي بدأت ملامحه تظهر. شنو الجديد؟",
+          "visual_prompt": "festive lights over a Bahrain seaside promenade at dusk, cinematic, photorealistic, 35mm, warm golden light, sunset coral and deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "إعلان الشركاء",
+          "body": "تم الإعلان عن الشركاء الاستراتيجيين لموسم «أعياد البحرين 2026».",
+          "visual_prompt": "two hands shaking over a table with warm light, close-up, Bahrain, daytime, cinematic, photorealistic, 35mm, warm golden light, pearl white and sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "موسم فعاليات",
+          "body": "«أعياد البحرين» موسم يجمع الفعاليات والترفيه في مكان واحد.",
+          "visual_prompt": "colourful lanterns and string lights over a heritage stone alley, Bahrain, dusk, cinematic, photorealistic, 35mm, warm golden light, sand gold and sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "الجاز ضمن الموسم",
+          "body": "مهرجان الجاز جزء من موسم «أعياد البحرين».",
+          "visual_prompt": "saxophone silhouette at golden hour near Manama waterfront, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "الدورة العاشرة",
+          "body": "المهرجان يحتفل بدورته العاشرة وسط طلب قياسي على التذاكر.",
+          "visual_prompt": "empty jazz stage with warm spotlights, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "تابع الجديد",
+          "body": "البرنامج والتفاصيل في الرابط بالبايو.",
+          "visual_prompt": "hand holding a phone on a Bahrain seaside bench at sunset, cinematic, photorealistic, 35mm, warm golden light, pearl white and sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 7,
+          "headline": "احفظ وشارك",
+          "body": "احفظ المنشور وشاركه مع ربعك، وتابعنا لكل جديد.",
+          "visual_prompt": "dhow sails over turquoise Bahrain waters at sunset, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sunset coral and sand gold, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "caption_instagram": "«أعياد البحرين 2026» بدأت تتشكل ✨\nتم الإعلان عن الشركاء الاستراتيجيين للموسم.\nومهرجان الجاز جزء من «أعياد البحرين».\nالبرنامج والتفاصيل في الرابط بالبايو.\nاحفظ وشارك مع ربعك.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#فعاليات_البحرين",
+        "#سياحة_البحرين",
+        "#VisitBahrain"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "festive lights over a Bahrain seaside promenade at dusk, cinematic, photorealistic, 35mm, warm golden light, sunset coral and deep sea blue, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "festival lights seaside promenade dusk",
+        "lanterns string lights alley",
+        "Bahrain waterfront evening"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VTXdsU1JHdjFST2FuYWh6YUdibHh3V1BNOEN3WDZGUmk2SVhEQ1V3WXUyZ3gxMUQ4TTZLeTZlM2tIQWFPWHZob2VIbW5TbElCN2E4eNIBVEFVX3lxTE5VTXdsU1JHdjFST2FuYWh6YUdibHh3V1BNOEN3WDZGUmk2SVhEQ1V3WXUyZ3gxMUQ4TTZLeTZlM2tIQWFPWHZob2VIbW5TbElCN2E4eA?oc=5",
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85NzRlQVMzUE9LMjBlUkxjQjRpdFBUeXVFZDJSUVdmZ0ZqM2xpeUlMQ05aZHk1TktuOTNhSVo2Z1hGaVp5RkRGa2FGMnlpYVFqeEx0VUxIZV9Qd0Vsbmc?oc=5"
+      ]
+    }
+  ],
+  "day_theme": "weekend guide + countdowns (applies to the Bahrain posts)",
+  "held_topics": [
+    {
+      "topic": "Katara Traditional Dhow Festival opens",
+      "reason": "unverified names: ['مهرجان كتارا التقليدي للدهو']"
+    }
+  ]
+}
