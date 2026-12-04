@@ -7,5 +7,11 @@
       "18155130847540957",
       "18129470006294429"
     ]
+  },
+  "D37-02": {
+    "status": "failed",
+    "attempts": 1,
+    "error": "Graph API 500: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AQbJRSinkgwq-o7dpIdhKIZ\"}}",
+    "at": "2026-12-04T12:00:41.179335+03:00"
   }
 }
