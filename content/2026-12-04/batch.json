@@ -1,0 +1,574 @@
+{
+  "date": "2026-12-04",
+  "posts": [
+    {
+      "post_id": "D37-01",
+      "format": "story",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "10:00",
+      "topic_key": "batelco-fitness-al-halba",
+      "title_internal": "Batelco Fitness event at Al Halba",
+      "hook": "فعالية «بتلكو فتنس» الجديدة في الحلبة",
+      "script": [],
+      "slides": [],
+      "frames": [
+        {
+          "n": 1,
+          "text": "فعالية جديدة من «بتلكو فتنس» 💪\nفي الحلبة",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "empty modern outdoor sports track and fitness area at sunrise, Bahrain, early morning, cinematic, photorealistic, 35mm, warm golden light, pearl white, deep sea blue, sunset coral, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "تمرّن وسط أجواء حماسية\nويبدأ يومك بنشاط",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "close-up of sports shoes and a water bottle on a running track, Bahrain, morning, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "مين ربعك اللي بتاخذه معاك؟\nالتفاصيل في الرابط بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: بتروح مع ربعك؟ (أكيد / لا)",
+          "visual_prompt": "silhouettes from behind of a group of friends walking toward a sports venue at sunrise, out of focus, Bahrain, morning, cinematic, photorealistic, 35mm, warm golden light, sunset coral, palm green, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "الحلبة تستضيف فعالية جديدة من فعاليات «بتلكو فتنس» 💪\nتمرّن وسط أجواء حماسية.\nالتفاصيل في الرابط بالبايو.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#فعاليات_البحرين",
+        "#ويكند"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "empty modern outdoor sports track and fitness area at sunrise, Bahrain, early morning, cinematic, photorealistic, 35mm, warm golden light, pearl white, deep sea blue, sunset coral, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "fitness event outdoor sunrise",
+        "running track morning",
+        "gym workout hands close up"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hTEF2TS1lT0tuZlJweGcxM0FoYThmV0dZTGJ1SnZnZWkteEdyZE5xRnZGclM1U2dLR0k0ZUVyN0xJdEExWHhWM0Z3endhZFlHcFpTLS1oem9mbm9hUlE?oc=5"
+      ]
+    },
+    {
+      "post_id": "D37-02",
+      "format": "story",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "12:00",
+      "topic_key": "qatar-autism-friendly-spaces",
+      "title_internal": "Qatar creates autism-friendly spaces",
+      "hook": "قطر تخلق مساحات صديقة للتوحد",
+      "script": [],
+      "slides": [],
+      "frames": [
+        {
+          "n": 1,
+          "text": "قطر تخلق مساحات\nصديقة للتوحد 💙",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "calm bright inclusive public space with soft seating and gentle natural light, Qatar, late morning, cinematic, photorealistic, 35mm, warm golden light, pearl white, deep sea blue, sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "خطوة تستاهل الإشادة\nومجتمع أقرب للجميع",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "hands holding colorful soft sensory toys on a light table, Qatar, daytime, cinematic, photorealistic, 35mm, warm golden light, pearl white, palm green, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "شلون تشوفون المبادرات هذي؟\nالتفاصيل في الرابط بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: تتمنى تشوفها في كل دول الخليج؟ (أكيد / إن شاء الله)",
+          "visual_prompt": "warm sunlit corridor of a modern building with soft shadows, Qatar, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, deep sea blue, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "قطر تخلق مساحات صديقة للتوحد 💙\nخطوة تستاهل الإشادة.\nالتفاصيل في الرابط بالبايو.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#الخليج",
+        "#قطر",
+        "#إيجابية_البحرين"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "calm bright inclusive public space with soft seating and gentle natural light, Qatar, late morning, cinematic, photorealistic, 35mm, warm golden light, pearl white, deep sea blue, sand gold, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "inclusive space soft lighting",
+        "sensory toys hands",
+        "modern bright building interior"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUlVRbS0wUTlhaXo1eTJuVkhCZGI5TFBhbUtiWGFVN3l4YWRMRVRqTW9DeGNxMUFsWTJIWmpyb0FOOE1WRXNRRzRRRnRxT3VYbl84bnVoOTV5bTlfc2Z6VTltMndtTDZLVmZCdmwyOTJWT2JmM0FpZG5tajFPbWQ2aGQ4QQ?oc=5"
+      ]
+    },
+    {
+      "post_id": "D37-03",
+      "format": "carousel",
+      "region": "bahrain",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "14:00",
+      "topic_key": "npr-greetings-from-bahrain-fort",
+      "title_internal": "NPR features Bahrain's ancient fort",
+      "hook": "البحرين في عيون NPR: قلعة صامدة",
+      "script": [],
+      "slides": [
+        {
+          "n": 1,
+          "headline": "قلعة عبرت إمبراطوريات كثيرة",
+          "body": "البحرين في عيون NPR… شنو سالفتها؟",
+          "visual_prompt": "ancient stone fort silhouette against a glowing sky, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, deep sea blue, sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "تقرير من NPR",
+          "body": "«Greetings from Bahrain» يسلّط الضوء على البحرين.",
+          "visual_prompt": "old textured stone wall detail in warm light, Bahrain, late afternoon, cinematic, photorealistic, 35mm, warm golden light, sand gold, pearl white, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "القلعة القديمة",
+          "body": "التقرير يبرز القلعة القديمة كأحد معالم البحرين.",
+          "visual_prompt": "wide view of an ancient fort with turquoise water nearby, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, turquoise, sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "صمدت قرون",
+          "body": "معلم وقف عبر إمبراطوريات كثيرة.",
+          "visual_prompt": "fort ramparts in strong side light with long shadows, Bahrain, sunset, cinematic, photorealistic, 35mm, warm golden light, sunset coral, sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "حجر يحكي",
+          "body": "تراث نفتخر به ويستاهل الزيارة.",
+          "visual_prompt": "hand touching textured heritage stone, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, pearl white, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "تبي تعرف أكثر؟",
+          "body": "التفاصيل في الرابط بالبايو.",
+          "visual_prompt": "fort at dusk with deep blue sky and first lights, Bahrain, dusk, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 7,
+          "headline": "احفظ وشارك",
+          "body": "شاركها مع ربعك اللي يحب التراث.",
+          "visual_prompt": "dhow sail in front of the old fort skyline, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, turquoise, sunset coral, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "frames": [],
+      "caption_instagram": "قلعة عبرت إمبراطوريات كثيرة 🏰\nNPR تسلّط الضوء على القلعة القديمة في البحرين ضمن «Greetings from Bahrain».\nمعلم صمد قرون طويلة.\nالتفاصيل في الرابط بالبايو.\nاحفظ المنشور وشاركه مع ربعك.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#تراث_البحرين",
+        "#سياحة_البحرين",
+        "#VisitBahrain"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "ancient stone fort silhouette against a glowing sky, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, deep sea blue, sunset coral, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "Bahrain fort sunset",
+        "ancient fort stone wall",
+        "heritage fortress drone"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QMFRhOTF6bGJISG5PQkcydnE3ZzVyQ29MZjJsRFI5bmtqUEhpNkdCVzQyQWMtN1lkUWNsdE9ZYzl6ZUp3NDFwM3JESXRyX0lBdS1nT2xiMUdkS3kwZnBqMm13RVpDaUJ2Z0JSSmcwNnBYTU4ya2lDMEJpdlBIRnc?oc=5"
+      ]
+    },
+    {
+      "post_id": "D37-04",
+      "format": "carousel",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "16:00",
+      "topic_key": "henna-unesco-heritage-list",
+      "title_internal": "Henna joins UNESCO heritage list",
+      "hook": "الإمارات والسعودية: الحناء في اليونسكو",
+      "script": [],
+      "slides": [
+        {
+          "n": 1,
+          "headline": "الحناء دخلت قائمة اليونسكو",
+          "body": "الإمارات والسعودية ضمن القصة… شنو التفاصيل؟",
+          "visual_prompt": "hands decorated with intricate henna patterns resting on sand-colored fabric, Gulf, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, sunset coral, pearl white, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "الإمارات والسعودية",
+          "body": "الدولتان ضمن الدول المنضمة لقائمة الحناء.",
+          "visual_prompt": "close-up of henna cone drawing on a palm, UAE and Saudi style, warm light, cinematic, photorealistic, 35mm, warm golden light, sand gold, palm green, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "ومعهم الهند",
+          "body": "الهند انضمت أيضاً إلى القائمة.",
+          "visual_prompt": "ornate henna design on open hands over soft cloth, golden hour, cinematic, photorealistic, 35mm, warm golden light, sunset coral, sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "14 دولة أخرى",
+          "body": "على القائمة نفسها 14 دولة أخرى.",
+          "visual_prompt": "row of henna-decorated hands from behind arranged in a circle on a sand surface, warm light, cinematic, photorealistic, 35mm, warm golden light, sand gold, pearl white, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "قائمة اليونسكو",
+          "body": "تراث الحناء يحصل على اعتراف عالمي.",
+          "visual_prompt": "henna powder bowl and cone on a wooden tray, warm light, cinematic, photorealistic, 35mm, warm golden light, palm green, sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "تراث خليجي نفتخر به",
+          "body": "التفاصيل الكاملة في الرابط بالبايو.",
+          "visual_prompt": "Gulf heritage patterns and henna hands at sunset, cinematic, photorealistic, 35mm, warm golden light, sunset coral, sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 7,
+          "headline": "احفظ وشارك",
+          "body": "شاركها مع ربعك وتابعنا للمزيد.",
+          "visual_prompt": "henna-decorated hands holding a small bowl against golden sky, cinematic, photorealistic, 35mm, warm golden light, sunset coral, sand gold, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "frames": [],
+      "caption_instagram": "الحناء دخلت قائمة اليونسكو للتراث ✨\nالإمارات والسعودية والهند انضمت إلى القائمة.\nومعهم 14 دولة أخرى.\nتراث خليجي يستاهل الفخر.\nالتفاصيل في الرابط بالبايو.\nاحفظ وشارك مع ربعك.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#الخليج",
+        "#السعودية",
+        "#الامارات"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "hands decorated with intricate henna patterns resting on sand-colored fabric, Gulf, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, sunset coral, pearl white, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "henna hands close up",
+        "henna cone drawing",
+        "traditional henna art"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbnloM2lBVmtPMzVlTjF1UmxWWTN4RW9uLWlxZ1ZPSFZ3XzBaMDJIbWdhVldycmh3U0VMYXNpb0dxU0txbGlzWXBIZUZnanpjY1hrTmpROUptczg3SERTbEMwR19LZUQteEN1MFVUU2NCd2t5MVRQdGQ0c1BxRlpRNXZsVDhsYXJKQ0JnM3lPVkZnejVXMGU2eWx2NkhCQmE10gGmAUFVX3lxTE9URGRxdm9tajcwS1diMzdHRUtLS1ZJck1DZmNfRGhNSjEtMllJaGV4RnBpRGlHaW9QX0o5b0dkUWZMYUFWYWViZmNaTmloODlGVHh6TGpkY3VHa0EyTUdqY1VoR3AwQVBhYU1jclJydEs4YXUxa0xNYjg1dWpQUmpOeTRjWTNfZFVBZWRVTGYxcFpMQkoxV0Q2OE1iLTVPVVlPa01JSlE?oc=5"
+      ]
+    },
+    {
+      "post_id": "D37-05",
+      "format": "story",
+      "region": "bahrain",
+      "post_type": "info",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "18:00",
+      "topic_key": "reem-alotaibi-ice-fellowship",
+      "title_internal": "First Bahraini woman ICE fellow",
+      "hook": "أول بحرينية تنال زمالة «ICE»",
+      "script": [],
+      "slides": [],
+      "frames": [
+        {
+          "n": 1,
+          "text": "أول بحرينية تنال زمالة\nمعهد المهندسين البريطاني «ICE» 👏",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "engineering blueprints and a hard hat on a desk near a window, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, pearl white, sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "Reem Al-Otaibi\nفخر يستاهل الاحتفاء",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "silhouette from behind of an engineer looking at a modern Bahrain skyline at sunset, cinematic, photorealistic, 35mm, warm golden light, sunset coral, deep sea blue, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "شنو رسالتك لكل بنت تحلم بالهندسة؟\nالتفاصيل في الرابط بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Quiz or question box: رسالتك لمهندسات المستقبل",
+          "visual_prompt": "modern Bahrain skyline at golden hour with soft glow, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sand gold, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "أول بحرينية تنال زمالة معهد المهندسين البريطاني «ICE» 👏\nReem Al-Otaibi… فخر يستاهل الاحتفاء.\nالتفاصيل في الرابط بالبايو.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#إيجابية_البحرين",
+        "#ريادة_اعمال"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "engineering blueprints and a hard hat on a desk near a window, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, pearl white, sand gold, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "engineering blueprints desk",
+        "construction site sunset silhouette",
+        "Manama skyline golden hour"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Fc0g4Q3pmb0JjbFA2dnNWVG40Q0p4YWdFSmxrYnRmM0JxdUh2bDVKQW1TVXR6NHVPRnhlNUt4WjFEaUMzbF9lYUxib1dYaWk0NmVJaEpjYzVvNXM3bUY2Y1NUaw?oc=5"
+      ]
+    },
+    {
+      "post_id": "D37-06",
+      "format": "reel",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "time_local": "20:30",
+      "topic_key": "heritage-village-festival-dec-26",
+      "title_internal": "Heritage village reopens until 26 December",
+      "hook": "وين نروح الويكند؟ القرية التراثية 🏺",
+      "script": [
+        {
+          "t": "0-4s",
+          "on_screen": "وين نروح الويكند؟ 🏺",
+          "vo": "وين نروح الويكند؟ القرية التراثية فتحت أبوابها!",
+          "visual": "slow push-in on textured heritage stone wall at golden hour, Bahrain"
+        },
+        {
+          "t": "4-10s",
+          "on_screen": "القرية التراثية تفتح أبوابها\nللزوار",
+          "vo": "القرية التراثية رجعت تستقبل الزوار.",
+          "visual": "wide shot of a heritage village alley in warm light, out-of-focus visitors from behind"
+        },
+        {
+          "t": "10-16s",
+          "on_screen": "ضمن مهرجان\nحتى 26 ديسمبر",
+          "vo": "وذلك ضمن مهرجان يستمر حتى 26 ديسمبر.",
+          "visual": "hand touching a carved wooden door, warm light"
+        },
+        {
+          "t": "16-22s",
+          "on_screen": "26 ديسمبر | القرية التراثية\nتراث بأجواء الويكند",
+          "vo": "تراث وأجواء حلوة، تناسب الويكند مع العايلة والربع.",
+          "visual": "silhouettes from behind walking between stone walls at sunset"
+        },
+        {
+          "t": "22-28s",
+          "on_screen": "احفظ الفيديو وشارك ربعك\nالتفاصيل في الرابط بالبايو",
+          "vo": "احفظ الفيديو وشاركه مع ربعك، والتفاصيل في الرابط بالبايو.",
+          "visual": "slow pan across heritage rooftops with sunset sky, end on pearl-white clean frame"
+        }
+      ],
+      "slides": [],
+      "frames": [],
+      "caption_instagram": "وين نروح الويكند؟ 🏺\nالقرية التراثية فتحت أبوابها للزوار ضمن مهرجان يستمر حتى 26 ديسمبر.\nتراث وأجواء حلوة.\nالتفاصيل وطريقة الحضور في الرابط بالبايو.\nاحفظ المنشور وشاركه مع ربعك.",
+      "caption_tiktok": "وين نروح الويكند؟ 🏺 القرية التراثية فتحت أبوابها للزوار ضمن مهرجان حتى 26 ديسمبر. التفاصيل في الرابط بالبايو.",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#فعاليات_البحرين",
+        "#تراث_البحرين",
+        "#ويكند"
+      ],
+      "audio_suggestion": "upbeat khaleeji percussion remix with warm oud accents",
+      "visual_prompts": [
+        "heritage village stone alley, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, sunset coral, palm green, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "heritage village alley sunset",
+        "traditional stone houses Gulf",
+        "carved wooden door close up",
+        "Bahrain old town golden hour"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lTzhtcmNHZlBBUjNxeGtFQTdSbjEycm1zOHVueno1NEhTd0xPc3daTC1OaEtWdGdGMmZVSkRYR1JTRGdfWjRyNHZUaThmUldDcEFEaV9QdEZyTnNqdW5EU0oxYw?oc=5"
+      ]
+    },
+    {
+      "post_id": "D37-07",
+      "format": "story",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "21:30",
+      "topic_key": "abu-dhabi-gp-2026-schedule",
+      "title_internal": "Abu Dhabi GP 2026 schedule published",
+      "hook": "جدول جائزة أبوظبي الكبرى 2026",
+      "script": [],
+      "slides": [],
+      "frames": [
+        {
+          "n": 1,
+          "text": "أبوظبي – الإمارات 🏁\nنزل جدول جائزة أبوظبي الكبرى 2026",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "empty racing circuit at dusk with glowing lights, Abu Dhabi, UAE, dusk, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sunset coral, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "مواعيد التجارب والتأهل والسباق\nمع رابط البث المباشر",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "close-up of racing tyres and asphalt under warm track lights, Abu Dhabi, evening, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "من ربعك اللي بتتابع معاه السباق؟\nالتفاصيل في الرابط بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: تتابع السباق؟ (أكيد / بشوف الملخص)",
+          "visual_prompt": "silhouettes from behind of a crowd out of focus watching a night race, UAE, night, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sunset coral, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "أبوظبي – الإمارات 🏁\nنزل جدول جائزة أبوظبي الكبرى 2026 مع أوقات البدء ورابط البث المباشر للتجارب والتأهل والسباق.\nالتفاصيل في الرابط بالبايو.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#الخليج",
+        "#الامارات",
+        "#ويكند"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "empty racing circuit at dusk with glowing lights, Abu Dhabi, UAE, dusk, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sunset coral, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "racing circuit at night",
+        "formula race track lights",
+        "race tyres close up"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRDc4MHpHZkpnMmptOFgtcmhIZXltWDdRb3pZMjkydWVBSE1LMlhDX1ZUQi1NV3Z0UlgydVBKY29ldkhoMU5JWlBmX09EbjlQVzczaUx5QzR3MExJYzFZbklSMjE1c0dpQjdZS3NqeGkzVEVHX2xfYVZRUjN6b2l1S280azhnSDZXZTdnRzNYMjJlLXZ1THh3VWRjcVNwUVdia3dpV3o5U2ktNlpfdVhRRHBNb1JCVVZpQ2VjeVpFSmJObVlMWTk1SWY2c2ZXM1ZtajI1dERNLUZJQQ?oc=5"
+      ]
+    },
+    {
+      "post_id": "D37-08",
+      "format": "carousel",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "22:30",
+      "topic_key": "city-centre-bahrain-winter-rewards",
+      "title_internal": "City Centre Bahrain winter rewards",
+      "hook": "مكافآت شتوية في مهرجان التسوق",
+      "script": [],
+      "slides": [
+        {
+          "n": 1,
+          "headline": "مكافآت شتوية تنتظرك",
+          "body": "مهرجان التسوق في البحرين… مين وراها؟",
+          "visual_prompt": "modern shopping mall atrium with warm lights and winter decor, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, pearl white, sunset coral, sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "مهرجان التسوق في البحرين",
+          "body": "المهرجان يرجع بأجواء شتوية.",
+          "visual_prompt": "elegant shopping bags on a marble floor in warm mall light, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, pearl white, sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "City Centre Bahrain",
+          "body": "المجمع يقدّم مكافآت شتوية ضمن المهرجان.",
+          "visual_prompt": "large modern mall exterior at sunset, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "Al Salam Bank",
+          "body": "والعروض بالشراكة مع Al Salam Bank.",
+          "visual_prompt": "hands holding a gift box and a shopping bag, warm mall lights, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, sand gold, sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "مكافآت الشتاء",
+          "body": "ويكند وأيام الشتاء تستاهل تبدأ بعروض حلوة.",
+          "visual_prompt": "festive winter shopping display with warm lights, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, pearl white, sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "وش المكافآت بالضبط؟",
+          "body": "التفاصيل في الرابط بالبايو.",
+          "visual_prompt": "glowing mall corridor reflections on polished floor, Bahrain, night, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 7,
+          "headline": "احفظ وشارك",
+          "body": "لا يفوتك، وشارك ربعك.",
+          "visual_prompt": "Bahrain skyline at dusk with warm lights, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sunset coral, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "frames": [],
+      "caption_instagram": "مكافآت شتوية في مهرجان التسوق 🛍️\nCity Centre Bahrain وAl Salam Bank يقدّمان مكافآت شتوية ضمن مهرجان التسوق في البحرين.\nلا يفوتك.\nالتفاصيل في الرابط بالبايو.\nاحفظ وشارك مع ربعك.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#فعاليات_البحرين",
+        "#ويكند"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "modern shopping mall atrium with warm lights and winter decor, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, pearl white, sunset coral, sand gold, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "shopping mall atrium evening",
+        "shopping bags close up",
+        "winter sale festive lights"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10MWRjVlVhQnZvQkt0bWdWTURVY1dUVk5hLVJ4aDVhNXVFRXJaZW1Nc25SNHliRUE3S0tXTW5jbVlBZ09ON2tIdVRoOUJiOWN3STNncndmU05ieEZtM3c?oc=5"
+      ]
+    }
+  ],
+  "day_theme": "beaches, islands, nature, family (applies to the Bahrain posts)",
+  "held_topics": []
+}

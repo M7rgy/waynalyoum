@@ -1,0 +1,436 @@
+[
+  {
+    "id": "d5e52b8c",
+    "decision": "approve",
+    "reason": "Positive Bahrain festival; dates still TBC, no cancellation reported",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Muharraq Nights festival is planned on the Pearling Path in December 2026; dates to be confirmed.",
+        "source_url": "https://www.bahrain-confidential.com/bahrain-events-2026-guide/"
+      }
+    ],
+    "event_date": null,
+    "venue": "Pearling Path",
+    "angle": "مهرجان جديد على طريق اللؤلؤ بالمحرق في ديسمبر، احفظ الموعد وتابعنا للتفاصيل"
+  },
+  {
+    "id": "e0c68a5e",
+    "decision": "approve",
+    "reason": "Bahrain shopping festival promotion at a named mall; positive community event",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "City Centre Bahrain and Al Salam Bank are offering winter rewards as part of the Bahrain shopping festival.",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JdDFjZFZVYUJ2b0JLdG1nV01EVWNXVFZOYS1SeGg1YTV1RUVyWmVtTXNuUjR5YkVBN0tLV21OY21ZQWdPN2tIaHVUOUJiOWN3STNncndmU05ieEZtM3c?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "City Centre Bahrain",
+    "angle": "مهرجان التسوق يرجع بمكافآت شتوية، ويكند يستاهل تبدأ من السيتي سنتر"
+  },
+  {
+    "id": "d53a3e5f",
+    "decision": "approve",
+    "reason": "Heritage and youth space opening at Layali Muharraq; positive cultural news",
+    "category": "heritage",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "«Bayt Lami'» is a space at Layali Muharraq that brings Bahraini heritage together with youth creativity.",
+        "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVVzN3UDZER21CN1RRRkFzeW41ejJSWXpRUmF2bWh6MS1VM0lneGdUVTkyUzhDNjg1dkhhdl9hVWFiVUdjdUJPOXlYbW50b01qV054U1Q2ZXhOU09Zb0tTeXFrTmpzclBW?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "ليالي المحرق",
+    "angle": "بيت لامع: التراث البحريني بروح الشباب في ليالي المحرق"
+  },
+  {
+    "id": "c2685c12",
+    "decision": "approve",
+    "reason": "Major UAE sporting event schedule; positive sport news",
+    "category": "sport",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Abu Dhabi Grand Prix 2026 schedule published with start times and live stream for practice, qualifying and race.",
+        "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRDc4MHpHZkpnMmptOFgtcmhIZXltWDdRb3pZMjkydWVBSE1LMlhDX1ZUQi1NV3Z0UlgydVBKY29ldkhoMU5JWlBmX09EbjlQVzczaUx5QzR3MExJYzFZbklSMjE1c0dpQjdZS3NqeGkzVEVHX2xfYVZRUjN6b2l1S280azhnSDZXZTdnRzNYMjJlLXZ1THh3VWRjcVNwUVdia3dpV3o5U2ktNlpfdVhRRHBNb1JCVVZpQ2VjeVpFSmJObVlMWTk1SWY2c2ZXM1ZtajI1dERNLUZJQQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "جدول سباق أبوظبي الكبير 2026: وين تتابعه مباشر؟ التفاصيل بالبايو"
+  },
+  {
+    "id": "036995f4",
+    "decision": "approve",
+    "reason": "Bahraini engineer's professional achievement; positive tech and youth story",
+    "category": "tech",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Reem Al-Otaibi is the first Bahraini woman to earn fellowship of the British engineering institute «ICE».",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Fc0g4Q3pmb0JjbFA2dnNWVG40Q0p4YWdFSmxrYnRmM0JxdUh2bDVKQW1TVXR6NHVPRnhlNUt4WjFEaUMzbF9lYUxib1dYaWk0NmVJaEpjYzVvNXM3bUY2Y1NUaw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "أول بحرينية تنال زمالة معهد المهندسين البريطاني، فخر يستاهل الاحتفاء"
+  },
+  {
+    "id": "f14f0bc2",
+    "decision": "approve",
+    "reason": "Positive international feature on Bahrain's ancient fort heritage",
+    "category": "heritage",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "NPR feature «Greetings from Bahrain» highlights Bahrain's ancient fort as a landmark that has stood through many empires.",
+        "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QMFRhOTF6bGJISG5PQkcydnE3ZzVyQ29MZjJsRFI5bmtqUEhpNkdCVzQyQWMtN1lkUWNsdE9ZYzl6ZUp3NDFwM3JESXRyX0lBdS1nT2xiMUdkS3kwZnBqMm13RVpDaUJ2Z0JSSmcwNnBYTU4ya2lDMEJpdlBIRnc?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "البحرين في عيون NPR: قلعة عمرها قرون تحكي سالفة الإمبراطوريات"
+  },
+  {
+    "id": "666b307d",
+    "decision": "approve",
+    "reason": "GCC heritage recognition on UNESCO list; positive culture news",
+    "category": "heritage",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "UAE, Saudi Arabia and India join 14 other nations on UNESCO's henna heritage list.",
+        "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbnloM2lBVmtPMzVlTjF1UmxWWTN4RW9uLWlxZ1ZPSFZ3XzBaMDJIbWdhVldycmh3U0VMYXNpb0dxU0txbGlzWXBIZUZnanpjY1hrTmpROUptczg3SERTbEMwR19LZUQteEN1MFVUU2NCd2t5MVRQdGQ0c1BxRlpRNXZsVDhsYXJKQ0JnM3lPVkZnejVXMGU2eWx2NkhCQmE10gGmAUFVX3lxTE9URGRxdm9tajcwS1diMzdHRUtLS1ZJck1DZmNfRGhNSjEtMllJaGV4RnBpRGlHaW9QX0o5b0dkUWZMYUFWYWViZmNaTmloODlGVHh6TGpkY3VHa0EyTUdqY1VoR3AwQVBhYU1jclJydEs4YXUxa0xNYjg1dWpQUmpOeTRjWTNfZFVBZWRVTGYxcFpMQkoxV0Q2OE1iLTVPVVlPa01JSlE?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "الحناء تدخل قائمة اليونسكو، تراث خليجي يستاهل الفخر"
+  },
+  {
+    "id": "7927423e",
+    "decision": "approve",
+    "reason": "Heritage village reopens for festival visitors; positive local event",
+    "category": "heritage",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "The heritage village has reopened to visitors as part of a festival running until 26 December.",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lTzhtcmNHZlBBUjNxeGtFQTdSbjEycm1zOHVueno1NEhTd0xPc3daTC1OaEtWdGdGMmZVSkRYR1JTRGdfWjRyNHZUaThmUldDcEFEaV9QdEZyTnNqdW5EU0oxYw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "القرية التراثية",
+    "angle": "القرية التراثية تفتح أبوابها لزوار المهرجان حتى 26 ديسمبر"
+  },
+  {
+    "id": "4817a893",
+    "decision": "reject",
+    "reason": "Destinations are European, outside GCC scope",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "4 مناطق أوروبية تجمع الترفيه والتسوق والمغامرات “وين وبكم”.. تجارب استثنائية وألعاب وعروض حية لجميع أفراد العائلة - شبكة تواصل الإخبارية",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2MW5pdHZzNU5lU05HemV4YWJna05Jc25ydkticW1zZDBSQXJMZmYwQkN0Ym9vOVBSQkh3VWZ2MDI0MC1DbkxfeUJCUHJURm4wcnI4?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "cf747092",
+    "decision": "reject",
+    "reason": "Duplicate of d53a3e5f story",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "«بيت لامع» يفتح أبوابه في «ليالي المحرق».. مساحة تجمع التراث البحريني بإبداعات الشباب - Alayam.com",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DcWlvUEk4THZPTUtmNnBtaWVFX1doeEg1aUpGVTRnbmItbUcwOXVFSEhUbWhmbXpLcGpfejFMcUttQ3o0WjF3X1JQSTEtOE9XdmxvSDFsWngxSDYweFF2d3FWQQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "830af006",
+    "decision": "reject",
+    "reason": "Royal figure's statement; patronage-led news",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "سمو الشيخ خليفة بن علي: مقومات “الجنوبية” تعزز استضافتها للفعاليات ودعمها للمشاريع المحلية والأسر المنتجة - جريدة البلاد",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0za1ZDbk44bFpNVFRIbzZzcC0tUHk2T0JNaEhmV2FlRlFGNzJxS0JWREFaTF9BLVlkMHAtdFNic3NWNTFmbV9xV2lEQnBuX2ttLUU5ZmhGaWxzRDZfaTBaYnZGQ1BHQ2N1a2pZVmNETTFpZw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "1b8528aa",
+    "decision": "reject",
+    "reason": "Government official as subject of opening news",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "محافظ المحافظة الجنوبية يفتتح مهرجان «وندر فستيفال» الترفيهي والتسويقي في نسخته السابعة - Alayam.com",
+        "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94b3ktOVBPbE5kaU51VFNFcVBrWG1QTDhrVFdUT2JaSnEzMVFiMV9pcDFFMG9OYU5VZGgwa2U3ZXg2VGVNcm00Vk9Vb29OM002X09GWFlSQy0yNlFpZ3E2LVNQeWVEV1lRRFE?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "838c83ff",
+    "decision": "approve",
+    "reason": "Positive community initiative in Qatar, verifiable from title",
+    "category": "community",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Qatar creates autism-friendly spaces",
+        "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUlVRbS0wUTlhaXo1eTJuVkhCZGI5TFBhbUtiWGFVN3l4YWRMRVRqTW9DeGNxMUFsWTJIWmpyb0FOOE1WRXNRRzRRRnRxT3VYbl84bnVoOTV5bTlfc2Z6VTltMndtTDZLVmZCdmwyOTJWT2JmM0FpZG5tajFPbWQ2aGQ4QQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "مساحات صديقة للتوحد في قطر: خطوة تستاهل الإشادة، والتفاصيل بالبايو"
+  },
+  {
+    "id": "1c182085",
+    "decision": "approve",
+    "reason": "Bahrain art exhibition opening; subject is the exhibition",
+    "category": "art",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Bahrain Trust foundation opens the fourth edition of the «بورتريه المرأة البحرينية» exhibition",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJQW1DWnRON2tLaXBjQ1JHd1Fhb2lVQVI2R2pOQ0JvVGw3bkpYWXpvRVZOX3FkWjY3d1pVR0I0QVdSQ0NvX3EwcFkzM295UnRTZnUydFhpeVozYUpQMXZvekxhaw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "بورتريه المرأة البحرينية: معرض يحكي قصص نساء البحرين، والتفاصيل بالبايو"
+  },
+  {
+    "id": "3298b805",
+    "decision": "approve",
+    "reason": "Sporting achievement held in Bahrain, verifiable from title",
+    "category": "sport",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Oluwafemiayo wins his fifth world title",
+        "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ2dIenlrTU9WM2p0UnVPYmJWU3ZZNlRVX19hNDZNYU5oSFJIVUJkNWw5TlMzN0o4czR5cmpiWFZuNGxSX2ZpUTNhcUhob0pSek4ySElBN04zNGxCRm5NUEJ3RTFCMFFOTmJsd0NqV2xyaHAzSWVqaFZkX3F1QUFaY3BPNElqQQ?oc=5"
+      },
+      {
+        "fact": "Lifted 495kg in Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ2dIenlrTU9WM2p0UnVPYmJWU3ZZNlRVX19hNDZNYU5oSFJIVUJkNWw5TlMzN0o4czR5cmpiWFZuNGxSX2ZpUTNhcUhob0pSek4ySElBN04zNGxCRm5NUEJ3RTFCMFFOTmJsd0NqV2xyaHAzSWVqaFZkX3F1QUFaY3BPNElqQQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "495 كيلو وبطولة عالمية خامسة… والبطل في البحرين، التفاصيل بالبايو"
+  },
+  {
+    "id": "eac29735",
+    "decision": "reject",
+    "reason": "Egypt is outside GCC scope",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "مصر ضمن الأربعة الكبار.. خريطة أكثر الدول العربية استقبالًا للسياح الدوليين في 2025 - خاص عن مصر",
+        "source_url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPb0VqUXNJS1lKcUFGRUV6V2UxaE5idVRYN1hhWFhBUm1YdzRhZm41SDk5WTBZYmtXNFNPV2VNMUtjYXh4WV9BSkNmR3JwbUlsQUhWc09RZElQck9QUkdqVUR4RWR3REM4TFl6RmtpNUhpbjYwVDFnaHlrS2c4N2hRZEtCbXNoR0I1aE1xc3k5N09Td0Z2c0kwM01VMU5vTW8xemxpT0NiRElYY2hkSzF3Ti1DX3I1cWxVU3E2eXp3bWhBQjZNSUpEeV90eWF3cFowYy1iZGxuNGNpT3N5OUV0c3VDYVpUcnpmejhmUDhqMndjZDJuOU9udkVrTVdocnBDRXBHcnIzNlJBVlFpbW9kWHhaeFAxdUVVb1N1RmpTYXM1VWZ6bTNpYXkzUDN2SHM1cm1WOGw5NmdDbHpEUHNIeHVR?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "c698fa6d",
+    "decision": "approve",
+    "reason": "Bahrain GP livestream guide; major Bahrain sport event",
+    "category": "sport",
+    "region": "bahrain",
+    "risk": 2,
+    "facts": [
+      {
+        "fact": "Bahrain GP 2026 livestream guide: how to watch F1 for free",
+        "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnb0NUeUNhTmg2cWRkRlByR0JaUWdLWDM1eVgzaFNGQzZ2U2hhOGNSa3c5MEk1MmVfLUh6bUpobTRFTWpmWHFrMUdRVllVM0stM1BmZm9fNGt3T2JPN0dRS25YbXdZUGxzY212dVNJaU5KU0k?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "فورمula 1 في البحرين ومشاهدتها مجاناً؟ التفاصيل بالبايو"
+  },
+  {
+    "id": "60b2c88b",
+    "decision": "reject",
+    "reason": "Syria is outside GCC scope; official statement",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Syria calls for stronger Arab research partnerships and investment in innovation - سانا",
+        "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpdV9URGF2dmJWYnQyN2NEVE9KeUdEZDVJNzFETkxfZ1oweWphNTYzUVB6SWFJblZTWFA0VDVOY1NpbWhmTWpSNDRsczBNUQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "94979d0b",
+    "decision": "reject",
+    "reason": "Security-department participation; government-linked, ambiguous",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "حارب الشامسي يشارك «التحريات» فعاليات تحدي دبي للياقة 30×30 - شبكة تواصل الإخبارية",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hQjVnZlZEb0M3ckhvS0xFZm9mOHExV3ItN0ZYckRSOV9DcVBqRTZLMWYyb0tiVVpEN1VUcWF5NlozbzJFNHJTRTFUMExTWGFBb2hN?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "e72b11c5",
+    "decision": "reject",
+    "reason": "Celebrity-centred story; no clear event focus",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "محمد إمام على خشبة المسرح للمرة الأولى في موسم الرياض - annahar.com",
+        "source_url": "https://news.google.com/rss/articles/CBMixANBVV95cUxOX1c4X2lQLWdhZFJhV0pCajltVURHQzB5eFg5ZnladFZlUzhjOTVPdEtSX1FLQjJZcDVHM0Jjb2Z2ckZLamZvSElDYkJuUGZXeWEyX2tWeUpxeGdmajd6V0tweEZWSmpQRlh5Vi1FTlhyWDk0LVY5TGxCMVpZS2hCWHFGc3M0dE93SDdFalhxVTlvNnBIVHJ2UGZieklwbjQ3UDRkcDhfdko3bGdFRlBUVXFzbUxvWlJ6dlVRUGF2R3ZTRmtaRTZwN2lDMXdHSk5SRlB6T3YzaUlMTFFtWFFOeUFFc25aTG5tVHl4NV9HdEFScW90dEhSelRia3FUbjZ2ek9kX3Z1ZWpYV1lVQlBfWUI3elFwOTRLTUVGbTVLQV9HSVM2U3JLMGpvSHR5TW1jaGRIZWloZzJmYVhlcXlCRHkwUFVudE1rSi1DUlFnNnVrSlNyOS04WFJIeDNxWnprRmZ0ajI4YkdrMmtRSUF1b2NfWWUzQmExVE14NzhVY0JaMFI3NWlkelA4cm5NOV9SYnZheUdVYllwb1cydi1pZGxvODNrX3Q2RmI2TE51T1pTVldMTjhONzBJbkk5eEZQWDA3RA?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "082f06be",
+    "decision": "approve",
+    "reason": "Verifiable Riyadh Season stage performance; positive entertainment event news.",
+    "category": "event",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "محمد إمام يعتلي خشبة المسرح للمرة الأولى في موسم الرياض",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UUEhVSVd1V2Z6R2V6eDRKckp4QmU3Y0ZyaU1ZY2V1aFRYVTVrWGRqcnRXNjVXdDNiYUZhUTh6eVB6a25qWWJvMENTQlBaZ01naGJZ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "لأول مرة على مسرح موسم الرياض... الكل يبي يحضر، والتفاصيل بالبايو."
+  },
+  {
+    "id": "af3aad0b",
+    "decision": "approve",
+    "reason": "Major Riyadh Season boxing event with two main-event matches; positive sport news.",
+    "category": "sport",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Riyadh Season Zuffa Boxing 14 features two huge main event matches in Saudi Arabia",
+        "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IOGpXcE43YjcxWjZOMXFjUVVScHhSVjNCMVRQczIxa2xib2oxVm5wRUp6WDd2RmZVcWlhUVRBd0puQURvWkxRT0JrUjV2WlQ2SFRtMU9WekNrT1R6RkxnMzBvMkpJQ1RFQl9IUA?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "ليلة ملاكمة كبيرة في الرياض... الويكند هذا للرياضة والحماس."
+  },
+  {
+    "id": "ccb7a15f",
+    "decision": "approve",
+    "reason": "Concrete cinema opening within a five-branch expansion; positive community news.",
+    "category": "event",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "العثيم مول الربوة يفتتح موڤي سينما",
+        "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vXy1ScEhXYzdGOHozbTNDMUJRcEpObWx4RWw5dE5XX19nVnJUejNpTmZhSWtOb1V1d1Vsbk56Z01JWXNoaGExMnBuUG1kSEFG?oc=5"
+      },
+      {
+        "fact": "الافتتاح ضمن خطة توسع تشمل خمسة فروع بالمملكة",
+        "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vXy1ScEhXYzdGOHozbTNDMUJRcEpObWx4RWw5dE5XX19nVnJUejNpTmZhSWtOb1V1d1Vsbk56Z01JWXNoaGExMnBuUG1kSEFG?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "العثيم مول الربوة",
+    "angle": "سينما جديدة في الربوة؟ يا هلا بالويكند، وشنو تشوفون أول؟"
+  },
+  {
+    "id": "77bc6f6f",
+    "decision": "approve",
+    "reason": "Riyadh Season live appearance with audience; positive entertainment event news.",
+    "category": "event",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "محمد إمام وعبدالناصر درويش يلتقيان جمهور موسم الرياض",
+        "source_url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxOZFdDdmEzUm10bURoTEtfZzduSkJaM1pKWU00elJTTDRMcGs0QVhKTUgxQ3N3U1YxVUNsY21sdEVDZmN4MmV1R1pzbndtcFBtYlgybV9BdXA3WmlFRzNwQjFYLXBzZ2RtNlRzTnRjemdmYWdIOXJGSURpbFhNaGNtN0Q5Y3dBOEd4WjVuQVNnVGE0Q19KZkZJTEJWcjZQYUtLT00zVkcyN2FTSEJNNFc3SkRVblJOZndyekNzakhiSXFfVG1HZHlrREQ1ak1VS2N3cG40YV92ZzlrQndmb19Da3JraEhaVHZzckJsWkpNczJkMUlqVHhOSTFfcjd1Q0dkUVpka0JUU3Q5QlFEQUtNdUxHVGcwdWNEVGpCSGV0SnRnODhfaVBJNFRPU3MyRkotVkktOTlTRTVmNkszZXFVVHpTc2FTbU5OWnhHcW84d2Rrc2FwYkJUbFJEUW9kTFhaOC01UmJsSVptV1pDdVluNjdJS2ltU256WW9vY0d3YTVibWd3RzNEYkdmSUpQNnlGSHRLUWdnVk1ZcDB5bUVRTnlkUlVUNmIzVWdZYW90bVlTS1h6X3pURVp4bTBKXy00QTc1alpjRkJkN2pMVUgtbGhmZXBvV2JyZENqYnJEVdIB5ANBVV95cUxOcGg0eG9hdkdNUm1pLXJfWWg4Mkw1MlZxWG5rTzF4cVgzYmtqQkxLU1B3enhQbDVVa2NGOVgtQko5bWlHMmI3WjdaRnlUcjBoTlI3R25DU2ZJcllIeVFYRmdIWUFLWmxCQm9pZXdRNGoyR01tNG91Zi1sR3ZMdDlzQ0pNZXBxeFQ0eTJnY0hnSUZjbTN6QkhOUHJadW1VdG92VHAxOVZkVzFiZDlmOFlXb0tDRHdmWmNJMW1BTVBwQkFRdTU5LXdmVXRlUklRRE02Z2lvem55NnNjcGl2WkhRTWxQZGNqeE9YOTlmMzF1VHFQSjI2NV9MRll6WkdVTkFUZ0hXUzdqVmw5YS11a21QcWRtblZxb1RUdGlxTGZTZFhsU2Fyc29wMVMzcVFOUllwWGlqTWRzWUpBc0xsSTdnVVZYUl9wMTVDWXYyZWJjYUstUS1IUDI0MFRsWTBRWmNjYXFWOXVpQlJTb3F4OE5veTkzT0puMUhhQ0x4ZU8tbVRPaE01bGthbW1JelRqbWp4NlY0LXlCLVJUMmdSWjlVWXBkYmlBZDJpRzNJS0IzX3dFRUVBMThOSUxVcy1fMzZSdW5NUFg5NTlaUGhELWhaOFNUTlBUMmJORVZkWmVFVkdFVmdt?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "موسم الرياض يجمع النجوم والجمهور... شنو توقعكم للقاء؟"
+  },
+  {
+    "id": "1e403e3d",
+    "decision": "approve",
+    "reason": "New Batelco Fitness event at Al Halba; positive sport and community news.",
+    "category": "sport",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "الحلبة تستضيف فعالية جديدة من فعاليات «بتلكو فتنس»",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hTEF2TS1lT0tuZlJweGcxM0FoYThmV0dZTGJ1SnZnZWkteEdyZE5xRnZGclM1U2dLR0k0ZUVyN0xJdEExWHhWM0Z3endhZFlHcFpTLS1oem9mbm9hUlE?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "الحلبة",
+    "angle": "تمرّن وسط أجواء حماسية مع بتلكو فتنس... مين معانا؟"
+  },
+  {
+    "id": "cb46d250",
+    "decision": "reject",
+    "reason": "Vague nostalgic celebrity listicle without specific event details.",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "مع تجدد الموعد.. 7 لحظات لا تنسى لأصالة على مسارح الرياض - بيلبورد عربية",
+        "source_url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxPbEptTFpPUmpsNmpnMVBSVUNhYktpQjFMbUk5MTdxY0hnbTFlcUlSc0lrM1ZPQ2Vya2h0VEJCSTFqQWVnWGVfazJzXzlmS01hamxEclJORGhLRnRvMEJSbU84QVNKdXJWdXdBUnZUSTgtMHQ4ZVgzZkhYa0xoWUlaQ1VUb05wVDZsSnNtTGgwSEVjaWc2cFpBdkpWeHN4RjQxeXV0N3I4OWxFbGlUQVhuMk44ZkRGZjRNbm5Ia3BqQy1fTGxncFNuaEkzdDc4Q0ZMX2FFTlVhckFJbjZ5RGJyV0tfM1VpS0dJaFJYN2M5VnVfN1VTbHJXV0t5blZRQ2dKbmJ6ejFwRUxVSmh3UlZRcURjbmgwWjA3S1NLaFZ5aDk4aWl3WlRVWHBkbThWWF9MOTFENi01QXRSNzhtXzR5MS0xSElBOUxZbkNfSzlSd2Y5WFRvZ1dTdGliOHliTnBuX0xqZ3VQM3hheHZRaVdTbF9RREF4aU5sSGNXOGszMnJ4R05BNEl1Z3YweXVHT1pvRGRuUkZOTGp5N2dHaHFGWlduaDk0Y2ZLeFNVY1BNWlAwNzF2R3F5YXNWMmc3QXk4N0dKNlhvclljUHo2UmJTb2phbEoteVU5bDdhc0sxWnVqUXByd2ctemRZSmxVZmpIVG93RXhDR2dZNnhuZ2dzb0pndDR3ejc5Q2VlTmw1YjlVeUdGVS1oeGFlSmVqN2NXajFOSmstTmE?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "6904931e",
+    "decision": "reject",
+    "reason": "Commercial product launch; corporate PR without community event.",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Daewoong Pharmaceutical officially launches 'Nabota' in Kuwait… Expanding to seven Middle Eastern countries - 머니투데이",
+        "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiSU4tMWk5YTQwY01oeDV3ejBvZXpzRnFhRGdTQ2tyc2dFX3YtV3lKRV9VS1NwMm9sZEg4U2x0WjJNTnFfSHhQclNuWklXdGJHUGpXUlBsU0VuUm1VZmpZZnhoZzRWVDRBM2RoYml3?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "fd1f36d6",
+    "decision": "approve",
+    "reason": "UAE 55th Union Day festivities over 11 days; positive national celebration event.",
+    "category": "event",
+    "region": "gcc",
+    "risk": 2,
+    "facts": [
+      {
+        "fact": "دبي تحتفل بعيد الاتحاد الـ 55 بفعاليات على مدار 11 يوماً",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtcmZKLXI5SzloRUVJamwwVHZadmY5TGtZN0V5cUdpN2Ewam5wRGhseHZVM0U2ek9WRUhVMVFjVGllcUgtY3UwNldkM1ZUTWhtelNV?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "11 يوم احتفالات بعيد الاتحاد الـ55 في دبي... وين تبدأ؟ التفاصيل بالبايو."
+  }
+]
