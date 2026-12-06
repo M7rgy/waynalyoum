@@ -1,0 +1,405 @@
+[
+  {
+    "id": "d5e52b8c",
+    "decision": "approve",
+    "reason": "Bahrain festival on Pearling Path; dates still to be confirmed.",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Muharraq Nights festival takes place on the Pearling Path in December 2026",
+        "source_url": "https://www.bahrain-confidential.com/bahrain-events-2026-guide/"
+      },
+      {
+        "fact": "Exact festival dates are still to be confirmed",
+        "source_url": "https://www.bahrain-confidential.com/bahrain-events-2026-guide/"
+      }
+    ],
+    "event_date": null,
+    "venue": "Pearling Path, Muharraq",
+    "angle": "ليالي المحرق على طريق اللؤلؤ قادمة في ديسمبر، وين بتكون سهرتك؟"
+  },
+  {
+    "id": "d9b5e9b0",
+    "decision": "reject",
+    "reason": "Minister's statement as subject.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "وزيرة السياحة: تنوع الفعاليات والباقات السياحية يعزز جاذبية موسم «أعياد البحرين 2026» - جريدة البلاد",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE82NTRVN1JCUEk0ZVFNcHVIQ0RVTnp1VHhCTlU4ejhzX3BURm94RlAyU3FjcHAwRmFkMHBlRDVVSWNwaDFXMEJZb2JTUUd5RjA5WVhvNFFRT3VRRThGTmFJRWM2MTBPQkRHSmJzUVlFd2F5UQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "cbe2755b",
+    "decision": "reject",
+    "reason": "Royal figure attendance as main subject.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Other Sports: Shaikh Khalid bin Hamad attends conclusion of GCC Padel Cup 2026 - Gulf Daily News (Bahrain)",
+        "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV19yMVVXaWJYc1NBUzdCYVBpTXNtbHV0cjM2cGlsWFkxYTNDYjZkR2c0ZlZWd2doY0Npc09GOGtJTXA0emRPR1B3Q1RmWnRxR25xNmhXTV9aMmJfREktNlJvTWtrYVp5WlpDVlAtQ3psWUdNdWljTGlkak5qUGFITkRLQ19pd3JNZ2dHQ3lGaTlBNW5FWnpTaThSNjlnWm1xeFFQWURQeEg2QQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "4db86cef",
+    "decision": "reject",
+    "reason": "Diplomacy, foreign ministry content.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Manama - Ministry of Foreign Affairs Malaysia",
+        "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd1lWVlJ6cjBfamNaSHNfZG1tVk1OeEVlT0VkY0NDSnBqQVpHRlFQVDZ3bGh0WHAtLURBOFZnd3BrVmNia2JFQ3VfdlMwQXVQelpJVDU0X0JhaGx0TnZidXh3SWpSYmVmLXVJem5mYlVUSXFZaHE3VGNPT2YycnJuc0wzc3doMkc5R2tXbldYUm1BNDJCOFp5S2RnUS1vdHZKSndqczJfS1FOaURuZVRpcTVBczc0Zw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "094a3191",
+    "decision": "approve",
+    "reason": "Concrete positive Oman tourism project with named partners and value.",
+    "category": "tourism",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Arise, WhiteWater and GLE partner on a $260m tourism project in Oman",
+        "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSXZZQTc4XzR3dUo3bEdIdUUxdWhGaVdDMEN2LWRaN2VBVW9SUVd0Q05ZSm9aWThwaHNxaWMtVEtTbzRJMThPMEdEMEdpNTNDWUxfbmp2THRWd0lzOTctVkRMekttUDlTM2RWdWpiVkZCZ3NmZkVRZDdrYXBMbEtJRTFPNy1nc1lvUXoxeW9jYnNKSGtnUWVUc1dKZ1FzbC1hZmUtU0lpYk5TZw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "مشروع سياحي بقيمة 260 مليون دولار في عُمان، وجهة جديدة تستاهل تنتبه لها"
+  },
+  {
+    "id": "847b1654",
+    "decision": "reject",
+    "reason": "Security theme in summary; doubt about scope.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "UAE Business: Gitex Dubai summit to focus on AI race, infrastructure and global security - Gulf Daily News (Bahrain)",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92VG80djhOWXdNLTdNUHlGQkUxQWVieFgxcmtXbU9oZUlOek5FbW5ucnV0enM0dEdLRk0xdzRYVlFqcFExdjdvOGdOOU9yTG5icldR?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "a8e1d8a7",
+    "decision": "reject",
+    "reason": "Title only; no verifiable event details.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Farmers Market - News of Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNlZMTjk5aXUwZ0FxZzVyT0s4OGNheXh4dE9waUtlMDBHUFV6d2doSXlJRnNLNFdoMG5tUVdvWVFIdlFNZFgwdjRkV3VHb1ZKeWUxOG02elR5Ry1yRkNSVUZ1LThjbXVaWDF6emY1OG1vWEtSTkR4VEdyanR1X2JLQkpQdEw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "b17eec18",
+    "decision": "reject",
+    "reason": "Outside GCC; New York restaurant.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "NEW: Noribar Opens Kosher Sushi Restaurant in Manhattan, NY - YeahThatsKosher",
+        "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdy1xR3oyWTJSSk9tUmt3R3hqWmxpT1VzbFQzS1N3dUxxeVdQZ05xenE4UmUxYUVvd2xaZjhfaVp3S3p0Umw5UTlzeEUweGRlMF9JbUU1b0tzUUVrdzNkZXRTUVhmSVhNTFlaVkJVT2RFNWVyUGtLeFJWb282RGtpdkFZckp3eEVTcU90T1hYR2Q?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "c8e70302",
+    "decision": "reject",
+    "reason": "Outside GCC; global motorsport policy.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "FIA seeks to make motorsport more affordable, accessible for young drivers - NST Online",
+        "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcFNFQ0lRc3p4aERMelFtMmZ4UE5WRE81TmpvTzFxYUZzSjdEdkRSQzhwVGwyWW1VTFU4cUlLbmQ0d290cEdzZktlWWI0NkY3SGtzX1FxRVlSYWlRT3l4dWZjd1gydWpNSnZhLW5pUlh3VVQ2VHNuRHhucEFaM1k3V1FoYUJaU0k1ckhWNmRMZExrM1dxNDZRdWZXZFI2VFJYUTRpWHNPYWJDazM0bGYxX1J2eFdGaC10QnVyTFBvTHQ5alUzd2U5RjdFRdIBvgFBVV95cUxOYkk0Z2Z6Y0FLVWpScE5KaGw0WXFiTzlfZ2FSNWJHSXdIV0VubHB4NEV4QU5mVFF0ZHRqQ2pKN21QNUlBZ2hGdkttOXd3UWFlSUdjOFg1X0VubmJPZXNUQmFDYjhwTDRrak5ZMGMteHdaSUd3Tkxfc2l2ajZ2RWFSZ0ozSEFnR2NWWk5uU3RUczZRc1AxMkxyMUxPWkhiNjFXVkc4dXhYdHphU2lzaVJLYUduMDNvc2ZSUTQxai1B?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "9a09c766",
+    "decision": "reject",
+    "reason": "Embassy-led event; diplomatic subject.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "السفارة الأمريكية تفتتح معرض «حمد والقراصنة» ضمن فعاليات مهرجان ليالي المحرق - Alayam.com",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XaDNYd3Y4RmVDOHE1cTVRVERLV05qTldxbW1ZYWF1QWphNThzaUZBTHhqX0N1eDBYLXJBcXBqRUs3TnRkRHpBVU1WVVJxMjYwZk01YXhHdWFMdkN1SVNpdUtrOA?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "4b4cbf30",
+    "decision": "approve",
+    "reason": "Bahrain cinema-heritage exhibition tied to Muharraq nights memory.",
+    "category": "heritage",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "معرض «حمد والقراصنة» السينمائي، حكاية من ذاكرة البحرين",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xc2VsMDluem4tY01iNW9oY2t2clViand3M2lqMk1TQmpuR1FEUG5UcXVGeW83VURBOG1LaFhwQlZrMjl1RGY2TkJuWjB0U0tkT2Vjb181NWFsUEUwNUE?oc=5"
+      },
+      {
+        "fact": "The story returns to the nights of Muharraq (ليالي المحرق).",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xc2VsMDluem4tY01iNW9oY2t2clViand3M2lqMk1TQmpuR1FEUG5UcXVGeW83VURBOG1LaFhwQlZrMjl1RGY2TkJuWjB0U0tkT2Vjb181NWFsUEUwNUE?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "حكاية سينمائية من ليالي المحرق… شنو تعرف عن ذاكرة البحرين؟"
+  },
+  {
+    "id": "4c36c2ea",
+    "decision": "approve",
+    "reason": "Bahrain family festival with animated characters; positive event news.",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "الشخصيات المتحركة تضفي أجواء من المرح على «وندر فستيفال»",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYeFNBQzZyYlc4WnhuQzVHSDE4SzAwRTVYUEJLbHVNRFVYckNaNUdCSWhVam9RSDFEWXg4SVJXNFJISXB5ancxQVF2SmVxSUkxWVBGZjVPVVhSOS1fbE1YWmZwaWd3aVJzdGxBMUZBMEY1QQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "أجواء مرح وشخصيات تحكي لك… وندر فستيفال يستاهل الزيارة. التفاصيل بالبايو."
+  },
+  {
+    "id": "7884a693",
+    "decision": "reject",
+    "reason": "Outside Bahrain and GCC scope.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Himalayan University Receives Philippines Excellence Award 2026 at SYNERGY International Conference - Arunachal24",
+        "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLXFVN2tzdGtMY256UVFFZXh1ajBYQmExcGd1UER5U2Z5b1hTWS1UX2VDYVZSZlpvTHpMLVU2SjFNb3pfWVFwemZWaEQwdXhoQXZHSW8wQ3E0NWwtT1N1Mk0zX3B0cVN1OWxyOVF1WHNoNEV3SGRLMUNNbkJyTjh0cmJqZndsM0NSMDJmb0xDcDRoR05FTzVlci1nRE9vTlNOcTFhczBRNExlRzFMNEg3SlE4eXBkczBxYy1QV3ZjQ1Y?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "2edec573",
+    "decision": "reject",
+    "reason": "Vague headline, no verifiable event or achievement details.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Youth Creativity Takes Centre Stage - News of Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcVZEazBqanBSQmRGODF4Q2szYWRIeDluMUs4V2IxUmFaWnVVLUVOVjlTaDE5YWlBUGQ1VXZ0OWNoT2U2bXBiYmVUTDlLc0xXcFlpNEVkUWx2d0hOS1JKelI4b3RIbzBXSWhFZzNoTU16VnZJcTVGd3J0MXhTd3JBellR?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "0958c0af",
+    "decision": "reject",
+    "reason": "Outside Bahrain and GCC scope.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "J&K Eyes Global Markets: Buyer-Seller Meet Brings 35-Plus Buyers, 100 Sellers Together - ABP Live English",
+        "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQejJnZHk2aWJONjB3Z0h3NmpMcWxNMDFFU3IyTTVLNzRPQ0RoRlNMX0x5aTlYY0Z1dWtqV1k4RktTd0l2WTJCS21Va2dPRlYwYlFiNlZRVDVPU0FTbVFlNWdudGV5YlRWdUw0dDVhZkxwRWFseXREZ05UZFZoOUd2YVZPeEd6WG40cU5JMl9RWjVOal9GTEo1Zm5lOVpfbE9yTHV0alZ3SnIyT3dWNVFIbXNfWHgzRklVRkFMb2J6cWNmaS120gHEAUFVX3lxTFB6MmdkeTZpYk42MHdnSHc2akxxbE0wMUVTcjJNNUs3NE9DRGhGU0xfTHlpOVhjRnV1a2pXWThGS1N3SXZZMkJLbVVrZ09GVjBiUWI2VlFUNU9TQVNtUWU1Z250ZXliVFZ1TDR0NWFmTHBFYWx5dERnTlRkVmg5R3ZhVk94R3pYbjRxTkkyX1FaNU5qX0ZMSjVmbmU5Wl9sT3JMdXRqVndKcjJPd1Y1UUhtc19YeDNGSVVGQUxvYnpxY2ZpLXY?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "8660e53f",
+    "decision": "approve",
+    "reason": "Youth-perspective project on Hawar Islands, Bahrain heritage angle.",
+    "category": "heritage",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "«Hawar Through Young Eyes» features Hawar seen through young eyes.",
+        "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OajdROExqOXZjRGJ0RkJ5ZkRDSHptdjAwUVFFMUdCMS1KNjRQYWJlcHVBREEzWjJJblZZeV92bkwxMFo4MTNPWjVUOGp4bzk0Wk5VTUdaTDVSV0I5WGV4bXRHTloxMGRoQk1ydTREM0JmZDQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "حوار. شوف حوار. شنو يشوف الجيل الصغير في حوار؟ التفاصيل بالبايو."
+  },
+  {
+    "id": "d0215608",
+    "decision": "approve",
+    "reason": "Bahrain Farmers’ Market returns with local farmers; community food event.",
+    "category": "community",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Bahrain Farmers’ Market returns with 39 local farmers.",
+        "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUUJwN19jXy01TFk0QXNzdXhyeUxzZHRGOXRqQTQ1eTItNkVHVWROb1Ixcm5xamp1M21ER1JVSEVhR1F4Rk94SXJYVHo4M1U2SFhkdlFfTkJtdlFDN0VFR0NNeUtJWE0zTzJQSE44MXYwTWk3QmhUNlRpR2g0dEZzLS1fdS0yVDUyX0lXY0RxVF80Zmc2X0ZJYQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "يا هلا بالسوق اللي يجمعك بالمزارعين المحليين. التفاصيل بالبايو."
+  },
+  {
+    "id": "baf593fc",
+    "decision": "approve",
+    "reason": "Tech showcase at Gitex Global 2026 held in UAE; positive news.",
+    "category": "tech",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Acer to showcase AI and gaming technologies at Gitex Global 2026.",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pLVNKdlRTV2tvNmluRFlrUC1aVEpjQjlrTTgxWUFvNzNMRWVHZkljUEhFMFhPLUVYOTN0YTd5VHEyUG00Z0N3UDRDTy1XbWdHN0JF?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "الذكاء الاصطناعي والألعاب بمعرض جيتكس… شنو اللي يستاهل تشوفه؟ التفاصيل بالبايو."
+  },
+  {
+    "id": "46ec309b",
+    "decision": "reject",
+    "reason": "Finance story tied to Russia; not clearly positive, risk of geopolitics.",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Russia’s A7 highlights UAE’s role in stablecoin-based cross-border payments - Gulf Business",
+        "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWFI5MXJkMHNNQ1lHdEZWdFJJY0EweDZhb0JVTWZRSnZSTTg4R1hHODdQdEtySGxycFU4VnhobVhMQmQxR1pMdHZEX0p5M1NlNHNod2t3aERJeUowdVBxeGl6LUlkczZkbVZsTVo5d2F0T1Q0MndqdDQ2ZzFWMTlFa2pQSzAzUnprZkF6UmRlSVVKaTVJbXF6OHYtNGNITlhPekxCQQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "5bd8d811",
+    "decision": "approve",
+    "reason": "Kuwait African Bazaar showcasing 34 countries; positive cultural event.",
+    "category": "art",
+    "region": "gcc",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "African Bazaar in Kuwait showcases 34 countries and the continent’s rich cultures.",
+        "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRHJuSTk5aTVtOEJwY3ptUzBGcnkzNWcyYm9zVnpuWHkxMndlOExrLXdfUG43SGJOcGppWGxOUjZTQWJlQklUbWtUM2VQUGZhM3pVQUpVeFB1aVAtMFR1NkxYTWFsSm1QaXJtTGJuSHdITWt6UXVQOVZsMjBvZTBESUlxa1N2SWVpaE9DSERXLTk5Wi0zbE9pb29kN3hRdw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "34 دولة بسوق واحد في الكويت… تعال نعرّفك على الثقافات الأفريقية. التفاصيل بالبايو."
+  },
+  {
+    "id": "e7f24ac6",
+    "decision": "reject",
+    "reason": "Security industry commentary; no local event or achievement",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Within 24 hours: CrowdStrike’s Adam Meyers on the shrinking window to defend - Gulf Business",
+        "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcWZ5Z3oxMm5KMjA1XzNocTBOSE0teVE3djZLYlV4N3Q3bHQyWjhpMXp2aktCSWlvclo4eVhmcFZlWUFJblhCaGY2cmpTV0haNzJKN1AtYlk4TUxVNG0xSVdpMkJ0Tm5yVy1NTVFnTTV3d1J5VDVPZEJPWXlPYkRNS0NRZmRzLUowVWxiWGJIcU1iRnFudkVVYVJtbmxhSnRhWEl0Mmc1UjM5c3lGM2s5OU1rM3FWdC1uRGxv?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "db5015be",
+    "decision": "approve",
+    "reason": "Positive sports event in Saudi Arabia",
+    "category": "sport",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Kopylov defeated Adesanya in the UFC Fight Night main event at Riyadh Season.",
+        "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE80S0tHSFB1VE1UbjVvVDJaYzAtYThWZ21jWE1tRjRqZ1c3dzhLc3VXeGJEN01VaElNSk1LSi1McTVMNlVEVzVQczV3?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "ليلة قتال في الرياض تخلّيك تحس إن الموسم ما يخلص، التفاصيل بالبايو"
+  },
+  {
+    "id": "c87f96d5",
+    "decision": "approve",
+    "reason": "Positive UAE sports news: long-term Yas Marina contract",
+    "category": "sport",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Formula 1 extended its Abu Dhabi Grand Prix contract until 2040.",
+        "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQME5rQ0FXaEFKYldOY2VibEZaLW80b2xqM3RaQi1HU1N2TW1OZ2NIRHRVbjM0TDRrcE5zVHd1RDBjNG4yWjBMR0JsWkNsTVBFQXh6YVR1NDNYMzBDdFpmVUNCcTB3MkUxcVoweHVtZXhMdzZYeVI3cXNDMFZhT2tsZThxNFhsMUpkSzQyVjJIUnBhdlk5ZTBpNW01M2tXWllYMzNIMXgyWHRRRlJLdnNVUTd4SFVneTZEZ1F3N244ejlqNHRESFk2WGEwWTZXMWpBYVhTb0RWOHJXZzlYZjF5cWlEQW1UQXVwQ1Viam1wajNNYUpYUWNZWUZxM1NLc3JubkFZ0gGIAkFVX3lxTFBxWmo5b1Zlb2c3UHZGRElkUnFzR2xrLVhnUDdhd3pPX3M5d3dKVFhJTlpMOTY2ajI2ZG1lMVhid01LNi1QSldBZGdUWVdhc2t5T1RTa29pZ3VtRkExenpQRVI5WS13LTlhR1BRTHVDbmtLYk1YSVlxV016VGNCNmVGMkotX2dLbkRDYXpEcnVGXzB6ZElESGV4MEp2Y1FNRjRLTU5JNFJSZ1Z0ZVl1Y2tlQnRVSlVQdzZlZU8wRlBSQVY5TmF2UEtla0dpc0wtdnNrVWNqU19SbEQ0QVJjdnQyOHpGN3F3WEszNDBDOWVkbHZFcWJzUHVxR0xUT3NPZkpxUkxIRUlLVA?oc=5"
+      },
+      {
+        "fact": "Yas Marina will remain the season finale.",
+        "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQME5rQ0FXaEFKYldOY2VibEZaLW80b2xqM3RaQi1HU1N2TW1OZ2NIRHRVbjM0TDRrcE5zVHd1RDBjNG4yWjBMR0JsWkNsTVBFQXh6YVR1NDNYMzBDdFpmVUNCcTB3MkUxcVoweHVtZXhMdzZYeVI3cXNDMFZhT2tsZThxNFhsMUpkSzQyVjJIUnBhdlk5ZTBpNW01M2tXWllYMzNIMXgyWHRRRlJLdnNVUTd4SFVneTZEZ1F3N244ejlqNHRESFk2WGEwWTZXMWpBYVhTb0RWOHJXZzlYZjF5cWlEQW1UQXVwQ1Viam1wajNNYUpYUWNZWUZxM1NLc3JubkFZ0gGIAkFVX3lxTFBxWmo5b1Zlb2c3UHZGRElkUnFzR2xrLVhnUDdhd3pPX3M5d3dKVFhJTlpMOTY2ajI2ZG1lMVhid01LNi1QSldBZGdUWVdhc2t5T1RTa29pZ3VtRkExenpQRVI5WS13LTlhR1BRTHVDbmtLYk1YSVlxV016VGNCNmVGMkotX2dLbkRDYXpEcnVGXzB6ZElESGV4MEp2Y1FNRjRLTU5JNFJSZ1Z0ZVl1Y2tlQnRVSlVQdzZlZU8wRlBSQVY5TmF2UEtla0dpc0wtdnNrVWNqU19SbEQ0QVJjdnQyOHpGN3F3WEszNDBDOWVkbHZFcWJzUHVxR0xUT3NPZkpxUkxIRUlLVA?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "Yas Marina",
+    "angle": "يas مارينا يبقى ختام الموسم حتى 2040، خلّ الحلم يكمل"
+  },
+  {
+    "id": "75e1f7d9",
+    "decision": "approve",
+    "reason": "Concrete Oman tourism investment with named project value",
+    "category": "tourism",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Arise Development partners with WhiteWater and GLE on a $260M tourism project in Muscat.",
+        "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSUtYRHF3X3Y3UDhSY1gwM1BsRURKaDRqUXg2aU5Ba0dubTRhdDI4ZENXRU5YTm0weDJoWGpJY0lKTFBmS3dNRE9FSDFFOHRFN0RnbzVsRHAwYzhIbW1pcXp2RGdWRU9ad0gxSDc0TnIyRmhCUFVhc2ZqRzdVUW9xRkREbl9lZmVYREYxZVAzSE1NOVdCZXgxNEVINTdvM1BqTW9fQnkyTWJ0YnRod1RLN19LeXQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "Muscat",
+    "angle": "مشروع سياحي بقيمة 260 مليون دولار في مسقط، وجهة جديدة قريبة منك"
+  },
+  {
+    "id": "a7fcbdda",
+    "decision": "reject",
+    "reason": "Kuwaiti bank activity held outside GCC in Egypt",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "بنك الكويت الوطني – مصر يشارك فعاليات الشمول المالي بالجامعة المصرية اليابانية للعلوم والتكنولوجيا - شبكة تواصل الإخبارية",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TcVNhaTlKWHZqMTF5RlV6UGtCVHMxY0dOdkV6akVrQ3RrYXZOVGRaOHF6UFpUUDBHc0RwSnZFYlNBSEFXQTFZOTducmFvbkFUekU4?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "eeea4c9d",
+    "decision": "reject",
+    "reason": "Out of scope: Mumbai, India",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Mumbai: Ghatkopar East To Get 2-Km Glow Garden With Glowing Butterflies & Lotus Flowers - Curly Tales",
+        "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd1RPRURmLUduZ3h1Uy1hT2lSX0FoT3N0eXlxalNjY29EUkNYT21NSkVaR3psdGhkZ1JoR21FTFdUZ1RpY015T2Zhc2NxeU1vU0Y3V0VZR29KbGcxSlJmY3hJVVdNTVRmbXRwemZiaVVhR2N6Y29jNzBTeVh2U1kzSXZuLVBxVlRTd0tlWDRYUG5yVnk5UXpXX2ZtYzd2clpWZjg2ODY4R0hVU21ZejhXek1SV2RmOURPNzhsWmtB0gHDAUFVX3lxTFBKQVNtbTFIVlJpOFZWNEk2eG1PT0tTMk9SNGtOT3FrT1BNRVNUTUd5aE55aUJwTzkyd0hBM1NwY1o2eUNHWjJaZUk0d2t2T3YwaVVrblB5eGlVLTk5dUctV0dmcTZFcFBhZDFaNnhJUjVLNU43QnNyTHFEY2VTaUhOeDlWRGlNVklRQWtBVTdQRVltUXM0TTYycWFSaTJtd1VwQUk2dkxMdnJOcWR1R2szRE01TjhPVDlKcTI0Z3JLTDZibw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "8040094e",
+    "decision": "reject",
+    "reason": "Ministerial statement; government figure as subject",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Social affairs minister backs sports initiatives for people with disabilities - Kuwait Times",
+        "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcWJyTGYxRVJocXl0TVpncG5RaFFJWlgzTUJ2MF9WRl9zUnlvS3BvTGd3VE9vLW82d2VhZEhHazRnOXRQYWlscTRubEV3N0Q1ZnlJV3R0NURldGZHVktfOEtqdzl6OElGeHM2Q3pBbmFNc1dzTkxXd1JDeW9MTnJoUjZyTlBZbktBMU9ZVm9aZ0FpTUp3UEhyb29fMlgzVk5HOTRCT01OMFNIbEtjMHdfRndZWVlzY2F5LVdTNUVab3jSAcQBQVVfeXFMTm15X0p0cUZkR3ZTV0hUTEdsSU1GMVFlTm5zSktPYjFRV0ZnVzFTX1dBdGhPMV94SGVwTjd4bFZfbE1fVVlIZnJOMXNkVlRUNERTaF9FZGJNOUZ3R3AxeWhrUFN0eVVxbGV6S01XUDNUWm1zQXJ3aXFaSlRSOVdXR1Y3b2lydnk5NllyYVVkNThNekVPMm8xSUQxWE52VExxTzZYanJyR1Zoc2QyS1hGSzRTOEd1dms4V1g3OVhZWWppMWdlZQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "0f2ffa7a",
+    "decision": "reject",
+    "reason": "Duplicate of approved Oman tourism project item",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Arise, WhiteWater and GLE partner on $260m Oman tourism project - Travel & Tourism News Middle East",
+        "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMVdUSG9Wa1IzR0FrNTZsWDBBbmtUOVd1aTBOaTU1TTVhRlV5QzRJeTNaV0gzeUY0LWVfVExmQ2VQNkI5MVZlRjZfalhCVUJzOEtWV1JNZDFkRmpwRi1BSVRYQVBzaEMzbWZQek9ZLVdiRGVOUFotZGwxTmdtQk1XTE9oelZnQVZtSmNkd0xfWURUd3U5NS1Jd3VHdGlwcEh3c04tV1BPLXljcHdoY0hV?oc=5"
+      }
+    ]
+  }
+]

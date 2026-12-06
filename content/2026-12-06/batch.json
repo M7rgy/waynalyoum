@@ -1,0 +1,476 @@
+{
+  "date": "2026-12-06",
+  "posts": [
+    {
+      "post_id": "D39-01",
+      "format": "story",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "10:00",
+      "topic_key": "bahrain-farmers-market-returns-39-farmers",
+      "title_internal": "Bahrain Farmers' Market returns, 39 farmers",
+      "hook": "39 مزارعاً محلياً رجعوا للسوق",
+      "frames": [
+        {
+          "n": 1,
+          "text": "39 مزارعاً محلياً 🌿\nرجعوا مع Bahrain Farmers’ Market",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "wooden crates of fresh local vegetables and herbs on a market stall, Bahrain, morning golden hour, cinematic, photorealistic, 35mm, warm golden light, palm green, sand gold, pearl white, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "ربعك يحبون الأكل المحلي؟\nالتفاصيل بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: أول شي تشتريه من السوق؟ (خضار / فواكه)",
+          "visual_prompt": "hands holding a woven basket of fresh produce at an outdoor farmers market, Bahrain, morning, cinematic, photorealistic, 35mm, warm golden light, palm green, sunset coral, sand gold, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "39 مزارعاً محلياً رجعوا مع Bahrain Farmers’ Market 🌿\nالتفاصيل بالبايو.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#فعاليات_البحرين"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "wooden crates of fresh local vegetables and herbs on a market stall, Bahrain, morning golden hour, cinematic, photorealistic, 35mm, warm golden light, palm green, sand gold, pearl white, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "farmers market vegetables",
+        "fresh produce basket hands",
+        "local market stall morning"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUUJwN19jXy01TFk0QXNzdXhyeUxzZHRGOXRqQTQ1eTItNkVHVWROb1Ixcm5xamp1M21ER1JVSEVhR1F4Rk94SXJYVHo4M1U2SFhkdlFfTkJtdlFDN0VFR0NNeUtJWE0zTzJQSE44MXYwTWk3QmhUNlRpR2g0dEZzLS1fdS0yVDUyX0lXY0RxVF80Zmc2X0ZJYQ?oc=5"
+      ]
+    },
+    {
+      "post_id": "D39-02",
+      "format": "story",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "12:00",
+      "topic_key": "kuwait-african-bazaar-34-countries",
+      "title_internal": "Kuwait African Bazaar, 34 countries",
+      "hook": "الكويت: 34 دولة في African Bazaar",
+      "frames": [
+        {
+          "n": 1,
+          "text": "الكويت 🇰🇼\n34 دولة في African Bazaar",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "colorful woven textiles and handcrafted goods on market stalls, Kuwait, golden hour, cinematic, photorealistic, 35mm, warm golden light, sunset coral, sand gold, palm green, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "ثقافات القارة الأفريقية الغنية\nفي مكان واحد",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "close-up of hands arranging handmade crafts and patterned fabrics on a bazaar table, Kuwait, warm evening, cinematic, photorealistic, 35mm, warm golden light, sunset coral, sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "مين من ربعك تاخذه معك؟\nالتفاصيل بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: تزور البازار؟ (أكيد / بشوف)",
+          "visual_prompt": "soft out-of-focus crowd walking through a lantern-lit bazaar from behind, Kuwait, dusk, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sand gold, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "34 دولة تعرض ثقافات القارة الأفريقية في African Bazaar بالكويت 🇰🇼\nالتفاصيل بالبايو.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#الكويت",
+        "#الخليج"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "colorful woven textiles and handcrafted goods on market stalls, Kuwait, golden hour, cinematic, photorealistic, 35mm, warm golden light, sunset coral, sand gold, palm green, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "african market crafts",
+        "colorful fabrics bazaar",
+        "cultural bazaar Kuwait"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxNRHJuSTk5aTVtOEJwY3ptUzBGcnkzNWcyYm9zVnpuWHkxMndlOExrLXdfUG43SGJOcGppWGxOUjZTQWJlQklUbWtUM2VQUGZhM3pVQUpVeFB1aVAtMFR1NkxYTWFsSm1QaXJtTGJuSHdITWt6UXVQOVZsMjBvZTBESUlxa1N2SWVpaE9DSERXLTk5Wi0zbE9pb29kN3hRdw?oc=5"
+      ]
+    },
+    {
+      "post_id": "D39-03",
+      "format": "carousel",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "14:00",
+      "topic_key": "muharraq-nights-pearling-path-dec-2026",
+      "title_internal": "Muharraq Nights on the Pearling Path",
+      "hook": "ليالي المحرق… وين بتكون سهرتك؟",
+      "slides": [
+        {
+          "n": 1,
+          "headline": "ليالي المحرق… وين بتكون سهرتك؟",
+          "body": "فعالية جاية على طريق اللؤلؤ. اسحب تعرف.",
+          "visual_prompt": "heritage stone alley with warm lanterns glowing at dusk, Muharraq, Bahrain, sunset, cinematic, photorealistic, 35mm, warm golden light, sand gold, sunset coral, deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "المهرجان",
+          "body": "مهرجان «ليالي المحرق» يقام على طريق اللؤلؤ.",
+          "visual_prompt": "textured heritage coral stone wall with soft evening light, Muharraq, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, pearl white, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "المكان",
+          "body": "طريق اللؤلؤ – المحرق.",
+          "visual_prompt": "old pathway through historic stone buildings leading toward the sea, Muharraq, Bahrain, late afternoon, cinematic, photorealistic, 35mm, warm golden light, sand gold, turquoise water, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "الموعد",
+          "body": "ديسمبر 2026.",
+          "visual_prompt": "traditional dhow sails silhouetted against a sunset sky, Bahrain, sunset, cinematic, photorealistic, 35mm, warm golden light, sunset coral, deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "التواريخ الدقيقة",
+          "body": "لسه قيد التأكيد، التفاصيل في الرابط بالبايو.",
+          "visual_prompt": "empty calendar-like arrangement of pearl shells on sand with soft light, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, pearl white, sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "سهرة تستاهل",
+          "body": "احفظ المنشور عشان ما يفوتك.",
+          "visual_prompt": "glowing lanterns hanging over a heritage courtyard at twilight, Muharraq, Bahrain, blue hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 7,
+          "headline": "شارك مع ربعك",
+          "body": "شاركها مع اللي تحب تسهر معهم، وتابعنا.",
+          "visual_prompt": "wide view of Muharraq waterfront with warm city lights reflecting on calm water, Bahrain, dusk, cinematic, photorealistic, 35mm, warm golden light, sunset coral, deep sea blue, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "caption_instagram": "ليالي المحرق… وين بتكون سهرتك؟ 🌙\nمهرجان «ليالي المحرق» على طريق اللؤلؤ.\nالموعد: ديسمبر 2026.\nالتواريخ الدقيقة قيد التأكيد.\nالتفاصيل في الرابط بالبايو.\nاحفظ المنشور وشاركه مع ربعك.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#فعاليات_البحرين",
+        "#تراث_البحرين",
+        "#ويكند"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "heritage stone alley with warm lanterns glowing at dusk, Muharraq, Bahrain, sunset, cinematic, photorealistic, 35mm, warm golden light, sand gold, sunset coral, deep sea blue, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "Muharraq heritage alley",
+        "lanterns old town dusk",
+        "Bahrain dhow sunset"
+      ],
+      "sources": [
+        "https://www.bahrain-confidential.com/bahrain-events-2026-guide/"
+      ]
+    },
+    {
+      "post_id": "D39-04",
+      "format": "carousel",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "16:00",
+      "topic_key": "oman-muscat-260m-tourism-project",
+      "title_internal": "Muscat $260M tourism project partnership",
+      "hook": "مشروع سياحي بـ 260 مليون دولار في مسقط",
+      "slides": [
+        {
+          "n": 1,
+          "headline": "مشروع سياحي بـ 260 مليون دولار في مسقط",
+          "body": "سلطنة عُمان 🇴🇲 وجهة تستاهل تنتبه لها.",
+          "visual_prompt": "Muscat coastline with mountains and calm turquoise sea, Oman, golden hour, cinematic, photorealistic, 35mm, warm golden light, turquoise water, sand gold, deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "ثلاث شركات، مشروع واحد",
+          "body": "Arise Development وWhiteWater وGLE في شراكة.",
+          "visual_prompt": "architectural model of a coastal resort on a table with soft light, Oman, daytime, cinematic, photorealistic, 35mm, warm golden light, pearl white, sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "القيمة",
+          "body": "260 مليون دولار.",
+          "visual_prompt": "modern coastal skyline under warm sunset sky, Oman, sunset, cinematic, photorealistic, 35mm, warm golden light, sunset coral, deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "الموقع",
+          "body": "مسقط، سلطنة عُمان.",
+          "visual_prompt": "Muscat harbour with traditional boats and rocky hills, Oman, late afternoon, cinematic, photorealistic, 35mm, warm golden light, sand gold, turquoise water, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "النوع",
+          "body": "مشروع سياحي بشراكة بين ثلاث شركات.",
+          "visual_prompt": "palm trees and white beach resort architecture at golden hour, Oman, golden hour, cinematic, photorealistic, 35mm, warm golden light, palm green, pearl white, sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "التفاصيل",
+          "body": "التفاصيل في الرابط بالبايو.",
+          "visual_prompt": "quiet empty beach with soft waves and warm sky, Oman, sunrise, cinematic, photorealistic, 35mm, warm golden light, turquoise water, sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 7,
+          "headline": "تتوقع تزورها؟",
+          "body": "احفظ المنشور وشاركه مع ربعك. وتابعنا.",
+          "visual_prompt": "silhouette view of Muscat mountains and sea at sunset from behind a railing, Oman, sunset, cinematic, photorealistic, 35mm, warm golden light, sunset coral, deep sea blue, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "caption_instagram": "مشروع سياحي بـ 260 مليون دولار في مسقط 🇴🇲\nArise Development تشارك WhiteWater وGLE في المشروع.\nوجهة تستاهل تنتبه لها.\nالتفاصيل في الرابط بالبايو.\nاحفظ وشارك مع ربعك.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#عمان",
+        "#الخليج",
+        "#وجهات_سياحية"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "Muscat coastline with mountains and calm turquoise sea, Oman, golden hour, cinematic, photorealistic, 35mm, warm golden light, turquoise water, sand gold, deep sea blue, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "Muscat coastline aerial",
+        "Oman beach resort sunset",
+        "Muscat harbour"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSUtYRHF3X3Y3UDhSY1gwM1BsRURKaDRqUXg2aU5Ba0dubTRhdDI4ZENXRU5YTm0weDJoWGpJY0lKTFBmS3dNRE9FSDFFOHRFN0RnbzVsRHAwYzhIbW1pcXp2RGdWRU9ad0gxSDc0TnIyRmhCUFVhc2ZqRzdVUW9xRkREbl9lZmVYREYxZVAzSE1NOVdCZXgxNEVINTdvM1BqTW9fQnkyTWJ0YnRod1RLN19LeXQ?oc=5"
+      ]
+    },
+    {
+      "post_id": "D39-05",
+      "format": "story",
+      "region": "bahrain",
+      "post_type": "info",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "18:00",
+      "topic_key": "hawar-through-young-eyes",
+      "title_internal": "Hawar Through Young Eyes project",
+      "hook": "تدري إن حوار لها نظرة شبابية؟",
+      "frames": [
+        {
+          "n": 1,
+          "text": "تدري إن حوار\nلها نظرة شبابية؟ 👀",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "calm turquoise shoreline with soft dunes and clear sky, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, turquoise water, sand gold, pearl white, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "«Hawar Through Young Eyes»\nحوار كما يشوفها الجيل الصغير",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "hands holding a camera pointed at a quiet sea horizon, Bahrain, sunset, cinematic, photorealistic, 35mm, warm golden light, sunset coral, deep sea blue, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "لو معك كاميرا، وش أول شي تصوّره؟\nالتفاصيل بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Quiz/Poll: أحلى زاوية تصوير بالبحرين؟ (البحر / التراث / النخيل)",
+          "visual_prompt": "silhouette of a person from behind looking at the sea at sunset, Bahrain, sunset, cinematic, photorealistic, 35mm, warm golden light, sunset coral, turquoise water, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "«Hawar Through Young Eyes» يعرض حوار كما يشوفها الجيل الصغير 👀\nالتفاصيل بالبايو.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#تراث_البحرين",
+        "#إيجابية_البحرين"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "calm turquoise shoreline with soft dunes and clear sky, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, turquoise water, sand gold, pearl white, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "quiet beach dunes sunset",
+        "camera hands seaside",
+        "Bahrain coast"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OajdROExqOXZjRGJ0RkJ5ZkRDSHptdjAwUVFFMUdCMS1KNjRQYWJlcHVBREEzWjJJblZZeV92bkwxMFo4MTNPWjVUOGp4bzk0Wk5VTUdaTDVSV0I5WGV4bXRHTloxMGRoQk1ydTREM0JmZDQ?oc=5"
+      ]
+    },
+    {
+      "post_id": "D39-06",
+      "format": "reel",
+      "region": "bahrain",
+      "post_type": "info",
+      "platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "time_local": "20:30",
+      "topic_key": "hamad-and-the-pirates-cinema-exhibition",
+      "title_internal": "Hamad and the Pirates cinema exhibition",
+      "hook": "تدري عن «حمد والقراصنة»؟ 🎬",
+      "script": [
+        {
+          "t": "0-3s",
+          "on_screen": "تدري عن «حمد والقراصنة»؟ 🎬",
+          "vo": "تدري إن في معرض سينمائي يحكي حكاية من ذاكرة البحرين؟",
+          "visual": "slow push-in on an old film projector beam cutting through warm dusty light, hands only, golden tones"
+        },
+        {
+          "t": "3-9s",
+          "on_screen": "معرض سينمائي\nحكاية من ذاكرة البحرين",
+          "vo": "معرض «حمد والقراصنة» السينمائي… حكاية من ذاكرة البحرين.",
+          "visual": "hands turning pages of an old photo album on a wooden table, soft golden light"
+        },
+        {
+          "t": "9-15s",
+          "on_screen": "ترجع بنا لـ «ليالي المحرق»",
+          "vo": "الحكاية ترجع بنا إلى ليالي المحرق.",
+          "visual": "textured heritage stone alley in Muharraq at dusk, warm lanterns, camera walking forward, no faces"
+        },
+        {
+          "t": "15-21s",
+          "on_screen": "سالفة تستاهل",
+          "vo": "سالفة تستاهل تنسمع من أولها.",
+          "visual": "silhouette from behind sitting facing a projected light on a stone wall, sand gold and deep sea blue tones"
+        },
+        {
+          "t": "21-27s",
+          "on_screen": "المكان والموعد\nالتفاصيل في الرابط بالبايو",
+          "vo": "المكان والموعد؟ التفاصيل في الرابط بالبايو.",
+          "visual": "dhow sails against a sunset sky, gentle motion, warm coral light"
+        },
+        {
+          "t": "27-32s",
+          "on_screen": "احفظ وشارك ربعك 📌",
+          "vo": "احفظ الفيديو، وشاركه مع ربعك. وتابعنا.",
+          "visual": "Muharraq waterfront at blue hour with warm lights reflecting on water, slow pull-back"
+        }
+      ],
+      "caption_instagram": "تدري إن في معرض سينمائي اسمه «حمد والقراصنة»؟ 🎬\nحكاية من ذاكرة البحرين.\nالحكاية ترجع بنا إلى ليالي المحرق.\nالمكان والموعد: التفاصيل في الرابط بالبايو.\nاحفظ وشارك مع ربعك.",
+      "caption_tiktok": "معرض «حمد والقراصنة» السينمائي… حكاية من ذاكرة البحرين وترجع بنا إلى ليالي المحرق 🎬 التفاصيل في الرابط بالبايو.",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#تراث_البحرين",
+        "#فعاليات_البحرين",
+        "#Bahrain"
+      ],
+      "audio_suggestion": "nostalgic cinematic oud with soft khaleeji percussion, slow build",
+      "visual_prompts": [
+        "old film projector beam in warm dusty light, hands only, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, sand gold, deep sea blue, no people faces, no text, no logos --ar 9:16",
+        "heritage stone alley with warm lanterns, Muharraq, Bahrain, dusk, cinematic, photorealistic, 35mm, warm golden light, sand gold, sunset coral, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "film projector light beam",
+        "old photo album hands",
+        "Muharraq alley dusk",
+        "dhow sunset sails"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xc2VsMDluem4tY01iNW9oY2t2clViand3M2lqMk1TQmpuR1FEUG5UcXVGeW83VURBOG1LaFhwQlZrMjl1RGY2TkJuWjB0U0tkT2Vjb181NWFsUEUwNUE?oc=5"
+      ]
+    },
+    {
+      "post_id": "D39-07",
+      "format": "story",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "21:30",
+      "topic_key": "f1-abu-dhabi-contract-2040",
+      "title_internal": "Formula 1 Abu Dhabi extended to 2040",
+      "hook": "الفورمولا 1 في أبوظبي حتى 2040",
+      "frames": [
+        {
+          "n": 1,
+          "text": "الإمارات 🇦🇪\nالفورمولا 1 في أبوظبي حتى 2040 🏁",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "aerial view of a modern racing circuit at sunset with glowing track lights, UAE, sunset, cinematic, photorealistic, 35mm, warm golden light, sunset coral, deep sea blue, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "تمديد عقد جائزة أبوظبي الكبرى\nوياس مارينا تبقى ختام الموسم",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "empty race track asphalt with warm golden light and out-of-focus grandstands, UAE, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, deep sea blue, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "مين من ربعك تاخذه لختام الموسم؟\nالتفاصيل بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: تحضر ختام الموسم؟ (أكيد / يوم أحلم)",
+          "visual_prompt": "out-of-focus crowd in a grandstand at dusk with warm lights, UAE, dusk, cinematic, photorealistic, 35mm, warm golden light, sunset coral, deep sea blue, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "الفورمولا 1 مددت عقد جائزة أبوظبي الكبرى حتى 2040 🏁\nوياس مارينا تبقى ختام الموسم.\nالتفاصيل بالبايو.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#الامارات",
+        "#الخليج"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "aerial view of a modern racing circuit at sunset with glowing track lights, UAE, sunset, cinematic, photorealistic, 35mm, warm golden light, sunset coral, deep sea blue, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "race circuit aerial sunset",
+        "motorsport track lights",
+        "Abu Dhabi skyline dusk"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMigwJBVV95cUxQME5rQ0FXaEFKYldOY2VibEZaLW80b2xqM3RaQi1HU1N2TW1OZ2NIRHRVbjM0TDRrcE5zVHd1RDBjNG4yWjBMR0JsWkNsTVBFQXh6YVR1NDNYMzBDdFpmVUNCcTB3MkUxcVoweHVtZXhMdzZYeVI3cXNDMFZhT2tsZThxNFhsMUpkSzQyVjJIUnBhdlk5ZTBpNW01M2tXWllYMzNIMXgyWHRRRlJLdnNVUTd4SFVneTZEZ1F3N244ejlqNHRESFk2WGEwWTZXMWpBYVhTb0RWOHJXZzlYZjF5cWlEQW1UQXVwQ1Viam1wajNNYUpYUWNZWUZxM1NLc3JubkFZ0gGIAkFVX3lxTFBxWmo5b1Zlb2c3UHZGRElkUnFzR2xrLVhnUDdhd3pPX3M5d3dKVFhJTlpMOTY2ajI2ZG1lMVhid01LNi1QSldBZGdUWVdhc2t5T1RTa29pZ3VtRkExenpQRVI5WS13LTlhR1BRTHVDbmtLYk1YSVlxV016VGNCNmVGMkotX2dLbkRDYXpEcnVGXzB6ZElESGV4MEp2Y1FNRjRLTU5JNFJSZ1Z0ZVl1Y2tlQnRVSlVQdzZlZU8wRlBSQVY5TmF2UEtla0dpc0wtdnNrVWNqU19SbEQ0QVJjdnQyOHpGN3F3WEszNDBDOWVkbHZFcWJzUHVxR0xUT3NPZkpxUkxIRUlLVA?oc=5"
+      ]
+    }
+  ],
+  "day_theme": "تدري إن… heritage & surprising facts (applies to the Bahrain posts)",
+  "held_topics": []
+}
