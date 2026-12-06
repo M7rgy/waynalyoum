@@ -18,9 +18,12 @@
     "ig_media_id": "18134805016699947"
   },
   "D39-05": {
-    "status": "failed",
-    "attempts": 1,
-    "error": "Graph API 400: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"The media with 18,099,663,575,485,221 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"A8Z7T8gHSFZdKj4E2fwjpdW\"}}",
-    "at": "2026-12-06T18:00:40.923779+03:00"
+    "status": "published",
+    "at": "2026-12-06T18:01:13.505303+03:00",
+    "ig_media_id": [
+      "17970093977982054",
+      "18379007938240506",
+      "17922454776462691"
+    ]
   }
 }
