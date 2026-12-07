@@ -1,0 +1,421 @@
+{
+  "date": "2026-12-07",
+  "posts": [
+    {
+      "post_id": "D40-01",
+      "format": "story",
+      "region": "bahrain",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "10:00",
+      "topic_key": "bahrain-based-entrepreneur-womens-awards-final",
+      "title_internal": "Bahrain-based entrepreneur reaches awards finals",
+      "hook": "رائدة أعمال من البحرين تصل للعالمية",
+      "frames": [
+        {
+          "n": 1,
+          "text": "رائدة أعمال من البحرين\nتصل لنهائي جائزة دولية 🌟",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "Modern Manama skyline with glass towers glowing in soft light, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, pearl white, deep sea blue and sunset coral, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "رائدة أعمال فلبينية مقيمة في البحرين\nوصلت لنهائي جائزة نسائية دولية",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "Hands holding a notebook and pen on a desk by a window overlooking the Bahrain waterfront, golden hour, cinematic, photorealistic, 35mm, warm golden light, pearl white and sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "قصة ملهمة للشباب وأصحاب المشاريع\nمن رائدة أعمال ألهمتك؟ التفاصيل بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Question box: مين رائدة أعمال ألهمتك؟",
+          "visual_prompt": "Silhouette from behind of a person looking at the Bahrain skyline at sunset, golden hour, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sunset coral, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#ريادة_اعمال",
+        "#إيجابية_البحرين"
+      ],
+      "audio_suggestion": "soft uplifting ambient pop",
+      "visual_prompts": [
+        "Modern Manama skyline with glass towers glowing in soft light, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, pearl white, deep sea blue and sunset coral, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "Manama skyline sunset",
+        "woman entrepreneur hands laptop office",
+        "Bahrain business district"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQkloUnE3aVNZaFRsaXUtV2d0X0pCZmtnOFRzMkdtcE5zQ3c3eG1QX0trcFFKWi0wZVNUVFB0c04xclF5bUc4RjJwaFFON0I1LTBTTXV0a2xJb1llRVc5Tk85aEJadV9oZTJjUzIzZU9FZnA2T1dYc1VSVkNpTVFmcVU0dkQyd1JXMEk3LURDbzVxTEh2Q1lyRHI0cHB3c25qZUowMUhUTTA3U19NNEw0WGNVTy1pbktoR0FhMHlEekpPV0Z1OUtJem11RQ?oc=5"
+      ]
+    },
+    {
+      "post_id": "D40-02",
+      "format": "story",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "12:00",
+      "topic_key": "kuwait-university-world-peoples-day-2026",
+      "title_internal": "Kuwait University World Peoples Day",
+      "hook": "الكويت: يوم الشعوب العالمي في الجامعة",
+      "frames": [
+        {
+          "n": 1,
+          "text": "الكويت 🌍\nيوم الشعوب العالمي",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "Colorful fabrics and flags-free cultural patterns spread on a table in a bright university courtyard, Kuwait, daytime, cinematic, photorealistic, 35mm, warm golden light, pearl white, sunset coral and sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "جامعة الكويت تستضيف «يوم الشعوب العالمي»\n9 ديسمبر",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "Modern university campus building with palm trees, Kuwait, late afternoon, cinematic, photorealistic, 35mm, warm golden light, pearl white, palm green and sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "جسور تواصل بين الثقافات\nتحب تتعرف على ثقافات العالم؟ التفاصيل في الرابط بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: أي ثقافة تتمنى تتعرف عليها؟",
+          "visual_prompt": "Hands exchanging small traditional handicrafts, warm light, Kuwait, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold and sunset coral, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#الكويت",
+        "#الخليج"
+      ],
+      "audio_suggestion": "gentle world-fusion acoustic",
+      "visual_prompts": [
+        "Modern university campus building with palm trees, Kuwait, late afternoon, cinematic, photorealistic, 35mm, warm golden light, pearl white, palm green and sand gold, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "Kuwait university campus",
+        "cultural festival handicrafts hands",
+        "international day students crowd blurred"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU21UTHJ0OHRjQUxqMTVnZ2lUekRxN0p5MWdjdUJ3Nm5acHBXRTNXakIza2twbXNJU3hzYnczWm4zQThkQ3B1WXVibFNVYk82bXJXT1FFeDFsLUU4TGx6NEM0QlM2MlJ5VTR4d3hYSVZKb2R0aF9ySGc2MnUwZ2NyVklMX1JBR2pDVjVXUU1pZ0p0elBnTFlna0E5RkdvVjJPZlBVbdIBqAFBVV95cUxQTnFTQVhfMWFEaWdSVS1YNEljcEZ5aW5UMVNHYnBGZHRiTUxYUEp1d21UQ1NfQlZCYmxaRXVIaEc4NkNWSVhsNG9SYlNXZm84VnhjRnVZQnRpX09PVTZmWEtwcTFHa1U3WGQ5dzdLbzRZRWl1eG5KdnlKbFRQbnMtbDNsNXZRU0VBVVpPN3h2cGJHY3RTN05iQWF5aWN5aF9Tanp3cDh4WEw?oc=5"
+      ]
+    },
+    {
+      "post_id": "D40-03",
+      "format": "carousel",
+      "region": "bahrain",
+      "post_type": "info",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "14:00",
+      "topic_key": "bahrain-reinvents-heritage-through-innovation",
+      "title_internal": "Bahrain reinvents heritage through innovation",
+      "hook": "شلون يلتقي تراث البحرين بالمستقبل؟",
+      "slides": [
+        {
+          "n": 1,
+          "headline": "شلون يلتقي تراث البحرين بالمستقبل؟",
+          "body": "الجواب في السلايدات 👉",
+          "visual_prompt": "Textured heritage stone wall beside a modern glass tower, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, deep sea blue and pearl white, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "البحرين تعيد ابتكار تراثها",
+          "body": "هذا عنوان خبر يستاهل نوقف عنده.",
+          "visual_prompt": "Traditional dhow sail against a modern Manama skyline, Bahrain, sunset, cinematic, photorealistic, 35mm, warm golden light, turquoise water, sunset coral and sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "التراث ما يوقف عند الماضي",
+          "body": "الحجر القديم والأفكار الجديدة في قصة وحدة.",
+          "visual_prompt": "Close-up of carved heritage doorway stone texture, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold and pearl white, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "ليش يهمنا؟",
+          "body": "لأن الهوية تعيش أكثر لما تتجدد، والشباب جسرها.",
+          "visual_prompt": "Hands touching old coral stone wall at sunset, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold and sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "تبي التفاصيل؟",
+          "body": "التفاصيل في الرابط بالبايو.",
+          "visual_prompt": "Turquoise sea with a dhow silhouette and modern skyline in the distance, Bahrain, sunset, cinematic, photorealistic, 35mm, warm golden light, turquoise water, deep sea blue and sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "لا يفوتك",
+          "body": "احفظ المنشور وشاركه مع ربعك وتابع وين اليوم.",
+          "visual_prompt": "Wide golden hour view of Bahrain coastline with palm trees and skyline, cinematic, photorealistic, 35mm, warm golden light, palm green, sand gold and deep sea blue, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "caption_instagram": "شلون يلتقي تراث البحرين بالمستقبل؟ 🇧🇭\nالبحرين تعيد ابتكار تراثها.\nالحجر القديم والأفكار الجديدة في قصة وحدة.\nالهوية تعيش أكثر لما تتجدد.\nالتفاصيل في الرابط بالبايو.\nاحفظ المنشور وشاركه مع ربعك 🤍",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#تراث_البحرين",
+        "#إيجابية_البحرين"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "Textured heritage stone wall beside a modern glass tower, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, deep sea blue and pearl white, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "Bahrain heritage architecture",
+        "dhow sail sunset Bahrain",
+        "Manama modern skyline"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdVB6X3VFV2hNZjhhMUUySVNpYlVLZ3p4Tm41S1VrNEUyaktOSml2R3hJUjgtQmhmanlMdjlzczVRekhGek9QVE95emoyRmhZemI1T0tNZ2xvbWVWbXdzaW04cXAwSDJjb1ZpXzhfRlFKSFk0aXFGY0wwOEpnNXVWcHRpVG5aekFob2FLcUlLWQ?oc=5"
+      ]
+    },
+    {
+      "post_id": "D40-04",
+      "format": "carousel",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "16:00",
+      "topic_key": "hala-muscat-72-days-family-events-2027",
+      "title_internal": "Hala Muscat 72 days of family events",
+      "hook": "72 يوم فعاليات عائلية في مسقط",
+      "slides": [
+        {
+          "n": 1,
+          "headline": "72 يوم فعاليات عائلية في مسقط",
+          "body": "عمان تجهز لكم شي كبير 👀",
+          "visual_prompt": "Muscat coastline with warm lights and traditional architecture, Oman, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, turquoise water and sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "الافتتاح: 1 يناير 2027",
+          "body": "«هلا مسقط» تفتح أبوابها أول يوم بالسنة.",
+          "visual_prompt": "Festive evening lights over a family park in Muscat, Oman, dusk, cinematic, photorealistic, 35mm, warm golden light, sunset coral and pearl white, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "72 يوم متواصلة",
+          "body": "فعاليات عائلية على مدى 72 يوم.",
+          "visual_prompt": "Calendar-like pattern of glowing lanterns in a row at dusk, Muscat, Oman, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "مخصصة للعائلة",
+          "body": "برنامج فعاليات يناسب الكبار والصغار.",
+          "visual_prompt": "Children's balloons and colorful tents out of focus in a Muscat park, Oman, golden hour, cinematic, photorealistic, 35mm, warm golden light, sunset coral and palm green, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "ويكند طويل؟",
+          "body": "ابدأ 2027 مع ربعك وعيالك في مسقط.",
+          "visual_prompt": "Car driving along the Muscat corniche at sunset seen from behind, Oman, golden hour, cinematic, photorealistic, 35mm, warm golden light, turquoise water and sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "المواعيد والتفاصيل",
+          "body": "التفاصيل في الرابط بالبايو.",
+          "visual_prompt": "Muscat mountains meeting the sea at golden hour, Oman, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 7,
+          "headline": "لا يفوتك",
+          "body": "احفظ المنشور وشاركه مع عائلتك وتابع وين اليوم.",
+          "visual_prompt": "Wide view of Muscat bay with glowing lights at dusk, Oman, cinematic, photorealistic, 35mm, warm golden light, sunset coral, deep sea blue and pearl white, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "caption_instagram": "72 يوم فعاليات عائلية في مسقط، عمان 🇴🇲\n«هلا مسقط» تفتح أبوابها في 1 يناير 2027.\nفعاليات عائلية على مدى 72 يوم.\nويكند طويل مع ربعك وعيالك.\nالتفاصيل في الرابط بالبايو.\nاحفظ المنشور وشاركه مع عائلتك 🤍",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#عمان",
+        "#الخليج",
+        "#وجهات_سياحية"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "Muscat coastline with warm lights and traditional architecture, Oman, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, turquoise water and sunset coral, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "Muscat corniche sunset",
+        "family festival lights night",
+        "Oman Muscat coastline"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZjU2TTZpTFJOdjktTmlLcWJEWENZVzdtcUl4Snk5VzRlNWNCa0VtSGZRM2tqU3NfZksyZ2hLT2kyQXR0SFpDbGVZaUFyeDBIQ3FtdkVFell3dEg0NlZrdlQ0WXZER1padEhKQkJxNzVZeW43R3BqQ2xQWXpXYlYxdlI0bDFnVkxGRENzRS01WGQ4M3F6ZVNaaWJienZuZHdXUW1vR2J3VmxHeS15c2gwemcwOW5ETlA1eGdLVVMxRDhxNEpMU2lj0gFaQVVfeXFMT05jMXNlMXpQMHAydU1OZkloTmZoVDJPcllfa1drYkR2WWt2ZDVpcE1xaXF5QWotXy1ubXpKX2NjcXdibDlnODg1UE9NQkdjak45Z2xjT0poYmRR?oc=5"
+      ]
+    },
+    {
+      "post_id": "D40-06",
+      "format": "reel",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "time_local": "20:30",
+      "topic_key": "porsche-golf-cup-2026-bahrain-winner",
+      "title_internal": "Mahari Al-Muhannadi wins Porsche Golf Cup",
+      "hook": "بطل جولف جديد في البحرين ⛳",
+      "script": [
+        {
+          "t": "0-4s",
+          "on_screen": "بطل جولف جديد في البحرين ⛳",
+          "vo": "مين فاز بكأس بورشه للجولف 2026 في البحرين؟",
+          "visual": "Golf ball on green grass in golden hour light, slow push-in, sea haze in background"
+        },
+        {
+          "t": "4-10s",
+          "on_screen": "مهاري المهنادي بطل الكأس\nكأس بورشه للجولف 2026 | البحرين",
+          "vo": "مهاري المهنادي يتوج بكأس بورشه للجولف 2026 في البحرين.",
+          "visual": "Golf club silhouette from behind at sunset swinging, motion blur, warm light"
+        },
+        {
+          "t": "10-16s",
+          "on_screen": "تتويج يستاهل التصفيق 🏆",
+          "vo": "إنجاز رياضي يستاهل التصفيق.",
+          "visual": "Close-up of a golden trophy on a table in warm light, no faces"
+        },
+        {
+          "t": "16-22s",
+          "on_screen": "شلون وصل للقمة؟\nالتفاصيل في الرابط بالبايو",
+          "vo": "شلون وصل للقمة؟ التفاصيل في الرابط بالبايو.",
+          "visual": "Fairway at golden hour with a flag swaying, drone-style slow glide"
+        },
+        {
+          "t": "22-28s",
+          "on_screen": "رياضة وشباب وطموح",
+          "vo": "الرياضة في البحرين دايم فيها قصص تلهم.",
+          "visual": "Crowd out of focus applauding at a sunset sports venue, warm tones"
+        },
+        {
+          "t": "28-33s",
+          "on_screen": "تابع وين اليوم 👉",
+          "vo": "تابعنا عشان توصلك كل قصة نجاح من البحرين.",
+          "visual": "Bahrain skyline at golden hour with turquoise water, slow pan"
+        }
+      ],
+      "caption_instagram": "بطل جولف جديد في البحرين ⛳\nمهاري المهنادي يتوج بكأس بورشه للجولف 2026 في البحرين.\nإنجاز رياضي يستاهل التصفيق 🏆\nشلون وصل للقمة؟ التفاصيل في الرابط بالبايو.\nتابع وين اليوم لكل قصة نجاح.",
+      "caption_tiktok": "مهاري المهنادي يتوج بكأس بورشه للجولف 2026 في البحرين ⛳🏆 التفاصيل في الرابط بالبايو.",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#إيجابية_البحرين",
+        "#Bahrain"
+      ],
+      "audio_suggestion": "upbeat khaleeji percussion remix, confident and light",
+      "visual_prompts": [
+        "Golf ball on manicured green grass, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, palm green, sand gold and deep sea blue, no people faces, no text, no logos --ar 9:16",
+        "Golfer silhouette from behind mid-swing at sunset, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sunset coral and sand gold, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "golf ball green close up",
+        "golf swing silhouette sunset",
+        "golf trophy close up",
+        "golf course aerial sunset"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRkl3VFpFLWZQUkh0ZkZGeERJRzJpemRtVjRNRExhXzJ1dmhVTExVMHJ1TTRQVHAxM0w1aUFhNzFNRUI2ajY2THZWUEE5ZFRURzV1Q2VFSURBSTFEZ25CQ01icE95QkF5MDg5X213TWFKWUlpdmpHeDlZMFlwYjBNVGtMNlFXWW44Vk9lbU5RVVdUanc?oc=5"
+      ]
+    },
+    {
+      "post_id": "D40-07",
+      "format": "story",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "21:30",
+      "topic_key": "qatar-t100-triathlon-final-mhero",
+      "title_internal": "MHERO joins Qatar T100 triathlon final",
+      "hook": "قطر تستضيف نهائي T100 للترايثلون",
+      "frames": [
+        {
+          "n": 1,
+          "text": "قطر 🏊🚴🏃\nنهائي بطولة العالم T100 للترايثلون",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "Turquoise sea with a triathlon-style open water swim course buoys, Qatar, golden hour, cinematic, photorealistic, 35mm, warm golden light, turquoise water and sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "MHERO تنضم إلى\nنهائي بطولة العالم T100 للترايثلون في قطر",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "Road bike wheel close-up on a coastal road at sunset, Qatar, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "تتابعون الترايثلون؟\nالتفاصيل في الرابط بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: سباحة ولا دراجة ولا جري؟ أي مرحلة تحبها؟",
+          "visual_prompt": "Running shoes on a coastal path at golden hour, Qatar, cinematic, photorealistic, 35mm, warm golden light, sunset coral and sand gold, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#قطر",
+        "#الخليج"
+      ],
+      "audio_suggestion": "energetic sporty electronic beat",
+      "visual_prompts": [
+        "Turquoise sea with a triathlon-style open water swim course buoys, Qatar, golden hour, cinematic, photorealistic, 35mm, warm golden light, turquoise water and sand gold, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "triathlon swim buoys",
+        "road bike wheel sunset",
+        "running shoes coastal path"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxNdExraTZIVEpzMmZaN2xfVDVTRjZCRjFrV1hKcVZ5enkwQkhRYzNWNXRVRVVjazgtdE1LbmRFNGtYUkZEcHRCeklFZzUxeVNXSXA0TXh0VHQ0dHlkLUxvUWQ4V1Y5UWNaYmZXdF9FZ3k1YWUwbk8yWjZEWGxhZHJiUVFveHVTcVdDOG0wMXUxOENYTkxKQ2h3X3RZbEZ1Zw?oc=5"
+      ]
+    }
+  ],
+  "day_theme": "innovation, startups, youth success (applies to the Bahrain posts)",
+  "held_topics": [
+    {
+      "topic": "Bahrain cinema 6th edition Egyptian presence",
+      "reason": "unverified names: ['البحرين السينمائى']"
+    }
+  ]
+}

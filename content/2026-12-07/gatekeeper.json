@@ -1,0 +1,403 @@
+[
+  {
+    "id": "d5e52b8c",
+    "decision": "approve",
+    "reason": "Positive Bahrain festival listing; dates still unconfirmed, so left null.",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Muharraq Nights festival takes place on the Pearling Path in December 2026; dates to be confirmed.",
+        "source_url": "https://www.bahrain-confidential.com/bahrain-events-2026-guide/"
+      }
+    ],
+    "event_date": null,
+    "venue": "Pearling Path",
+    "angle": "ليالي المحرق على طريق اللؤلؤ هذا ديسمبر... التواريخ بالبايو، احفظ الموعد"
+  },
+  {
+    "id": "11df0bce",
+    "decision": "reject",
+    "reason": "Celebrity concert news outside Bahrain and GCC",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Celebs: Celine Dion names 2027 London dates after sell-out Paris shows - Gulf Daily News (Bahrain)",
+        "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZl9XbWtaR1ltUWlFUXBHMkM5MUJ6LXhIWHcxdzhWRkVZRzNOdVh3Rk51Sk4xaVZaT0dsQTVFZC1vQ2xncUN0ai16UUlld0RqcUlGaUdzbjJWU0FJekhiZzQtM1VUN3ZQV3UzbDJJM2RzNDZMY0o2bVROQmhJOFFKM01MZzBiRUpmTGhxVDd5UVA3NGZRN2VtdUFqZ1kwbHB5MTBlNENoQQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "ecf9938e",
+    "decision": "reject",
+    "reason": "Security committee subject; security-related, too risky",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "اللجنة الأمنية بمحافظة العاصمة تستعرض الاستعدادات لمهرجان \"هوى المنامة\" - جريدة البلاد",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxZ2V5ejRLdzA1aDFyVHlWTXFVTldkdVV0NTJWSmc5TG5tdS1lN1FOZUw4Vm1seW56T2VRYXJHVGRZQjVGOXl1bXBNbmZDMjNlT0s0NTBDY2paZ3JIQ1NuTFVJaTl5OEl4V3JKSlRLOHlkZw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "98e6d3b3",
+    "decision": "reject",
+    "reason": "Vague corporate banking PR",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "بنك البحرين الوطني يطلق سلسلة فعاليات \"قهوة مع الوطني\" عبر شبكة فروعه لتعزيز التواصل مع عملاء المؤسسات الصغيرة والمتوسطة - جريدة البلاد",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QUVJ4UGRKSkdySExzQjBQVWZjakJ3Q1ZseC1sNjZuVVVGUXFacEwyNXN1T2NNZDg5VHBIWFFPcTMtNmhrTjNMWXBiT3pKZjVQWk0xM1U3eUZOWHFKOXBxcG1YYnNUUGpaejlQM3JMVUo5Zw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "38ddcda2",
+    "decision": "approve",
+    "reason": "Positive UAE theatre festival milestone; no date or venue given.",
+    "category": "art",
+    "region": "gcc",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Sharjah Desert Theatre Festival celebrates its 10th edition.",
+        "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LRFhMUEc1ekhRY2Q5VnlILW5qbXdSWEswQnItbm0tYlFleHF0QWpvd1VmNjQwcEFfUm9OT3g5VXdQM3FYamhsdG83RmJUQXVKR19oUVJLV0xFY01l?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "عشر دورات من المسرح في قلب الصحراء... شارجة تحتفل بعيدها العاشر، التفاصيل بالبايو"
+  },
+  {
+    "id": "59031d66",
+    "decision": "reject",
+    "reason": "International entertainment news, not Bahrain or GCC",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Golden Globe Nominations to Be Announced Today - News of Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQW1takF0cHNWbk4teURyMVRmTDVfNmg5RUZuRkhLYnIzSzVxeXBIeE9qeHlCQmVVMXFsMFpPbGJ0U0tDLUFYdTlRVDc4M1REc01nNjFtTHR0RVNNT0NPakQ5RkYzS2Y2UlhIYU1IZkFUeDFOcjc5UVQ3QVlUVHZ6Nk9RZmVfNFpEdmJIcjFnbjI?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "faf6168a",
+    "decision": "reject",
+    "reason": "Ministerial council cooperation; government and diplomacy topic",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "المجلس الوزاري العربي للسياحة يبحث تعزيز التعاون المشترك وتطوير القطاع السياحي - بوابة الشروق",
+        "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZHpoRDVDeXhVOU05SDZuRWVORkROSDg3M1p4R3ZzcDBnSjE4UnQ5RmlkR2FPRGVtVzV1SVBMbXhzYno4NzVVWHBfWUllY016RHRZR01fTzJHLW5USFJrZGVsWWdzRVhUUUpBd19GblZnZTZ4Tks3R1dsMXl4VTZYLXcxRDdjdy1rZXY3RlhubC12YWVfa1gzMENPZkhqMWhnUV9yNlpzdw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "348a468e",
+    "decision": "reject",
+    "reason": "Ministerial council session held outside GCC; government body",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "29th Session of Arab Tourism Ministerial Council kicks off in Cairo - الهيئة العامة للاستعلامات",
+        "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY09BTWI2RUtGY2ZxODJJQk93aUEzd0dJMVZCTktyQkRWTVYxaEtLa2lBSTdCNDA1ZjlvZUhhcWRhRHd3a1ludXcycGNWNkxaeTI5WDI1TWwxU0ZOLUluekF0WHBxNFp5Tm9mYlhjNmt4S1lONnUwSmFUY21HWmdjS05HVDQ1T1VxdUhsXy0ta3gyRnQ1Q2twb3VLNC1IYkxHODVBNWtpR3U5YXk0?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "d0847b29",
+    "decision": "approve",
+    "reason": "Bahrain golf achievement at Porsche Golf Cup 2026; sporting result.",
+    "category": "sport",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Mahari Al-Muhannadi won the Porsche Golf Cup 2026 in Bahrain.",
+        "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRkl3VFpFLWZQUkh0ZkZGeERJRzJpemRtVjRNRExhXzJ1dmhVTExVMHJ1TTRQVHAxM0w1aUFhNzFNRUI2ajY2THZWUEE5ZFRURzV1Q2VFSURBSTFEZ25CQ01icE95QkF5MDg5X213TWFKWUlpdmpHeDlZMFlwYjBNVGtMNlFXWW44Vk9lbU5RVVdUanc?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "مهاري المهنادي يتوج بكأس بورشه للجولف 2026 في البحرين... شلون وصلها؟ التفاصيل بالبايو"
+  },
+  {
+    "id": "0f3becf8",
+    "decision": "reject",
+    "reason": "Ministerial council opening; government and diplomacy topic",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "انطلاق أعمال الدورة الـ29 للمجلس الوزاري العربي للسياحة برئاسة البحرين - بوابة دار الهلال",
+        "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzaTB2TFJaMXZMa1NYc2EwZm1wR1Zmd1JJMGFtMFlBa2MzcGRRLXZkbUszdWoyS2xoUHpnQzUxLWxtNHM4ZlNHXzNOejVjbmt5OGc?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "82854f5d",
+    "decision": "approve",
+    "reason": "دورة سادسة لمهرجان بحريني سينمائي مع حضور مؤثر للفن المصري",
+    "category": "art",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "الدورة السادسة للبحرين السينمائى تشهد تواجداً مؤثراً للفن المصري",
+        "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lbmRmeHZKbnRJa0RUVzVLemtJU1lkTzIxQXpUdzFjQVNiQ3JvT29rWFkxeTZEaXp6NE9VZmZWQ1RlcFZqWU0xLXZ0S0trbDVxdUFobUFRSXYwQ0Rv?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "السينما تجمع العرب في البحرين: الدورة السادسة وتواجد مصري يستاهل الزيارة"
+  },
+  {
+    "id": "fa2cd95a",
+    "decision": "approve",
+    "reason": "انطلاق قمة تقنية كبرى بحضور قادة تقنيين عالميين",
+    "category": "tech",
+    "region": "gcc",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "GITEX Summit opened with global technology leaders",
+        "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd21HQmswZ2xYQXZsWTFnajlkVjNDVFFpUG9hbUhWbkxvSGozQ04yUEpjODFieWRncFZXazNCNEVLU1FMbGI0aHdzLURHRTVYNGMtOENVRjIzU1pGTm1lSDhJZm1yeEJuZXdSVnBKekhHSGR2dkw1T0VYOTJJbjVjTktJT0pWVVVObjhtRWVWaGw5ZlB0cWRF?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "قادة التقنية العالميين يجتمعون في الخليج: شنو الجديد اللي لازم تعرفه؟"
+  },
+  {
+    "id": "43da230f",
+    "decision": "approve",
+    "reason": "رائدة أعمال مقيمة في البحرين تصل لنهائي جائزة نسائية دولية",
+    "category": "community",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "A Filipina businesswoman based in Bahrain reached the finals of an international women's awards program",
+        "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQkloUnE3aVNZaFRsaXUtV2d0X0pCZmtnOFRzMkdtcE5zQ3c3eG1QX0trcFFKWi0wZVNUVFB0c04xclF5bUc4RjJwaFFON0I1LTBTTXV0a2xJb1llRVc5Tk85aEJadV9oZTJjUzIzZU9FZnA2T1dYc1VSVkNpTVFmcVU0dkQyd1JXMEk3LURDbzVxTEh2Q1lyRHI0cHB3c25qZUowMUhUTTA3U19NNEw0WGNVTy1pbktoR0FhMHlEekpPV0Z1OUtJem11RQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "امرأة من مجتمع البحرين الكبير وصلت لنهائي جائزة دولية: قصة ملهمة للشباب"
+  },
+  {
+    "id": "d4450dbb",
+    "decision": "reject",
+    "reason": "Official figure and diplomatic reception",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "On behalf of HRH Crown Prince and Prime Minister, Shaikh Khalid bin Abdullah attends UAE Embassy reception marking 55th Union Day - وزارة الخارجية الإماراتية",
+        "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeVFLcy16VVBINGNfVzVDLWNDMWp6VGpVWU1INEZsWkhsRW1qRFR2Q08tVXAwMFBtRkVvX3NtY0Q3OXhBRnFjMVBOMlBYaG1ySERDSnFWRTFQc19vUVNQUFZwNEc3bG11cDRRellQY2s5NWhGeGNWckk3LThSRWwyVU53?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "0666ed5f",
+    "decision": "reject",
+    "reason": "Vague corporate product promotion",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "UAE Business: NetApp to display AI infrastructure, data protection at GITEX GLOBAL - Gulf Daily News (Bahrain)",
+        "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORXNNSXJ2bHlVY2pYcGtIN3NEUEszZ0ZtWnlzSGR1YWNWbndwWG5OS1EyUkwzNVpzeGdVbkNWNTd4cFhrbGRyQXpGLTZlVy1MXzFGRlhkellXVDlSSmR5TmdaRmczODktVEhTNkgyZXZrMW9KX0xiVHNuaU4xSEI1T0hyV25ua1BRYUlVaTFQWTZEdE5tbmd5dC1BYklSRDNqMzhmZzNhT0ZOWk9yU0RN?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "bfc21465",
+    "decision": "reject",
+    "reason": "Subject outside Bahrain and GCC",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Chinese Cuisine Wins UNESCO Recognition - News of Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdzF5WDE2NVJyejE0LW1IaTNoT3p3WEc1N2JzSXc4VVhCNDBGU0lZRlhWSkdOc3pvUzNxX0dDOHltRzNra2ppOXhIUG5lbjg2QW1ha3Y4Wm9ZdklPQ2djZHNXNGhFcV9KTXBPaUcyaENaNlpnVnNvTl9DTFZBYUtFSmd3c0VQU1E?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "21279b75",
+    "decision": "approve",
+    "reason": "Bahraini heritage reimagined through innovation, positive cultural feature",
+    "category": "heritage",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Headline: Bahrain Reinvents Heritage Through Innovation",
+        "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdVB6X3VFV2hNZjhhMUUySVNpYlVLZ3p4Tm41S1VrNEUyaktOSml2R3hJUjgtQmhmanlMdjlzczVRekhGek9QVE95emoyRmhZemI1T0tNZ2xvbWVWbXdzaW04cXAwSDJjb1ZpXzhfRlFKSFk0aXFGY0wwOEpnNXVWcHRpVG5aekFob2FLcUlLWQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "تراث البحرين يتجدد بالابتكار: شلون الماضي يلتقي بالمستقبل؟"
+  },
+  {
+    "id": "1213a194",
+    "decision": "approve",
+    "reason": "Gulf company unveils robotic 3D body-mapping technology, positive innovation news",
+    "category": "tech",
+    "region": "gcc",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Longevium unveiled ORBIT, a robotic 3D body-mapping technology",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Ta1FUdV8zVXJsWThGX1RYMnhoT3BjLWxHRzR6TEROUUd0OTRoSHpQbWN1Q0g0RUlJd25hejFTQkdPNWpkcFNlYlJqYWR6VHA2ZjJJ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "تقنية روبوتية تقيس الجسم بثلاثية الأبعاد: الخليج يدخل عالم الصحة الذكية"
+  },
+  {
+    "id": "3aa82985",
+    "decision": "reject",
+    "reason": "Named ruler and national patronage framing",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "«تحت راية محمد».. بث مباشر لفعاليات مسيرة الاتحاد - صحيفة الخليج",
+        "source_url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxORVlYTjQ1b3J3QWFnWFBWcW9NTmNxT21RMGNZVXJwUm9QcEdhdGVZeHU1dDFfQkl0MWgwbkJUOG9xRUlmWVBrS0FYZlB3MG1pejNRYkltc3MzWm1YY0FMbl93bFNNX1U3OUo1T25NQ1JfeVVYVzU1TDZjTERrcUFWdnJCQzE5ZXlwTFZ1VHVrdmFESFI4X2RjN2NkYTI3VHJwWmYwUGZlUkNLUG03ZXBRb2REMEJ5Y01HZ01faEk2bTRWVTBsdFBSOFk0ZGg4V2lJMzhoNGV3MFk0QjZaTGdRajlreDlXMUJOY19zeWh6ZktzOGt5MVJkQ2c3M2dfeE9seHNtR293OER4TzRNY1R6S2k5bl92cGZJTXJxZFI1dU5xRklmWnF1bVo1WUlNaXc1R1lHSTB6TnQ3LTZuMjNncEROVXQ2MU9HSER4LVZPR0pnWkxBXzQxemZ1VUJxbElMUDlmbXhsQmh6ZjlGUmVlVEZyRk4zTE1zaHljZVplY29iR1JJZ3RLczZwUFJBY0dkTWtHbFhxWnYtVEZFUWpZZ0xUUFp0Q052RUx3cXJOQy1kMlU2dHpfbzRNblJDdDFKSnZ0X0ZBZnNJWkxVUDdJMzJTT3ZlazFuM0YxUHdGX1pWWldnOHFRdFp4U0FZOEhvLTdnRFo4VTVOWDZCWWVwSzRuVEh5M04wcGdKdUlTWDNKVHpHT0h6RzR3?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "9ea4b759",
+    "decision": "reject",
+    "reason": "Real estate in Vietnam, outside scope",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "سيتم افتتاح منزل العرض في بيرل باي قريباً: فرصة لتجربة عقار متعدد القيم على شاطئ البحر في قلب مدينة هو تشي منه بشكل مباشر. - Vietnam.vn",
+        "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNek5UMUFVYjY1b3p1bnR0dUZvTnp3TjA1Z1lBOHZHdHU2Wnk5VVprRGw3VHNXVkpZcDYxTjNCSktUWk5tNlR2bVVUM1RlbGh4dTU0NmczR0JBWnFFbVgyY192MlFXcDd6SHFyTnBodlNRRUV0QnQ2Qmd3ZkpiMGxWXzd1TFNaZjJ0eVBvTGVXRTdaWnVocEM4T2xRbW1WZV95MzdYU1EzU3dLNllBbjIyc08ta3ROaERLcmU4NmZFZURHSlNzU2VF?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "cf58b013",
+    "decision": "approve",
+    "reason": "Positive family event launch in Oman, dated by source",
+    "category": "event",
+    "region": "gcc",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Hala Muscat opens on New Year's Day with 72 days of family events",
+        "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZjU2TTZpTFJOdjktTmlLcWJEWENZVzdtcUl4Snk5VzRlNWNCa0VtSGZRM2tqU3NfZksyZ2hLT2kyQXR0SFpDbGVZaUFyeDBIQ3FtdkVFell3dEg0NlZrdlQ0WXZER1padEhKQkJxNzVZeW43R3BqQ2xQWXpXYlYxdlI0bDFnVkxGRENzRS01WGQ4M3F6ZVNaaWJienZuZHdXUW1vR2J3VmxHeS15c2gwemcwOW5ETlA1eGdLVVMxRDhxNEpMU2lj0gFaQVVfeXFMT05jMXNlMXpQMHAydU1OZkloTmZoVDJPcllfa1drYkR2WWt2ZDVpcE1xaXF5QWotXy1ubXpKX2NjcXdibDlnODg1UE9NQkdjak45Z2xjT0poYmRR?oc=5"
+      }
+    ],
+    "event_date": "2027-01-01",
+    "venue": null,
+    "angle": "عائلتك تبي ويكند طويل؟ هلا مسقط تفتح أبوابها أول يوم بالسنة الجديدة"
+  },
+  {
+    "id": "9fe671dc",
+    "decision": "approve",
+    "reason": "Positive December tourism programme at Dubai Global Village",
+    "category": "tourism",
+    "region": "gcc",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Dubai's Global Village has planned Santa, snowfall and spectacular shows for December",
+        "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYzZLLUNabVdQVk1ScmhCYkRGZjVud2tsT2tiamliSWFNaDFyelFrUVY1TGF2SmQ4OWlDclVVUzVtaENyTkFPQkVsbzJYdkxVR0lpUGgxTGZzUDhqOVZ5S0I3Wm1udlJjYjBIekZsd2MyUC1iN0dKenhMMTNaN2E5bmZDdUpqdHYtOGRneGUzeVdsSFNLenZva1lUZUxNSy1UckxMQ3NsS2NWMkttbjdqb2NTR2NCeWR0MjBHYnVxZUJibVBuQWg1RTNsUE54MjZIWFprUA?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "Global Village",
+    "angle": "ديسمبر في دبي فيه ثلج وبابا نويل ... تبي تجربها بالخليج؟"
+  },
+  {
+    "id": "44830ada",
+    "decision": "approve",
+    "reason": "Positive sports news: partner joins Qatar triathlon world final",
+    "category": "sport",
+    "region": "gcc",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "MHERO joins Qatar T100 Triathlon World Championship Final",
+        "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdExraTZIVEpzMmZaN2xfVDVTRjZCRjFrV1hKcVZ5enkwQkhRYzNWNXRVRVVjazgtdE1LbmRFNGtYUkZEcHRCeklFZzUxeVNXSXA0TXh0VHQ0dHlkLUxvUWQ4V1Y5UWNaYmZXdF9FZ3k1YWUwbk8yWjZEWGxhZHJiUVFveHVTcVdDOG0wMXUxOENYTkxKQ2h3X3RZbEZ1Zw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "بطولة عالم ترايathlon في قطر ... التفاصيل بالبايو"
+  },
+  {
+    "id": "1945e36f",
+    "decision": "reject",
+    "reason": "Duplicate of approved Hala Muscat item",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Hala Muscat 2027 to kick off on 1 January with extended winter programme - Times of Oman",
+        "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQVA0MV9XaGdTZGFPT2VSSGlXU3VkOElNSThjelNDUl9ZdHR5Tm0wZ0dqTTFHd0tKeXp5MXVFMlFzNHBhVlozbFpmd3czejZ0Y19jX3NWU3lWNDdhbU44TlRBVTRnWDFJT0tEZWtrbTU3U0NmXzhJV3FpWEJYaTNwUFpTV3U1cmR0d3V0d0E2NzdXQS0tRnVZQl9NcVpOaDIzcWIyZ3M2REp6eHNCV0wzXw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "7a4ad82f",
+    "decision": "approve",
+    "reason": "Positive UAE festival transport news with daily train services",
+    "category": "event",
+    "region": "gcc",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Etihad Rail announces eight daily passenger train services for Liwa International Festival 2027",
+        "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMGdaY1JUem9uVHVzWWwxYXB0N0RfclRzT2dXZ2dhcUJVd2k3anJOV1cybHE3V3k3dzBzVUNnTzdlVlJkT0NOVmVHRmsyRjhwYzVvZG5oUVYxaXM5XzlpOS14ZUcydnkwU0pKSS1ZaHNIZHFlQ3ZNcmNUYWdnR2x6OGM0elI4VmVNTTZSQ0QzN1Z4S3hqQXk0SEllR2IzY1hzRkREOW1hbFoyN1o0RXVjWTJadDU2SVFYX0JOR0RZdkpUVlZvYjk4RHV0UFc2VzRuOXJ6Z2pn?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "تبي تروح ليوا بدون ما تشيل هم الزحمة؟ القطار يوديك ثماني رحلات باليوم"
+  },
+  {
+    "id": "5506ffb9",
+    "decision": "approve",
+    "reason": "Positive university event on cultural dialogue, dated Wednesday",
+    "category": "community",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Kuwait University hosts World Peoples Day on Wednesday",
+        "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU21UTHJ0OHRjQUxqMTVnZ2lUekRxN0p5MWdjdUJ3Nm5acHBXRTNXakIza2twbXNJU3hzYnczWm4zQThkQ3B1WXVibFNVYk82bXJXT1FFeDFsLUU4TGx6NEM0QlM2MlJ5VTR4d3hYSVZKb2R0aF9ySGc2MnUwZ2NyVklMX1JBR2pDVjVXUU1pZ0p0elBnTFlna0E5RkdvVjJPZlBVbdIBqAFBVV95cUxQTnFTQVhfMWFEaWdSVS1YNEljcEZ5aW5UMVNHYnBGZHRiTUxYUEp1d21UQ1NfQlZCYmxaRXVIaEc4NkNWSVhsNG9SYlNXZm84VnhjRnVZQnRpX09PVTZmWEtwcTFHa1U3WGQ5dzdLbzRZRWl1eG5KdnlKbFRQbnMtbDNsNXZRU0VBVVpPN3h2cGJHY3RTN05iQWF5aWN5aF9Tanp3cDh4WEw?oc=5"
+      }
+    ],
+    "event_date": "2026-12-09",
+    "venue": "Kuwait University",
+    "angle": "يوم الشعوب العالمي في جامعة الكويت ... جسور تواصل بين الثقافات"
+  },
+  {
+    "id": "371a047e",
+    "decision": "reject",
+    "reason": "Duplicate of Kuwait University event; Arabic version of same story",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "«جامعة الكويت»: «يوم الشعوب العالمي» يجسّد رسالتنا في مدّ جسور التواصل بين الثقافات والحضارات - شبكة سرمد الإعلامية",
+        "source_url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBOTHpVSnIxeGNUU3lZTUx1MnJJSGxEbXl3c3RGbmN1VE5rSUFFVENtemI5a0h3N0o5QXN4TEs4cw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "a2c12b76",
+    "decision": "reject",
+    "reason": "Ministerial conference and government delegation participation",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "«الاقتصاد» تشارك في المؤتمر الإسلامي لوزراء السياحة بقطر - صحيفة الخليج",
+        "source_url": "https://news.google.com/rss/articles/CBMi2gRBVV95cUxPUS1OTGF4U2pybXZuLUE2TW9OZ2UxTkVwUjZWT3BwbUREVGxfNzN2b0hra3lwMTJSekJXSEJDRllnLVlYaVVYUmRFWTVFNUUzS2JsZjRhOHg4ZHp4QmdYU01MRUd0SG1PR3ZpaGxKTGtHUGxMZHVZWW5JeWtDUE90UEwwZ20xZXFfdEt5dkEyMElXLVd6YzF6WldXT2I2T2M3bUl4SVowc1BwQkdQRVlLamRtcFRQeFNMT0c4ZmJ5amxfaERUWGZKOXZrOEtJM1pCYzFrS2gwQlRTZjFMQ3V6YTZjZ1BWX0dXbEZKcUJXMk5XQmYxd3RNdld3d3NJSmVtWXFNZWEwUWs3cGNjU05WWWxTUExseVdWcnpfSkRlVjBOcWszTEJ2ZlBKYjFwTWJTY29OZFlsNC1sdjN5am5JOGFtZHVUMUk3b1dVbHJZVEdVeTduaFAtUFB2enVpQmlfLXJIYU4zNHhaQVlpMDdlQVpVOE1XSThVekdtTTVjdXZxM1NrYTFIdFFSenY0V2ZQeGVHbFJxS2s5S1dJblEwV09pMEFfVkQxMlljZlBJS1ZGaXBjN0VjbWFIZUlwYlZjcWZUUzk0OHZjc2tOcllPWERvbGJJd1otM003U0wyMjRaRXpDWEEydWx4U1JyS2dia0t3cHlMMDc0aFZ5OFI0V1U0OHJzS1BtQTlObkdzZ0UtZlItZWRtd2ZmNWp0V0NVMW1tbzFmVEp0eVlENXNyZkZqRTBvSVUtdWFpdTFkay0tWjhEZ1kyNXhwOEVkZHpzbXhzSTJSLWxSQQ?oc=5"
+      }
+    ]
+  }
+]
