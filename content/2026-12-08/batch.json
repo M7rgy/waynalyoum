@@ -1,0 +1,374 @@
+{
+  "date": "2026-12-08",
+  "posts": [
+    {
+      "post_id": "D41-01",
+      "format": "story",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "10:00",
+      "topic_key": "bahrain-harbour-ajwaa-festive-2026",
+      "title_internal": "Ajwaa Al Harbour festive season",
+      "hook": "أجواء الهاربر تنتظرك",
+      "frames": [
+        {
+          "n": 1,
+          "text": "«أجواء الهاربر» 🎄\nفي البحرين هاربر",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "Bahrain Harbour waterfront with festive warm lights, dusk, calm sea, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sunset coral palette, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "ضمن موسم أعياد البحرين 2026\nوين بتكون الويكند؟ التفاصيل بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: الهاربر / مكان ثاني",
+          "visual_prompt": "Waterfront promenade at Bahrain Harbour with glowing string lights, blurred crowd from behind, dusk, cinematic, photorealistic, 35mm, warm golden light, pearl white and sand gold palette, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "«أجواء الهاربر» في البحرين هاربر ضمن موسم أعياد البحرين 2026.\nوين بتكون الويكند؟\nالتفاصيل بالبايو.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#فعاليات_البحرين",
+        "#ويكند"
+      ],
+      "audio_suggestion": "soft festive ambient with light khaleeji percussion",
+      "visual_prompts": [
+        "Bahrain Harbour waterfront with festive warm lights, dusk, calm sea, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sunset coral palette, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "Bahrain Harbour waterfront evening",
+        "festive lights waterfront dusk",
+        "Manama skyline sunset"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lMkxsd2l6T2JZVkQzdGEwNkJad2YxNzJ2cmloR3JuZWMwUFM5b2FkQmU0NHItUUU3d0pZNk1TNncxQzlNM2RlMG1IRDZQa2QwaGpfN2ZSN1owWUFYY19hMW1Qaw?oc=5"
+      ]
+    },
+    {
+      "post_id": "D41-02",
+      "format": "story",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "12:00",
+      "topic_key": "rak-jebel-jais-reopens-dec-2026",
+      "title_internal": "Jebel Jais reopens to visitors",
+      "hook": "جبل جيس يفتح أبوابه من جديد",
+      "frames": [
+        {
+          "n": 1,
+          "text": "جبل جيس يستقبل الزوار من جديد 🏔️\nرأس الخيمة، الإمارات",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "Jebel Jais mountain range, Ras Al Khaimah, UAE, golden hour, winding mountain road, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue palette, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "ابتداءً من 8 ديسمبر\nشنو خطتك؟ التفاصيل بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: طلعة جبل / بحر",
+          "visual_prompt": "Panoramic view from a mountain summit over rocky peaks at sunrise, Ras Al Khaimah, UAE, cinematic, photorealistic, 35mm, warm golden light, coral and sand gold palette, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "جبل جيس في رأس الخيمة يستقبل الزوار من جديد ابتداءً من 8 ديسمبر.\nشنو خطتك؟\nالتفاصيل بالبايو.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#الامارات",
+        "#وجهات_سياحية",
+        "#الخليج"
+      ],
+      "audio_suggestion": "calm cinematic ambient with light oud",
+      "visual_prompts": [
+        "Jebel Jais mountain range, Ras Al Khaimah, UAE, golden hour, winding mountain road, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue palette, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "Jebel Jais Ras Al Khaimah mountain",
+        "UAE mountain road sunrise",
+        "rocky mountains aerial UAE"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMihgNBVV95cUxQb2F3NE5CNUp1bGRweWZfWFZ3WnpBc25DRlFaQmJMQnNKbnB6N1haRGNLRWxqWUpBS19IMDluQlRtQ3FIRmxIYmt3alBaaDNtUGg2djJlc1hzNFVsSmhFbjdVTG8yYUV0c3Y3Y3REZDZlX3pvbUdxNjJVVjhNdXlMTmlucVVRZURqclVyajlfNEJRMmduT3VzeVN6QWlVSGliSnBYZTlsQm9zU3d0V2EtTHExRHBzd3laaU5aQVFzdC1FOXBINnljem53WXI5aHNvUlZBMWIybWs1V0JZOU1FQWtHVjBZYlVFNzJQTlFNZThWWkhKMHpya0RtM25OZ01yUnVVa05iVExtVk5TS1VwWFJacHJXNGs1bDdfd3VaalJSNUVWX3lIa2RQRUNad1p6bHhsVXk1T0hFUjk3Q0R2dmoxWV9mRi1teDlvR0xDNUs2RVhZUjRDcW1wdy1ObTRocFZQeHRXSVJWbE11QkQ4NnJ1NkN3ZE9JSkhaejNsTWQyTkZVV1E?oc=5"
+      ]
+    },
+    {
+      "post_id": "D41-03",
+      "format": "carousel",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "14:00",
+      "topic_key": "bahrain-pride-theatre-rafa-media",
+      "title_internal": "Bahraini theatre and media pride",
+      "hook": "المسرح والإعلام.. فخر بحريني",
+      "slides": [
+        {
+          "n": 1,
+          "headline": "المسرح والإعلام.. فخر بحريني",
+          "body": "خبرين يرفعون الراس.. تعال شوفهم",
+          "visual_prompt": "Empty theatre stage with warm spotlight and velvet curtains, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sand gold palette, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "رواد المسرح البحريني في المهرجان الصحراوي",
+          "body": "مسرحيون بحرينيون يشاركون في المهرجان الصحراوي.",
+          "visual_prompt": "Theatre stage silhouettes seen from behind under warm lights, desert dunes backdrop, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold and coral palette, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "«شيمة» على الخشبة",
+          "body": "مسرح البيادر يقدم مسرحية «شيمة».",
+          "visual_prompt": "Wooden theatre stage with a single spotlight and drifting dust, cinematic, photorealistic, 35mm, warm golden light, sand gold and pearl white palette, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "تكريم من نادي راشد",
+          "body": "نادي راشد للفروسية وسباق الخيل يكرّم الكوادر الإعلامية البحرينية.",
+          "visual_prompt": "Elegant racecourse grandstand in Bahrain at golden hour, empty seats, cinematic, photorealistic, 35mm, warm golden light, palm green and sand gold palette, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "في «مهرجان رفة»",
+          "body": "التكريم ضمن «مهرجان رفة» للإعلام.",
+          "visual_prompt": "Vintage microphone and camera on a table with soft warm light, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and coral palette, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "احفظ وشارك ربعك",
+          "body": "تابع @waynalyoum للمزيد. التفاصيل في الرابط بالبايو.",
+          "visual_prompt": "Bahrain skyline at sunset with dhow sails on turquoise water, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sunset coral palette, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "caption_instagram": "المسرح والإعلام.. فخر بحريني 👏\nمسرحيون بحرينيون يشاركون في المهرجان الصحراوي، ومسرح البيادر يقدم «شيمة».\nونادي راشد للفروسية وسباق الخيل يكرّم الكوادر الإعلامية البحرينية في «مهرجان رفة».\nاحفظ المنشور وشاركه مع ربعك.\nالتفاصيل في الرابط بالبايو.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#فعاليات_البحرين",
+        "#إيجابية_البحرين"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "Empty theatre stage with warm spotlight and velvet curtains, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sand gold palette, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "theatre stage spotlight empty",
+        "racecourse grandstand sunset",
+        "vintage microphone warm light"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTE15ZXYxcHNJV0E2MlJQY0RxdjUxbFRJeGFMY242UkNGT1pHNjRMbTBZRHlpY21XOGhsd1IzYmc3TC1IdHNycU5oV2ZraV9lNUVRMGVOV0tCNmlpZVNIU00zSTZEbVFsVUUtVG9DNHFBS0M?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE1udmtxWWZQQ01NQUVwQlZMVWcycG1Oamw5cDAwN1lQZ1dUTDhVOUtOdGYxcnpLNXJXeDJxZUhfaFFLRjNkeDhmMWhaLXRHWjlvU0VOQW1VV2lGNG5fZXNOaDF0d3hYTkNnUURLTnk2QQ?oc=5"
+      ]
+    },
+    {
+      "post_id": "D41-05",
+      "format": "story",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "18:00",
+      "topic_key": "bahrain-shopping-festival-major-malls",
+      "title_internal": "Bahrain shopping festival with major malls",
+      "hook": "مهرجان التسوق جاي بالبحرين",
+      "frames": [
+        {
+          "n": 1,
+          "text": "مهرجان تسوق في البحرين 🛍️\nبمشاركة أكبر المجمعات",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "Bright modern shopping mall atrium in Bahrain with warm light, cinematic, photorealistic, 35mm, warm golden light, pearl white and sunset coral palette, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "وين بتروح أول؟\nالتفاصيل بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: مجمع قريب مني / أكبر مجمع",
+          "visual_prompt": "Shopping bags held by hands in a mall corridor, blurred background, Bahrain, cinematic, photorealistic, 35mm, warm golden light, pearl white and sand gold palette, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "مهرجان تسوق جاي في البحرين بمشاركة أكبر المجمعات.\nوين بتروح أول؟\nالتفاصيل بالبايو.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#فعاليات_البحرين",
+        "#ويكند"
+      ],
+      "audio_suggestion": "upbeat light khaleeji pop instrumental",
+      "visual_prompts": [
+        "Bright modern shopping mall atrium in Bahrain with warm light, cinematic, photorealistic, 35mm, warm golden light, pearl white and sunset coral palette, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "shopping mall atrium modern",
+        "shopping bags hands mall",
+        "Bahrain mall interior"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hSWVwOTN5MTNyZ2ZmOWk0THZGRVRlQTlPT2JCdDVpQVRvcXdPOFdLUEVadFVyVDQyWDJPQXpkNUdmbE0zUXNzNUh3eC1FMzZ2UmRIdmNfZXlZeHhpTzZ0N1g1RQ?oc=5"
+      ]
+    },
+    {
+      "post_id": "D41-06",
+      "format": "reel",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "time_local": "20:30",
+      "topic_key": "bahrain-rotax-max-karting-bikc-round4",
+      "title_internal": "Rotax MAX karting fourth round BIKC",
+      "hook": "كارتينغ بحريني من القاعدة 🏁",
+      "script": [
+        {
+          "t": "0-4s",
+          "on_screen": "كارتينغ بحريني من القاعدة 🏁",
+          "vo": "تعرف إن الحلبة فيها أبطال بحرينيين من القاعدة؟",
+          "visual": "Fast low-angle shot of a go-kart racing track surface at golden hour, motion blur, Bahrain, no faces"
+        },
+        {
+          "t": "4-10s",
+          "on_screen": "الجولة الرابعة\nBIKC",
+          "vo": "الجولة الرابعة تنطلق في BIKC.",
+          "visual": "Wide shot of a karting circuit with tyre barriers and warm light, no people faces"
+        },
+        {
+          "t": "10-16s",
+          "on_screen": "Rotax MAX",
+          "vo": "سائقو Rotax MAX يعرضون مواهبهم على الحلبة.",
+          "visual": "Close-up of a kart wheel and gloved hands on steering wheel from behind, helmet seen from behind, no faces"
+        },
+        {
+          "t": "16-22s",
+          "on_screen": "رياضة المحركات البحرينية",
+          "vo": "رياضة المحركات البحرينية تبدأ من هنا.",
+          "visual": "Row of colourful karts lined up on the grid at sunset, no people faces"
+        },
+        {
+          "t": "22-28s",
+          "on_screen": "شنو أكثر شي يشدك في السباقات؟",
+          "vo": "شنو أكثر شي يشدك في السباقات؟ قول لنا بالتعليقات.",
+          "visual": "Slow pan across the circuit with checkered flag waving, silhouette from behind, no faces"
+        },
+        {
+          "t": "28-32s",
+          "on_screen": "تابع @waynalyoum",
+          "vo": "تابع وين اليوم، والتفاصيل بالبايو.",
+          "visual": "Bahrain skyline at sunset with brand-colour gradient, no text"
+        }
+      ],
+      "caption_instagram": "كارتينغ بحريني من القاعدة 🏁\nسائقو Rotax MAX يعرضون الرياضة المحلية في الجولة الرابعة في BIKC.\nشنو أكثر شي يشدك في السباقات؟\nقول لنا بالتعليقات.\nالتفاصيل بالبايو.",
+      "caption_tiktok": "كارتينغ بحريني من القاعدة 🏁 الجولة الرابعة في BIKC مع سائقي Rotax MAX. التفاصيل بالبايو.",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#فعاليات_البحرين",
+        "#إيجابية_البحرين",
+        "#Bahrain"
+      ],
+      "audio_suggestion": "high-energy khaleeji trap percussion remix",
+      "visual_prompts": [
+        "Go-kart racing circuit in Bahrain, low angle, motion blur, golden hour, cinematic, photorealistic, 35mm, warm golden light, sunset coral and sand gold palette, no people faces, no text, no logos --ar 9:16",
+        "Row of colourful karts on a starting grid at sunset, Bahrain, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and coral palette, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "go kart racing track",
+        "karting circuit sunset",
+        "kart wheel close up motion blur",
+        "checkered flag race"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZE1kVXhpMkZKQ0syRno3OUwzV29KbTNLcmxtbGhwV0VsUEdXYlMtaENkVV9QeGFkMDJ0LTNWSDhYNm1yNEx2UC1sNjBBaFpGdkd3T2tJUGxDY1hOMWh2ZjlWOEt3M0pHd0RpVFZZVFd1VlJ6U1IxUy1EZ0FwYm45c1NudjBueDJ0cnpLa29jMm5vSmJmUnpqa01jLUlXUUFYWUVqS1c2OUJnUy1FN1hUcjdiVzZkQmxxZ2lER2FkNlgxWFVU?oc=5"
+      ]
+    },
+    {
+      "post_id": "D41-07",
+      "format": "story",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "21:30",
+      "topic_key": "oman-utmb-adakhiliyah-2000-runners",
+      "title_internal": "Oman UTMB 2,000 runners 90 countries",
+      "hook": "2,000 عداء من 90 دولة في عُمان",
+      "frames": [
+        {
+          "n": 1,
+          "text": "2,000 عداء من أكثر من 90 دولة 🏃\nيتسابقون في عُمان",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "Rugged Omani mountain trail at sunrise, A'Dakhiliyah, Oman, cinematic, photorealistic, 35mm, warm golden light, sand gold and coral palette, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "سباق UTMB في الداخلية، عُمان\nتجرب الجري بالجبال؟ التفاصيل بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: أجرب / أتفرج",
+          "visual_prompt": "Trail runner silhouette from far behind on a mountain ridge at golden hour, Oman, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue palette, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "2,000 عداء من أكثر من 90 دولة في سباق UTMB في الداخلية، عُمان.\nتجرب الجري بالجبال؟\nالتفاصيل بالبايو.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#عمان",
+        "#الخليج",
+        "#وجهات_سياحية"
+      ],
+      "audio_suggestion": "epic uplifting cinematic percussion",
+      "visual_prompts": [
+        "Rugged Omani mountain trail at sunrise, A'Dakhiliyah, Oman, cinematic, photorealistic, 35mm, warm golden light, sand gold and coral palette, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "trail running mountain sunrise",
+        "Oman mountains aerial",
+        "runners silhouette ridge"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMDR0Z2R3MF92ZThBZnRVeTFIYUVhenhTZXhHdEdMcDVqbTJ3M24tOGZ1ZGJrbExfNEVuSGVpS1o0SXJrc0UtZVVDdVBuLUxOUGVEX2dMNTBMVVRoeExTdHZKazZhai1ZRHpKNzhaNjhGUGFZREJ0aUczZWVjTHRiY2xPN1VuVDVYczdvSU9CbHJueE53VFVJQWlfd1k5ZzZLdEM1QUUwRktGeHg4OWp2Y2FlVjdCeDdhREhaWnJkbGXSAVpBVV95cUxNTDVIb2xYcF94NUQtVm1PTlhHWnlaUlpEb2ZZWGp0MGw3M0hQaElLYTNuUXBzaFVkTW84RWtQSEgyRmVLeW5tU2lvNnQxSXdCY3lpalo3ajN5WHc?oc=5",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVEVReFJub1FRakl6VGhiN24tQm9HQTBfVjlqWWdGLXFWX2Vid3BKd3BnMFFzSHI5LTU1M1hqcnNPamVuczZWYzhvZjhNNEtUZlU3YndGNGFRWHROVXNUbTlrNUNTcDRoNFR0Mzg3UVA4UmFYT19fZXMxX0dNbnY5TXVVMFFMLS1Nb3Zkd0JMTnlYY0NEbDlkb3RIRTVpc0tzNDVJekVBXzlkUm8?oc=5"
+      ]
+    }
+  ],
+  "day_theme": "food, cafés, new openings (applies to the Bahrain posts)",
+  "held_topics": [
+    {
+      "topic": "Sharjah Desert Theatre Festival free tents",
+      "reason": "unverified names: ['مهرجان الشارقة للمسرح الصحراوي']"
+    }
+  ]
+}

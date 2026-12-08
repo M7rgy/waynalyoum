@@ -1,0 +1,428 @@
+[
+  {
+    "id": "d5e52b8c",
+    "decision": "approve",
+    "reason": "Positive festival in Muharraq; dates still TBC, so no date set",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Muharraq Nights festival takes place on the Pearling Path in December 2026; dates to be confirmed.",
+        "source_url": "https://www.bahrain-confidential.com/bahrain-events-2026-guide/"
+      }
+    ],
+    "event_date": null,
+    "venue": "Pearling Path",
+    "angle": "ليالي المحرق تجي على طريق اللؤلؤ.. حط ديسمبر في تقويمك والتفاصيل بالبايو"
+  },
+  {
+    "id": "069ee82f",
+    "decision": "reject",
+    "reason": "Architect interview, no concrete place or event",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Anne Holtrop on architecture that arrives through process - Hube magazine",
+        "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONm5wOEpFSHk2cHNicF8wMHpGeUhnNDJjTDk3OVNOYjc2ZVBNNGtjMnZjX2hUNFpiVlJFZ29Uc2E1ZnV2N2xHYllrTzZuMG9NeENsWFFZVG15alQ2Q3hfSDUwYTZjaURmREd3ZEJGRXRnQ21kOFdWQmJpaHhEdndNT1NPZw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "a36b1446",
+    "decision": "reject",
+    "reason": "Regional airspace restrictions, security and tensions topic",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Kuwait Airspace Stays Restricted As Gulf Flights Keep Moving - www.thetraveler.org",
+        "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUEZvTkNDNWczd3htQkpHM3RlREhSOXNjTHRuclJ0SFdkcG43dF91ZHItQ0V3OTg5WkJ1YUpjWkMzLVBfQUluTGRBSEpsZzBrMzZNWER2UTAybjFJdzdZOVlFeFZLYmJxODZmdXBWMFJnenFDeVFsb201OXJlZExoakt2Zld3RkU5SlhmRXR0cDNLaGM?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "de55c67a",
+    "decision": "approve",
+    "reason": "Bahrain Harbour event within Bahrain 2026 festive season programme",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Bahrain Harbour hosts the «أجواء الهاربر» event as part of Bahrain's 2026 festive season.",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lMkxsd2l6T2JZVkQzdGEwNkJad2YxNzJ2cmloR3JuZWMwUFM5b2FkQmU0NHItUUU3d0pZNk1TNncxQzlNM2RlMG1IRDZQa2QwaGpfN2ZSN1owWUFYY19hMW1Qaw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "البحرين هاربر",
+    "angle": "أجواء الهاربر تستقبلك ضمن موسم أعياد البحرين.. وين بتكون الويكند؟"
+  },
+  {
+    "id": "3b4cebbc",
+    "decision": "approve",
+    "reason": "Bahraini theatre artists featured at Sharjah Desert Festival, positive culture",
+    "category": "art",
+    "region": "gcc",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Bahraini theatre pioneers take part in the Sharjah Desert Festival.",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxcnFYLUdVVTRJZENoYXQyX3lHb2RHV0w4aWNqRkVObGpwNlFfbGZaRm1hX05VU3BWUjZWVGtObmdNWGNHTVlncjZBbVVqVFJLd3VF?oc=5"
+      },
+      {
+        "fact": "Al Bayader Theatre presents the play «شيمة» as part of the festival.",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxcnFYLUdVVTRJZENoYXQyX3lHb2RHV0w4aWNqRkVObGpwNlFfbGZaRm1hX05VU3BWUjZWVGtObmdNWGNHTVlncjZBbVVqVFJLd3VF?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "مسرح البيادر، الشارقة",
+    "angle": "المسرح البحريني يفرّد أجنحته في الشارقة.. شيمة على خشبة البيادر"
+  },
+  {
+    "id": "98c37c7d",
+    "decision": "reject",
+    "reason": "Global F1 news with no Bahrain or GCC link",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Kick-off for the 2027 Formula 1 season: ‘F1 The Show’ featuring all the GP stars - SPEEDWEEK.com",
+        "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTzZMYXFnbGFQSFFweVZyTlpyUk5VbHBTemlXZW42VTY5a2MtLVRrMHRHbzhkZENQRjl0MmhfdTFweFBmazZpZkQzbjJybWoxRGp3aVNsMVFUek5sazVyTjlTRENsSWZFNmRXbHlEYkQwcFFsM1ZBWXJxYmxaUkF2QUFBRkxSbnhOQnF1dEpsMHdDZw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "9f20cc47",
+    "decision": "approve",
+    "reason": "Positive community tribute to Bahraini media professionals at Rafa festival",
+    "category": "community",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Rashid Club for Equestrian and Horse Racing honours Bahraini media professionals at the Rafa Media Festival.",
+        "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1udmtxWWZQQ01NQUVwQlZMVWcycG1Oamw5cDAwN1lQZ1dUTDhVOUtOdGYxcnpLNXJXeDJxZUhfaFFLRjNkeDhmMWhaLXRHWjlvU0VOQW1VV2lGNG5fZXNOaDF0d3hYTkNnUURLTnk2QQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "نادي راشد للفروسية وسباق الخيل",
+    "angle": "نادي راشد يكرّم الكوادر الإعلامية البحرينية في مهرجان رفة"
+  },
+  {
+    "id": "5e9dbfd7",
+    "decision": "approve",
+    "reason": "Positive shopping festival with major malls; no date given",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "A shopping festival is being organised in Bahrain with major shopping malls participating.",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hSWVwOTN5MTNyZ2ZmOWk0THZGRVRlQTlPT2JCdDVpQVRvcXdPOFdLUEVadFVyVDQyWDJPQXpkNUdmbE0zUXNzNUh3eC1FMzZ2UmRIdmNfZXlZeHhpTzZ0N1g1RQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "مهرجان التسوق الجاي بمشاركة أكبر المجمعات.. وين بتروح أول؟ التفاصيل بالبايو"
+  },
+  {
+    "id": "a683a128",
+    "decision": "reject",
+    "reason": "Egyptian political commentary on presidential initiative",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "«30 دقيقة بدل شهر».. عمرو أديب يكشف تحركاً رئاسياً لإنهاء الروتين في مصر - ايجي بودكاست",
+        "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBmYmhVRUdnWnE4NHBuTVQ3Nm91NWJmb3dXVG5ENjlWeGpSTHUyaE1lQ2xXNklxRGQ1OGV4S0lJaC1VQldB?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "5f7111be",
+    "decision": "approve",
+    "reason": "Positive grassroots karting round at BIKC showcasing Bahraini motorsport",
+    "category": "sport",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Rotax MAX karters showcase Bahraini grassroots motorsport in the fourth round at BIKC.",
+        "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZE1kVXhpMkZKQ0syRno3OUwzV29KbTNLcmxtbGhwV0VsUEdXYlMtaENkVV9QeGFkMDJ0LTNWSDhYNm1yNEx2UC1sNjBBaFpGdkd3T2tJUGxDY1hOMWh2ZjlWOEt3M0pHd0RpVFZZVFd1VlJ6U1IxUy1EZ0FwYm45c1NudjBueDJ0cnpLa29jMm5vSmJmUnpqa01jLUlXUUFYWUVqS1c2OUJnUy1FN1hUcjdiVzZkQmxxZ2lER2FkNlgxWFVU?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "BIKC",
+    "angle": "أبطال الكارتينغ البحريني الصغار على الحلبة.. شوفهم بالسرعة"
+  },
+  {
+    "id": "1f7bb39a",
+    "decision": "approve",
+    "reason": "Positive entrepreneurship story in Dubai",
+    "category": "community",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "A Filipino woman from a small Cagayan town now runs three of her own businesses in Dubai.",
+        "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObnByZE5GNElxNmRBSWlTakRvUXlIek1YbW9BMm5YQkJkYzJXLVNNaFR6Q0YxRlZjTUlJLW5naFhoRm9KZ1NnT21DTHAzZi0zb3NNbEw5eEMyYnFuc2laVnhYblkzWTJWSFk4YTRhMGdZcTh2YlJHRWZFN0JTNWNvU1U3MW9LRms0eXFwMHFhcVB3UkdtVk04MkI0Smk2REo2MWpHa1luMkR4T3VyOEdVaHN3?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "Dubai",
+    "angle": "من قرية صغيرة لثلاث شركات في دبي: سالفة نجاح تستاهل تعرفها"
+  },
+  {
+    "id": "81271d60",
+    "decision": "approve",
+    "reason": "Positive sport event returning to Dubai in January",
+    "category": "sport",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "World-class darts returns to Dubai in January.",
+        "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUk9rOGUxTFpuV2xhVDV5X19SdkdUdmo1X0FyM2tsX3VJNTZ5WjBaVXNNc2lTWUxhTTBIMklLY0YxTnhsNHhJd2RQbDZpSXhxR1Uxbk9WQ2tKTXZmU293WFkzNEtQZjJnVzVuX3R6MUVablRVT3QzVWFuU0NhYUF4UWQwcldqNERfdzdQMDk3cjJnR01pMkdnYmNfOE5FV1dxQWVZMTdoUXA2cDg3Rmg1YmFlU18?oc=5"
+      },
+      {
+        "fact": "The event carries a prize pool of AED 477,000.",
+        "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUk9rOGUxTFpuV2xhVDV5X19SdkdUdmo1X0FyM2tsX3VJNTZ5WjBaVXNNc2lTWUxhTTBIMklLY0YxTnhsNHhJd2RQbDZpSXhxR1Uxbk9WQ2tKTXZmU293WFkzNEtQZjJnVzVuX3R6MUVablRVT3QzVWFuU0NhYUF4UWQwcldqNERfdzdQMDk3cjJnR01pMkdnYmNfOE5FV1dxQWVZMTdoUXA2cDg3Rmg1YmFlU18?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "Dubai",
+    "angle": "دارتس عالمي في دبي بجوائز تتجاوز 477 ألف درهم: محد يبي يتفرج؟"
+  },
+  {
+    "id": "ddd412f1",
+    "decision": "approve",
+    "reason": "Positive arts festival in Sharjah with free desert tents",
+    "category": "art",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Sharjah Desert Theatre Festival features six plays from six Arab countries.",
+        "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPckNhbGpsbEtKMzlTd1E1aDJKdjlXTy1HV2Y5Z0V4S0p1OG5xb0htQ05XWENaNktlOTZJdlZCSHlDWWI4NXFVd1ViMDc3dGlQV2hIRGhFbW9mZkhENmVYNkFfZVdYc3pOQ2RrclZyaEZKYmNaZUI2dTFVVXNDSXJEcDV0eXV5Um4tcjZob2FlaExhTGVEYTZoY2JwMC1DOHhhZWo2RGhmMzZFUVpEVl9Xa3EybWdlVzNaXzgtN0tzdXJjd1pvMHRCY3hEX29JU256c3llRQ?oc=5"
+      },
+      {
+        "fact": "The festival offers free desert tents to visitors.",
+        "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPckNhbGpsbEtKMzlTd1E1aDJKdjlXTy1HV2Y5Z0V4S0p1OG5xb0htQ05XWENaNktlOTZJdlZCSHlDWWI4NXFVd1ViMDc3dGlQV2hIRGhFbW9mZkhENmVYNkFfZVdYc3pOQ2RrclZyaEZKYmNaZUI2dTFVVXNDSXJEcDV0eXV5Um4tcjZob2FlaExhTGVEYTZoY2JwMC1DOHhhZWo2RGhmMzZFUVpEVl9Xa3EybWdlVzNaXzgtN0tzdXJjd1pvMHRCY3hEX29JU256c3llRQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "ستة مسرحيات من ستة دول عربية وخيام صحراوية مجانية: ويكند مختلف في الشارقة"
+  },
+  {
+    "id": "be40b55e",
+    "decision": "approve",
+    "reason": "Bahraini theatre participation in a positive cultural festival",
+    "category": "art",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Bahraini theatre pioneers take part in the desert festival.",
+        "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15ZXYxcHNJV0E2MlJQY0RxdjUxbFRJeGFMY242UkNGT1pHNjRMbTBZRHlpY21XOGhsd1IzYmc3TC1IdHNycU5oV2ZraV9lNUVRMGVOV0tCNmlpZVNIU00zSTZEbVFsVUUtVG9DNHFBS0M?oc=5"
+      },
+      {
+        "fact": "Al-Bayadir Theatre presents the play \"Shima\".",
+        "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15ZXYxcHNJV0E2MlJQY0RxdjUxbFRJeGFMY242UkNGT1pHNjRMbTBZRHlpY21XOGhsd1IzYmc3TC1IdHNycU5oV2ZraV9lNUVRMGVOV0tCNmlpZVNIU00zSTZEbVFsVUUtVG9DNHFBS0M?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "مسرح بحريني يطلع للمهرجان الصحراوي بعرض \"شيمة\": فخر المسرح البحريني"
+  },
+  {
+    "id": "fd58866d",
+    "decision": "reject",
+    "reason": "Humanitarian disaster and displacement; outside red-line scope",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Gaza floods: Damages 100000 tents, affecting 220,00 displaced - News of Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWXdpYTBhZjR3aG91eURudHZrcXFwaVNPSVY3amY4MVJqODBRZlk5MEl4LU9Pd3A1TG9FdllNVHoxSkF4V0dtbl9tMmUtZEhIMDBNcTlsN1pYY19zZW55ZDBrTkFROEFndEFMTGdPcG4tdkpTXzRqWlN6N2xKV2d5M05EZWExaEhFZjlBa0xNZGM0V0dBXzJud0x5d3NzLTUzUXJlejVXb203QU9fZVRJSHh5ZFYzeUpE?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "1bcdb3b7",
+    "decision": "reject",
+    "reason": "Event location outside GCC (Mexico)",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Six International Awards for ALMA Highlight Huatulco’s Emergence as an Architectural Destination. - EIN Presswire",
+        "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMVFZRGVtTWV0YjhLMVR6Mm9NbXpoblpkaXRaM21Xbjc1VXhzdmR2Vzg1cUE4cmFnTUhRZ3NiUHR4Nll1clpEOHhRN19DSGNvWm0tUTlocWY0NW5VNk5ER2R4WF83d0F4VzZIWUNIZy1HS3pNY0VWR3o4Z0dxM3FPNGhTaVZ3LXd2RFF4Ri1zOS1lZnkzUHlnNDFvMWZ5ZDM2UW1rZ1hpLVdCbUNKVWVycjVjX0Rhbl8wUEFPc2RDZDczMzhNVUdXeWxOS0drV0dpaTVMWElYN2FTV0U?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "34ca9439",
+    "decision": "reject",
+    "reason": "Government diplomacy and intergovernmental conference coverage",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Qatar Business: UAE highlights tourism cooperation, sustainable growth at OIC Conference in Qatar - Gulf Daily News (Bahrain)",
+        "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeDU5QVdvSTFMSlNfR3ZMdU5Wd01iTDZEVUNLQUw2SlR6RzVMRXE4ZmhHa3J3LWZuVEFUdlNOUV9TMzUwUk1UbGR0Yk14cXlLWThCU1RFUGFFZnZ6TnZITnhUYUZTN1hhMEJjT0swTFJrQW5LYW51dnVxemNuLVJzdWd4elF1YUxncFFfTEU5cm5PN0N0M0swXzZ3MlloU0p4bWFKanRVN0FUVjZ3eHVfcXpCUHpSVjRxWTZMV1o1djA?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "85ecaaae",
+    "decision": "reject",
+    "reason": "Vague corporate appointment news without event details",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "UAE Business: SAONA appoints GM ahead of Dubai opening - Gulf Daily News (Bahrain)",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xZjd1Q1RjQnE5eVNGZXcza1YzVnZROGs2OGNpdDRDMnpLWHRWMm52X0FiYWZGSngyWHVEWEY0bndNdE9MTlQ3eHlLQnRZUmYyRHJN?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "95b65063",
+    "decision": "approve",
+    "reason": "Positive sport event with 2,000 runners in Oman",
+    "category": "sport",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "2,000 runners will participate in a UTMB trail running race.",
+        "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVEVReFJub1FRakl6VGhiN24tQm9HQTBfVjlqWWdGLXFWX2Vid3BKd3BnMFFzSHI5LTU1M1hqcnNPamVuczZWYzhvZjhNNEtUZlU3YndGNGFRWHROVXNUbTlrNUNTcDRoNFR0Mzg3UVA4UmFYT19fZXMxX0dNbnY5TXVVMFFMLS1Nb3Zkd0JMTnlYY0NEbDlkb3RIRTVpc0tzNDVJekVBXzlkUm8?oc=5"
+      },
+      {
+        "fact": "The race takes place in A’Dakhiliyah, Oman.",
+        "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVEVReFJub1FRakl6VGhiN24tQm9HQTBfVjlqWWdGLXFWX2Vid3BKd3BnMFFzSHI5LTU1M1hqcnNPamVuczZWYzhvZjhNNEtUZlU3YndGNGFRWHROVXNUbTlrNUNTcDRoNFR0Mzg3UVA4UmFYT19fZXMxX0dNbnY5TXVVMFFMLS1Nb3Zkd0JMTnlYY0NEbDlkb3RIRTVpc0tzNDVJekVBXzlkUm8?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "A’Dakhiliyah, Oman",
+    "angle": "2,000 عداء في تحدي الجبال بعُمان: تفاصيل المسار بالبايو"
+  },
+  {
+    "id": "357d686c",
+    "decision": "reject",
+    "reason": "Iraqi carrier and Basra route fall outside GCC scope",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Iraqi Airways launches direct Basra–Muscat flights, expanding regional aviation network - Gulf News",
+        "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX0FBTTQ0aWZlMzZXWGRxNC1fTU1lSXFDQ2gtUDBnZG43S2lBYlRmTUxZQ05GMExxU3M2TE5LVUVhbDladzdZU1NKQ0tCSXFEUHFEQzRsZ0NVZGhWc0NyS0NvaHVQNjhFazc4ZjhRYTBYOXlZRF9vUThMa0x2ZFk4NkRHNWtSc3hTLWtNbS1VWkFZT2Nfcmh2V19QOWtkbVVrc3JBQU5tLUZtU0lVM3NnYkNGdmt2bXZRUzBkZlpMVXpwSy1tLU9aadIB2wFBVV95cUxOWk9DVXdGd0E5b3pIWWxsY0FlZVFPM2RKanE2RDBENi1QN3FxU0dLOS1FY1lBdEwwa3pkZ21FbVV2b2ZVN3VQa3ZYRWt2RTI0RXBQZGV0bjkxdlhVaEptVHlmUkhIalpqUFZtZEJGaENsUGt1WnI4RGZxek1RUVVwNnZRVExFaUI3WGlxS0tEaVY5LTU4QUNJWmFPSFkyOVZ1ZWZ2TXQyWWIwQU1MMEpYODZ0aGY0Vm9Zenp3VS1jbVNpWG13eUUyRXpkRGxsNnVUWVd3cEJmeXROOUk?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "c46f3c9a",
+    "decision": "reject",
+    "reason": "Iraqi airline route; not a GCC-origin story",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Iraqi Airways launches direct flights between Basra and Muscat - Oman Observer",
+        "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa0JyWWNQTEx2UjlHdjZLeFFKUFg2YU9kWC1CSm9GRFk2ZlNSLVJwNU5fenRwZFRGSHg5NzZYempQRE5mamNPdTFJcmVfcUlSN3lDRDhrcXJlZEhwM1FnMTRlN2RTRG84S2hLRzlrR3JqOXlWcGhJQ2Zkek1UYWVpc0RBcWlseXlWcVV0XzJ2MG9NUGFwYVR3Um9pMzZjLXg0d0FucHNhODlFc3VaSzFjMThoM1hDOWxNUnRNa2VR0gFaQVVfeXFMTzBlVjJoZnV6TDl0R1ZNdVp3dFdVOW0wcUNndTlzYldkMFR2YWt5QXNaSEZXSnlSTjZfY1R0anlnN1Zmc3E5emx4U3ptd3ZwWDZpRU5JaVdQdHd3?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "52aa52a9",
+    "decision": "reject",
+    "reason": "Horse racing in UK/Ireland; outside scope",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Aidan O’Brien cares more about the British trainers’ title than he likes to admit - and he’d regret letting it slip through his fingers - Racing Post",
+        "source_url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNc0FfT1FKZ2RENGN5am9tb3BIR29tSjFTSVM0WlVNZjN6OG9CZnF5Z2FJSWp2aWpXX0NzQlNJaTR0UW5ocE1mNWQ1U1lnNVJjNU9hS013WksyZmtESFVwdWduZVJKRENFMmZRZXFJemNyRVdzUnpPa01zRzgtNko1S1dJZjdTMUVyNUtOT0EyYy1EalMyQWtTNFZHeVpmNmdNX0hmYmxybmZjZExpdWNKdXJCRnpCQk81NjE1dHBZRUdubllUbkZ3NEVMYXp0R2VyTGtsRWY3MEp6aHJnZGVuY1ZWRFNxTnZoaUY2Z3M4dHQ2X1REUmdwWDYwZFNxRUtGcElqRjR4TTV5cnNaQlhZQXM2MFYxYnNiWk5RTQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "567516cb",
+    "decision": "approve",
+    "reason": "Positive sports event in Oman with verifiable participant numbers",
+    "category": "sport",
+    "region": "gcc",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "2,000 runners from over 90 countries will compete in Oman in UTMB.",
+        "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMDR0Z2R3MF92ZThBZnRVeTFIYUVhenhTZXhHdEdMcDVqbTJ3M24tOGZ1ZGJrbExfNEVuSGVpS1o0SXJrc0UtZVVDdVBuLUxOUGVEX2dMNTBMVVRoeExTdHZKazZhai1ZRHpKNzhaNjhGUGFZREJ0aUczZWVjTHRiY2xPN1VuVDVYczdvSU9CbHJueE53VFVJQWlfd1k5ZzZLdEM1QUUwRktGeHg4OWp2Y2FlVjdCeDdhREhaWnJkbGXSAVpBVV95cUxNTDVIb2xYcF94NUQtVm1PTlhHWnlaUlpEb2ZZWGp0MGw3M0hQaElLYTNuUXBzaFVkTW84RWtQSEgyRmVLeW5tU2lvNnQxSXdCY3lpalo3ajN5WHc?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "ألفين عداء من أكثر من 90 دولة.. عُمان تستقبل العالم على الجبال"
+  },
+  {
+    "id": "eb4586f6",
+    "decision": "approve",
+    "reason": "Positive tourism reopening in UAE, confirmed for today",
+    "category": "tourism",
+    "region": "gcc",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Jebel Jais in Ras Al Khaimah resumes receiving visitors today.",
+        "source_url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQb2F3NE5CNUp1bGRweWZfWFZ3WnpBc25DRlFaQmJMQnNKbnB6N1haRGNLRWxqWUpBS19IMDluQlRtQ3FIRmxIYmt3alBaaDNtUGg2djJlc1hzNFVsSmhFbjdVTG8yYUV0c3Y3Y3REZDZlX3pvbUdxNjJVVjhNdXlMTmlucVVRZURqclVyajlfNEJRMmduT3VzeVN6QWlVSGliSnBYZTlsQm9zU3d0V2EtTHExRHBzd3laaU5aQVFzdC1FOXBINnljem53WXI5aHNvUlZBMWIybWs1V0JZOU1FQWtHVjBZYlVFNzJQTlFNZThWWkhKMHpya0RtM25OZ01yUnVVa05iVExtVk5TS1VwWFJacHJXNGs1bDdfd3VaalJSNUVWX3lIa2RQRUNad1p6bHhsVXk1T0hFUjk3Q0R2dmoxWV9mRi1teDlvR0xDNUs2RVhZUjRDcW1wdy1ObTRocFZQeHRXSVJWbE11QkQ4NnJ1NkN3ZE9JSkhaejNsTWQyTkZVV1E?oc=5"
+      }
+    ],
+    "event_date": "2026-12-08",
+    "venue": "جبل جيس، رأس الخيمة",
+    "angle": "جبل جيس يفتح أبوابه من جديد.. وين تروح اليوم؟"
+  },
+  {
+    "id": "528dbe0d",
+    "decision": "reject",
+    "reason": "Political figure as subject; national liberation anniversary",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "سوريا تحتفل بالذكرى الثانية لتحريرها.. فعاليات رسمية وشعبية في المحافظات والشرع يؤم المصلين في حمص - الكويت بوست",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90TjlaaU9MZ3VYTlkzTjdDSHJpVmpSOGF4SDZ0U2hJQzROTk4xQVJyZmlQMkxhaVlvek1KWXh4WTUyQzNBT1otOVppWTJHQm1QU1VDUUVmN0dXTWo1QUE?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "0c2538bf",
+    "decision": "reject",
+    "reason": "National-day parade with political framing; doubtful",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "March of the Union Marks 55th UAE Day | The Gulf Independent - Howl.Link",
+        "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1sMkdaeXptUURvMzhJbXh6UVdiLWY4M2dLZi15aTZSVzFyQnYxMEQ5NThucDkwUWdEWE1n?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "d52e0ab7",
+    "decision": "approve",
+    "reason": "Positive UAE family tourism offer, verifiable promotion",
+    "category": "tourism",
+    "region": "gcc",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Dubai Crocodile Park offers free entry for children this December.",
+        "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOb1FRSUt0Nzc1c1lncnN3QndqZURtZFBLRkVKSDFrQ05PdjJsNV9ibUR6d29kZXFIUExweTNrUlJQWFV3MzdieUh2TzRrRE9tV0dMeF9qY3llT1Y5V2l2X0VxVWlxcV9NUGV2NThXRzhReFRJbTNZSnE4NE92LVFGcjNEUTQwTVU4YkMxTWRpYy14S01nSDQ4NkRNYTNCWWpPVWx4VEViaEd0Qmx2Qkl2NGhkS3NhODRYQmtlZUdXTQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "Dubai Crocodile Park",
+    "angle": "أطفالكم يدخلون مجاناً.. ويكند ديسمبر في دبي"
+  },
+  {
+    "id": "5ba1441a",
+    "decision": "reject",
+    "reason": "Kuwaiti bank activity held in Egypt; outside GCC",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "بنك الكويت الوطني - مصر يشارك فعاليات اليوم العالمي لذوي الهمم بأكاديمية طيبة للعلوم والتكنولوجيا - شبكة تواصل الإخبارية",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05a3VGdFNpd1QxaHdENGE1QUtiWTRYVUZHMVV3aGtOdzVPaWdISldoMmR1bW9oLTZYbjlOb0JJeUQ0N28zdndRbjJ6eG1ra3h2OHNZ?oc=5"
+      }
+    ]
+  }
+]
