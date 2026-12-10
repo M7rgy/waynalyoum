@@ -1,0 +1,419 @@
+[
+  {
+    "id": "d5e52b8c",
+    "decision": "reject",
+    "reason": "Duplicate of Muharraq Nights item; kept the newer report",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Muharraq Nights festival on the Pearling Path, December 2026 (dates TBC — check before posting)",
+        "source_url": "https://www.bahrain-confidential.com/bahrain-events-2026-guide/"
+      }
+    ]
+  },
+  {
+    "id": "dd82f553",
+    "decision": "reject",
+    "reason": "Outside GCC: Texas, USA restaurant opening",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Hangry Joe's Hot Chicken & Wings Opens in Palmhurst, Texas, With Free Chicken Sando for New Flock Members - EIN News",
+        "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObnE5akNaUUZMSlg5SkNlQ0FHZTFDWXJ1amE4ZkhuTUNiUzBidnlpOUE0UGtjSmhaU1JJU3oybkljT0FWSmxLTHNkRnZrMDNFUlFKV2s1TDktdzFGRzdTVG90ckN5TXVBeV9sMm5pWkprQWFsQ25mZU9Dd2h5RkMtcWVNZk9zQmU2Z1oxTEpDTFlndS1Jald0VWFIVm5Vd0lrWGx5eXVVZldTNEpfSGpFb2lPUHhiV2dORjRxLURjOXFmUFp6UExrY2NHeVBFYTFOQnBFMmwwTW51SG8?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "abc82335",
+    "decision": "approve",
+    "reason": "Positive Bahrain celebration event with a month-long programme",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Bahrain celebrations (أعياد البحرين) at Marassi Galleria run for a full month.",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sek1GN1JCa3RrM3FFOFRMVW9oTTAtSWNVRExKdHJ3TnhETUFsdDBlMWdhakU5WDh6RjA5dWc1LWpDcVdwREhSdVNNSDJYWHZOWjd3?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "مراسي جاليريا",
+    "angle": "شهر كامل من الاحتفال في مراسي جاليريا.. وين بتكون عائلتك هالويكند؟"
+  },
+  {
+    "id": "6940b367",
+    "decision": "reject",
+    "reason": "Not a real place, event or achievement; viral-content roundup",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Nature’s Funniest Moments of 2026 - News of Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9uT1hzMWEtNklieVQ1U2tZWnlBZWRNeEc5NVkyVXh0U2JhZXVRTnFLVGdidGU0RFZ1Q3hLSmdJc0pBUVNIYmlPcTZBbmp4ZFVleThpXzNWSmU0M3pGRHpfbjNKM1Y3NEd1eUg2aXlXbHlDVXRlakJmS1o1YkZfUQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "0d6064a2",
+    "decision": "reject",
+    "reason": "Celebrity sports news, not Bahrain or GCC",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Lewis Hamilton nominated for 2027 Autosport Awards after first Ferrari victory - Scuderia Fans",
+        "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVNncURaNFljTFh1NkpyYWpGZElUNEpNLUVDbkxMUW1vY0FJTUVDd1FsZk9tb0pHQjFoM1pyd2lqY0J6c25lSHVFcjhYMUg2MjI2LXYzZnVZS3FBQWozM0p5SEo3MGt4MzVTOFQyUm9oRTRXNTcyRTFKYkMwMm9BWGRrUnZCOXk3WmxFUGVvWEJKMDBRcXhrcG85Q1ZicnJsV2JiT0dQcw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "b48dc442",
+    "decision": "approve",
+    "reason": "Concrete positive GCC aviation achievement with named awards",
+    "category": "tech",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Emirates took three top spots at the 20th Aviation Business Middle East Awards.",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00eEIya1o1WTZLdTh4WWpDYV9FemxzM2doOS1XRHQ3MG15ZlBKckItZVgzb09zTW11LUd1WTdRYlJBWjNkLTM2U2Fqa2F6cFVPRDFF?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "إمارتية تكتسح المراكز الأولى.. فخر خليجي في سماء الطيران"
+  },
+  {
+    "id": "877c6951",
+    "decision": "reject",
+    "reason": "Religious-themed event; excluded under religious-content rule",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Bahrain: International Gita Mahotsav Celebrates Timeless Wisdom of Bhagavad Gita - Lokmat Times",
+        "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdm9KZ3VidlQxSjVLeFk0VVFQOHdZT0JralZDM1VBbWRpUlhtd0NSeW01WXhzRWZfRFhIUC1DN1M1R3VjT2RVdUl3M0NmdFNURXBBNldJUU1YUGQyX0lkTjNHMkRVU2ZYQWxkSzZrajQ4dmkzWkJtbDNfQ1gzaUFPaU1DeFJHdFFtN29sMmd2ZU9BbE5YY05EQkdnMW9FVlpmMTJ2MURpX1NaSkVmTjVXTUlwcjBFY0JVNnBIZXc0eG1NVEoxMkZlcmJLMNIB0AFBVV95cUxPVHpjZGN3eGJYTlBaSlNDV0tLMDRFRWpCNU1TdXE2UUs2TjZuTUlocG91WkNlU1dQc1UwT2ctRnVsa3RrX2NWelAxdTB6cEFBbGxZV1A4NUJKVzMxWnlhTG1PNUFNc05CTFFtZW9fcWQtWFY3RXpIYkVDZEo2NHM1SGNnNHFoejVHejZDSEg3b3A5VlkwTndtUGtJNV9zRFZwUmZhcnBHWWQ3ZFVneVBRZVAtN3pnLUJfZ1pjV0d5VFNIZjFuNlRKMXFuU2Zpc1la?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "4d8cdd34",
+    "decision": "reject",
+    "reason": "Outside GCC: Nashville, USA restaurant",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Early 2027 opening eyed for Gulch restaurant - Nashville Post",
+        "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQVBCT0UyU3pIZktEdXVSMWIxd0l6c0hPSUZ3bnZCUDNkb0prbDBnZnRNdW5aNkZMYUhhdVRoWTNCYTFxM0hWcEtrLWtLaTYzdVBkdDBFS3lSZkVPR1hoSzNCN2E5aEhtSFg1RU96NnlHSTNUUDAydjJXNTdSb2gyY0FVQlBZQW05VnJCck04MmNTN0JlQklyMzFCd29OMUlZOS1uUmhMMHlEdVo5UGYtcEtSSmFWQmVlaEZUNWhsekVGYU1qbXRhdlFOZUZZX2xHZ3ZSME9FWjctRktYM0E?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "ba8a7775",
+    "decision": "approve",
+    "reason": "Positive Bahrain cultural festival, fifth edition, many exhibitions",
+    "category": "art",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Muharraq Nights festival is in its fifth edition.",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE90X001Y2loa05QS25Ua0tMbTBldFBjTUdOZVI2ekNIR0s4U0FYZXktYUlTZ1hlTzdvYWNSMmZkN3BjRDdlRTNmbl83SmV0VEN5MzlqY25ZNmdDdy02MUVNX21PZw?oc=5"
+      },
+      {
+        "fact": "More than 35 cultural, artistic and documentary exhibitions are part of the festival.",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE90X001Y2loa05QS25Ua0tMbTBldFBjTUdOZVI2ekNIR0s4U0FYZXktYUlTZ1hlTzdvYWNSMmZkN3BjRDdlRTNmbl83SmV0VEN5MzlqY25ZNmdDdy02MUVNX21PZw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "المحرّق",
+    "angle": "٣٥+ معرض في ليالي المحرّق.. وين تبدأ جولتك؟"
+  },
+  {
+    "id": "33c37ff6",
+    "decision": "approve",
+    "reason": "Positive GCC tech event announcement with named event",
+    "category": "tech",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Dubai will host GITEX World RobotiX in September.",
+        "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWUZwZm1CaF95ZGx1TU9Zb3ZnZEgzMnFvTk5fYndVczR3aTJpVlhKNk56dDdDUmdKdG1FSlNYUnlkbS10NGFLdVRKRTdYVmIwSVpQeTRUQ2tGTWdLbFd4T0NUOVQ3MldncUFBbGZJSU82dW0xSUMyOENNYWlEQ0JaTWowSTdjeWNUcG1NR3MzNTJMUQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "دبي تستضيف الروبوتات في سبتمبر.. مستقبل نشوفه قريب"
+  },
+  {
+    "id": "e7e83ff1",
+    "decision": "reject",
+    "reason": "Government-linked observance with no concrete event or details",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Oman marks International Human Rights Day - Gulf Daily News (Bahrain)",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mZkdlWXNzbDllQlo3Y1hUTHlpWHR2ejFta0YtOFJ0MEtGQkJpcHNuQmhuZ2dsZ01nWHFGeUpNV25vcUt6ZXVfMlkwNzgxdlhpMTUw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "c033ffd2",
+    "decision": "approve",
+    "reason": "Positive Bahrain community opening; no date or venue details given",
+    "category": "community",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Korean Corner opens at Polytechnic",
+        "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNckFwR0FXXy1wbHJXbVRDZ1hmR3dDU2t3SUVtVUFjNThWSXhpd1VtSDZteXdqSHlkNktiTzFuWTZaV0d0dkRDeUxaNGtublFZbnFjMUxkUlpabzJxZG9tVFVieWN4SHoyVDhERnA0cWRIUDBEZGRZU1M1VWRUUUtoNA?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "Polytechnic",
+    "angle": "ركن كوري جديد في البوليتكنك، تجربة ثقافية تستحق الزيارة"
+  },
+  {
+    "id": "b79f716f",
+    "decision": "approve",
+    "reason": "Positive Bahrain professional conference; no date given",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Bahrain Veterinary Conference 2026 focuses on animal health",
+        "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOblBQSjdmSU4wWWxJR1hFbU15b2NSNjVPM2RIY3ZhYVJmMzY2U2kzWUVCUnM4NndXZkFGQkdTaVN0cUMwWElDTThkX1dLcllHc3ljMkx0bnRyRnR0NWJoazBmR08wRmFta1YzQUlDLWg4THNTblU2eHpjZTN0dmllOVRVVzk?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "مؤتمر البحرين للطب البيطري 2026 يركز على صحة الحيوان"
+  },
+  {
+    "id": "3d23fe71",
+    "decision": "approve",
+    "reason": "Positive Bahrain cultural festival with exhibitions; no dates given",
+    "category": "art",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "مهرجان ليالي المحرق يحتضن أكثر من 35 معرضًا ثقافيًا وفنيًا وتوثيقيًا في نسخته الخامسة",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4MzdLcEVKS2FZc2JaWW9EQmxTWEFGcjBIa0VIQUt2SGpFQzNLYVZYNG9hbml0OFdheFJPTlRwcUNSQUh2cWZFbkJzUmUyRGNUUDBXMGE1cWRNYmtFVE84RGRlTXJOWkIzVDcyQjZfeFB5dw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "أكثر من 35 معرض في النسخة الخامسة من ليالي المحرق، وجهة لعشاق الثقافة"
+  },
+  {
+    "id": "d1407add",
+    "decision": "approve",
+    "reason": "Positive Bahrain tourism and business opportunity news; no date given",
+    "category": "tourism",
+    "region": "bahrain",
+    "risk": 2,
+    "facts": [
+      {
+        "fact": "Muharraq 2028 title opens doors for businesses",
+        "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNam9oanZzbjhJSl9tV29rYWRCei1MaDk1cVp6WXMycVhqX0hPQWtNT1ByRGt5YllyWkhEOWdvTDJFVTQxbHI5UFFQSFFtOThTMWlTTmxyVzBqd24xM083MTBEckxMcHNncF9abE9ac3VKX1FlSWxleHZyZXJqNkVLZ3JvaW15dHpFS2hvMEU1a1A?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "لقب المحرق 2028 يفتح فرصاً جديدة للمشاريع، المحرق تتجهز لمستقبل سياحي"
+  },
+  {
+    "id": "27e876c4",
+    "decision": "approve",
+    "reason": "Positive youth and student community news; no date given",
+    "category": "youth",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Hawar Initiative welcomes Ahlia University students",
+        "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaGhudHhtU3hTeGFoUnZlVnRWazViWHJSdTE2UHBXZkhXeTdIZDNOR1BxeG1MQVhySVJwUXhWQnlsd18zRWRteVJYN3JDNllaVjBVQlJLQmhWVTlsbnhyTzNEbDVwUFNOb1daMVViazFNVi12Q2Z1bXpLNlBQblhCZkJEdFo5a0lKdEFXVGFfbXlHbFNUb1k4?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "مبادرة حوار تستقبل طلبة جامعة أهلية، بداية جميلة للشباب"
+  },
+  {
+    "id": "11534b83",
+    "decision": "approve",
+    "reason": "Positive Bahrain sports event launch; no date given",
+    "category": "sport",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "IRONMAN 70.3 Bahrain 2026 kicks off with an opening ceremony",
+        "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWl9TYUowZDFXOUJpTERfcy1uSy1GRjNpMHlUTW1nRUIxU3NEUXd5aXplWFdmRHd3VElzQlBVU1cwVTdMQkZ1WkRSNHlDVzljUmw2T3N6UUFEblV4U3lNLU9yM0x3N00yeTU0aEJkZGxJOWFITFFabWw4aDdBc2JUSXNfa3NQcjR2UjZ5N0o4SkJxbjJMQ3hZN3FRWEM5QQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "انطلقت IRONMAN 70.3 البحرين 2026 بحفل افتتاح، هل أنت جاهز للتحدي؟"
+  },
+  {
+    "id": "3166bf3e",
+    "decision": "approve",
+    "reason": "Positive UAE fintech event coverage; day one reported",
+    "category": "tech",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "ADFW 2026 day one takes place in Abu Dhabi",
+        "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVFVHRE4xVGNKaEJxNFpmX3BNZURmUFZsUGNTd1JEYkF4NEY1RTNVc2VsdklZSE5fM3R3NngxbHhVVjFmZE9CX2EydDNfM1gya3ZCdXZxbUpMLVA0U0xsaW1mYks5MzVaSTJmRWpNZlFsVERoMVlhT0tDd2ZmdEJPakFmcFdjNXR0aVcwWi1oYlVLUWd5cm5UYQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "أبوظبي تستضيف أسبوع المال والتقنية 2026، والمستقبل المالي يبدأ هنا"
+  },
+  {
+    "id": "88a49db4",
+    "decision": "approve",
+    "reason": "Positive Saudi entertainment event with confirmed date",
+    "category": "event",
+    "region": "gcc",
+    "risk": 2,
+    "facts": [
+      {
+        "fact": "Ahlam performs a concert at Riyadh Season on 25 December",
+        "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9oVGxMWklVRFNHLXhBWVlGZ2RDVXVyWlRWVUNoSEdlTHFDX0w5S2toZDNkVVdkX09hU09lSE5EN0ViNERnU080?oc=5"
+      }
+    ],
+    "event_date": "2026-12-25",
+    "venue": "Riyadh Season",
+    "angle": "حفلة أحلام في موسم الرياض يوم 25 ديسمبر، موعد لا يُفوَّت"
+  },
+  {
+    "id": "6efac1c0",
+    "decision": "reject",
+    "reason": "Government-level infrastructure project; diplomacy-adjacent, doubtful scope",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Oman-UAE Railway Nears Operations At 60% Completion - Forbes Middle East",
+        "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTHNvMWVGWkZXRGE4dkVDTm9Wems0WXdXMjFuMEpSYmMzWWVVZlB1YkJYUDRnVkoxMDdUcnZ3bTVKSkNnLW9QQU82dU1pWnBtcDBwOFc1bmhTbW1oUmVld1BIR3huYjhfZXp0MlZfVDRhNDdCcFVIVWhNXzBsU1kzMEMta19fNlh4VG45SE5WcXRkNlJSY2dzclJoUTNwd1hhV05fa3BrcDFndks4cWhUUWlldmh1SkpONFloQk1fN2RGekZNVUNtcjlreDFLcUtucC00S1hB?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "4e18cb59",
+    "decision": "approve",
+    "reason": "Positive sport event sponsorship in Saudi Arabia; no red-line topics",
+    "category": "sport",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Kuwait Airways is the official sponsor of the Saudi Super Cup football tournament.",
+        "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4wVlJ2SVc2LWFBQUZ0SnlKYm91VzA0ZzBXZkhxZHlmWTBVbTBUOW12WjJDNy02MnZGejhzdmUxTHNxVU5HYmNGejN3?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "الكويت تدعم كأس السوبر السعودي… كرة قدم تجمع الخليج"
+  },
+  {
+    "id": "55f5cefe",
+    "decision": "reject",
+    "reason": "Attraction is outside the GCC (Disney, Florida)",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Disney Files Permit for Expedition Everest Attraction at Disney's Animal Kingdom - WDW News Today",
+        "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSWFSNUljR1FoSXdVWXFSbFFadVctakFBMUJwSUNLejVRaV9UeWpFUTJXam9HUERnSzBqOWFHTnppNkU3N0lBcHhrRXh5YXZtMmYzS0V2Qk1QRWEyU3UwU3BGa0g0SkNjM1dyNGFXczY1a3ZycXBERWFqdndMc01YZHNlUTE3WTItRERqWWt3WUpnLXUzX3hKVlJNVEdYUGo5dmhiQUIwdHdIQQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "576edac8",
+    "decision": "approve",
+    "reason": "Positive adventure and motorsport investment in Fujairah, UAE",
+    "category": "sport",
+    "region": "gcc",
+    "risk": 2,
+    "facts": [
+      {
+        "fact": "A memorandum of cooperation aims to expand investment in adventure sports and motorsports in Fujairah.",
+        "source_url": "https://news.google.com/rss/articles/CBMiuwVBVV95cUxOZ1EtRWhNWUwwT1BjLWd4SmYzLUUwN3BHT3ZVdXhIdVN5REpYbXc3NTFOX01Za0w4VHB2eGNZc3U0el9yZEw3aHFPX3VpN2o1WFBOOHJvcU80UDNPdTJKMWJIX2p5aDgwcUh4MG9YX2F6X0oySnEyTTJFeEtfY1F0cjFFZGxncW9abzhnOFl4SmozaGExeTZlYWFCR3d5ZldXT2hkUVU0Rzl6a0o2a3dxN0dNSVR3MEhBdlhxSUJqbTd1c3E5Mk9FN08xOTNjUjM0ek9ield4cE9hOWNXNmR5RkV5dnVnQ1AtNzVZR1ZrQldlZVBVcWpZdEJubnExS083dnRDVmtONnQ5aFlfY2Q1NFRYUHZXRmFSNmJxYzdQc1BZb3RITVNSRDVuLU4xb0RxRS1sQ3JTR0xuaGRSYnZOZ0huUm1hb3dEMEstVEtRcnQxVUNBOWtzamZkM3hqbGw0N21NanhiVWVOcWFKS1Y3Sm9LNFJ0ejd2bFZlY19vMmVXdTg0bUtBYmR3XzR0cVNpZWt0MG54Z1BfaVFJZklObHF5SlItWXJhVW9CZm5mem8yNENtNFBQdXA2MHNCR3oweVFubFpnRlhQNGQ5UFhCRUJXWTFNUkNuekdvdkQwSkhIYjJRYkFtRjAyenVpNDhIb1Y5SUxiamcwWXMxbTRSWFFDVVpWUHVTTk5IazQ4Uk54SXQtT2hiRk9xaURaempib09vVDNpUHJRVFpER2lHVTR6NHFTYldnZFdMUkRPSGhOcWlPVUZ6a3N3TVlTZ0NpekV4SEhyaVR6OU93UTQ0XzFGd2I0V3h5aFdyTllUWU9idFRfOEV1bkIwUFhKSHB4OFF3djJPd1Q2WUZEcmkwZG9KbDZCT2xPdjJlaUZhX25BREtjMG02eklxNE10TUFabEg1TWh3SFFGN2c?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "الفجيرة",
+    "angle": "الفجيرة تفتح بوابة المغامرة والمحركات"
+  },
+  {
+    "id": "c4f4c228",
+    "decision": "approve",
+    "reason": "Positive Abu Dhabi tourism trend story about year-round live events",
+    "category": "tourism",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Abu Dhabi is using live events to drive year-round tourism demand.",
+        "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaFV5dHdBb3N3M0NHMkZBVlA3SkxGVU5QVkY5eGJwV29Od3JRN0xyV1FrTFoyd2pBb1dEb3RwTE8yWHdRUnhEQ3ppRGhWM1duQWk1dlYyQkJTLWVHSDlYd1RWRWRrYWg0aXFuUWRzaERCQzNNUmZSODYwTEY4RUZEN0hZTEpsd0pDQkFXV195MlJucTVpQ2ZLWVNKX0loeHpF?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "أبوظبي",
+    "angle": "أبوظبي تخلق فعاليات طول السنة… وجهة لكل الفصول"
+  },
+  {
+    "id": "3c3dd903",
+    "decision": "approve",
+    "reason": "Positive children's science exhibition launch in Kuwait",
+    "category": "youth",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Kuwait Institute for Scientific Research launches its 9th Children's Science Exhibition.",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95blJyUjBMR1lFX0tlTFFJRHFESzlZTjJJakd3c3kzdEpXSGUyaC0tcS16UFJ2TGhPY2NoUjJ0eHhqaldpMWlDelQ4OXpxLS12bWVZ?oc=5"
+      },
+      {
+        "fact": "The exhibition is held at Capital Mall.",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95blJyUjBMR1lFX0tlTFFJRHFESzlZTjJJakd3c3kzdEpXSGUyaC0tcS16UFJ2TGhPY2NoUjJ0eHhqaldpMWlDelQ4OXpxLS12bWVZ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "مول العاصمة",
+    "angle": "معرض علمي للأطفال… وجهة عائلية لهالويكند"
+  },
+  {
+    "id": "3aa52a96",
+    "decision": "approve",
+    "reason": "Positive 100-km Oman UTMB sporting event launch from Al Hamra",
+    "category": "sport",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "The first competitions of the 100-km Oman UTMB kicked off from Al Hamra.",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KMmhqc1NWazlWd0R0emRfUXFqTlJITGtLVUI1QUtRR1FLNkZlMWJhM1R3ajVOOEFBWGRha1RCWW1OZE80ZDBNNV9UZ3czSkt1Nm51Vnd2MFNKTjFyRXc?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "Al Hamra",
+    "angle": "سباق 100 كم من الحمراء… لعشاق التحدي"
+  },
+  {
+    "id": "2c66fe45",
+    "decision": "reject",
+    "reason": "Celebrity-focused news about a singer's arrival and rehearsals",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "تامر عاشور يصل إلى الرياض وبروفات مكثفة استعداداً لحفله اليوم بموسم الرياض - مجلة سيدتي",
+        "source_url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPb1psVGpFejBsMjBzbENXaTliSXQwQkhUcDhodzlHczVTTzFtUWdKdDlkcnhzcUdYTU5UQmFxbWdYR2QtYnJvTWNKOGYwdmE0Y2cxdmZOZ1dlb3Y4ZjhKY0s0VFE3ODlLRW4zVmFqVFZsalVsZ0pTQ3dHdnhmQW9DUHpyaFY3VUlNQTRmcU82VWZueDZRVl9ESmplVFQwRm91a0NmbzlaLW05czNnaVhDdzdlQmF4Z0xHQWpHRVJpcFhZcnZzUndUcE1JQkdienFrbW1uMFliRXhCSThMLTByNFJaMVVIV3NlTkRYSW90MXVYNW8zVEowZXBybGwwLVdBT2VLM2RWWUdjeEhoTXNFUG82d25KQUtSazNIQmhVTHJjUUhmQnBUOUluU3RoTHBqODgydGxOVnE0STdCNTFKcVBmQVpNSXFPNFRoekItdHBiejIxM0ZiOTFORHpYbFNMTWdhV19DbFRFcm9UZTIwTl9zdlZCVTFrNnItSWJEaFFIOHZtWENpR1JnR0FSVDlHZnc?oc=5"
+      }
+    ]
+  }
+]

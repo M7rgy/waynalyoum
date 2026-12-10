@@ -1,0 +1,164 @@
+[
+  {
+    "post_id": "D43-01",
+    "platform": "instagram",
+    "format": "story",
+    "schedule_utc": "2026-12-10T07:00:00Z",
+    "time_local": "10:00",
+    "content": "",
+    "assets": [
+      "D43-01_1.jpg",
+      "D43-01_2.jpg"
+    ],
+    "settings": {
+      "post_type": "story"
+    },
+    "manual_on_phone": false
+  },
+  {
+    "post_id": "D43-02",
+    "platform": "instagram",
+    "format": "story",
+    "schedule_utc": "2026-12-10T09:00:00Z",
+    "time_local": "12:00",
+    "content": "",
+    "assets": [
+      "D43-02_1.jpg",
+      "D43-02_2.jpg",
+      "D43-02_3.jpg"
+    ],
+    "settings": {
+      "post_type": "story"
+    },
+    "manual_on_phone": false
+  },
+  {
+    "post_id": "D43-03",
+    "platform": "instagram",
+    "format": "carousel",
+    "schedule_utc": "2026-12-10T11:00:00Z",
+    "time_local": "14:00",
+    "content": "شلون تقضي ويكندك؟ 🏛️\nمهرجان «ليالي المحرق» بنسخته الخامسة.\nأكثر من 35 معرض ثقافي وفني وتوثيقي.\nوجهة لعشاق الثقافة والفن في المحرّق.\nالمواعيد والتفاصيل في الرابط بالبايو.\nاحفظ البوست وشاركه مع ربعك.\n\n#وين_اليوم #البحرين #فعاليات_البحرين #تراث_البحرين #ويكند",
+    "assets": [
+      "D43-03_1.jpg",
+      "D43-03_2.jpg",
+      "D43-03_3.jpg",
+      "D43-03_4.jpg",
+      "D43-03_5.jpg",
+      "D43-03_6.jpg"
+    ],
+    "settings": {
+      "post_type": "post"
+    },
+    "manual_on_phone": false
+  },
+  {
+    "post_id": "D43-04",
+    "platform": "instagram",
+    "format": "carousel",
+    "schedule_utc": "2026-12-10T13:00:00Z",
+    "time_local": "16:00",
+    "content": "الخليج مليان أخبار حلوة 🌟\nالرياض: حفلة أحلام ضمن «Riyadh Season» يوم 25 ديسمبر.\nالسعودية: الخطوط الجوية الكويتية الراعي الرسمي لكأس السوبر السعودي.\nأبوظبي: فعاليات حية لجذب السياحة طول السنة.\nالفجيرة: استثمار أكبر في رياضات المغامرة والمحركات.\nودبي تستضيف «GITEX World RobotiX» في سبتمبر.\nاحفظ البوست وشاركه مع ربعك.\n\n#وين_اليوم #البحرين #الخليج #السعودية #الامارات",
+    "assets": [
+      "D43-04_1.jpg",
+      "D43-04_2.jpg",
+      "D43-04_3.jpg",
+      "D43-04_4.jpg",
+      "D43-04_5.jpg",
+      "D43-04_6.jpg",
+      "D43-04_7.jpg"
+    ],
+    "settings": {
+      "post_type": "post"
+    },
+    "manual_on_phone": false
+  },
+  {
+    "post_id": "D43-05",
+    "platform": "instagram",
+    "format": "story",
+    "schedule_utc": "2026-12-10T15:00:00Z",
+    "time_local": "18:00",
+    "content": "",
+    "assets": [
+      "D43-05_1.jpg",
+      "D43-05_2.jpg",
+      "D43-05_3.jpg"
+    ],
+    "settings": {
+      "post_type": "story"
+    },
+    "manual_on_phone": false
+  },
+  {
+    "post_id": "D43-06",
+    "platform": "instagram",
+    "format": "reel",
+    "schedule_utc": "2026-12-10T17:30:00Z",
+    "time_local": "20:30",
+    "content": "وين نروح الويكند؟ 👀\n«أعياد البحرين» في مراسي جاليريا شهر كامل.\n«ليالي المحرق» بنسختها الخامسة وأكثر من 35 معرض.\n«IRONMAN 70.3 Bahrain 2026» ينطلق بحفل افتتاح.\nالمواعيد والتفاصيل في الرابط بالبايو.\nاحفظ الريل وشاركه مع ربعك.\n\n#وين_اليوم #البحرين #فعاليات_البحرين #ويكند #Bahrain",
+    "assets": [
+      "D43-06.mp4"
+    ],
+    "settings": {
+      "post_type": "post"
+    },
+    "manual_on_phone": false
+  },
+  {
+    "post_id": "D43-06",
+    "platform": "tiktok",
+    "format": "reel",
+    "schedule_utc": "2026-12-10T17:30:00Z",
+    "time_local": "20:30",
+    "content": "وين نروح الويكند؟ 👀 «أعياد البحرين» في مراسي جاليريا، «ليالي المحرق» بأكثر من 35 معرض، و«IRONMAN 70.3 Bahrain 2026». التفاصيل في الرابط بالبايو.\n\n#وين_اليوم #البحرين #فعاليات_البحرين #ويكند #Bahrain",
+    "assets": [
+      "D43-06.mp4"
+    ],
+    "settings": {
+      "privacy_level": "PUBLIC_TO_EVERYONE",
+      "duet": true,
+      "stitch": true,
+      "comment": true,
+      "content_posting_method": "DIRECT_POST"
+    },
+    "manual_on_phone": false
+  },
+  {
+    "post_id": "D43-07",
+    "platform": "instagram",
+    "format": "story",
+    "schedule_utc": "2026-12-10T18:30:00Z",
+    "time_local": "21:30",
+    "content": "",
+    "assets": [
+      "D43-07_1.jpg",
+      "D43-07_2.jpg",
+      "D43-07_3.jpg"
+    ],
+    "settings": {
+      "post_type": "story"
+    },
+    "manual_on_phone": false
+  },
+  {
+    "post_id": "D43-08",
+    "platform": "instagram",
+    "format": "carousel",
+    "schedule_utc": "2026-12-10T19:30:00Z",
+    "time_local": "22:30",
+    "content": "أخبار حلوة من البحرين تستاهل تعرفها 🌟\n«IRONMAN 70.3 Bahrain 2026» ينطلق بحفل افتتاح.\n«Bahrain Veterinary Conference 2026» يركز على صحة الحيوان.\nلقب المحرّق 2028 يفتح أبواب الفرص للمشاريع.\nو«Korean Corner» يفتح في Polytechnic.\nاحفظ البوست وشاركه مع ربعك.\n\n#وين_اليوم #البحرين #إيجابية_البحرين #سياحة_البحرين #Bahrain",
+    "assets": [
+      "D43-08_1.jpg",
+      "D43-08_2.jpg",
+      "D43-08_3.jpg",
+      "D43-08_4.jpg",
+      "D43-08_5.jpg",
+      "D43-08_6.jpg"
+    ],
+    "settings": {
+      "post_type": "post"
+    },
+    "manual_on_phone": false
+  }
+]
