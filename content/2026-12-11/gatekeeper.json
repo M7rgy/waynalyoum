@@ -1,0 +1,405 @@
+[
+  {
+    "id": "d5e52b8c",
+    "decision": "approve",
+    "reason": "Positive Bahrain festival listing; dates unconfirmed, so write around them.",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Muharraq Nights festival on the Pearling Path, December 2026",
+        "source_url": "https://www.bahrain-confidential.com/bahrain-events-2026-guide/"
+      },
+      {
+        "fact": "Festival dates are still to be confirmed",
+        "source_url": "https://www.bahrain-confidential.com/bahrain-events-2026-guide/"
+      }
+    ],
+    "event_date": null,
+    "venue": "Pearling Path",
+    "angle": "ليالي المحرق على مسار اللؤلؤ قادمة، التفاصيل بالبايو"
+  },
+  {
+    "id": "8a061150",
+    "decision": "reject",
+    "reason": "Diplomatic meeting between officials; political content",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "عبدالله بن زايد ووزير خارجية البحرين يبحثان العلاقات الأخوية - العين الإخبارية",
+        "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02Wlhzc3JWbUl1NVM5aXZodnhSSkgwYnZZdjhLc1JTSWF1U0gyRVFfWGUxejdOaW5saXczc2R4UkZyWTZRNnhmbG9zTV9tZV90RC13bkx6bEpKckx6cUExS3FB?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "be646227",
+    "decision": "reject",
+    "reason": "Duplicate of Ironman 70.3 coverage; patronage-led framing",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "ويؤكد: مملكة البحرين أضحت وجهة جاذبة للفعاليات الدولية بفضل النجاحات التنظيمية المستمرة بسواعد أبناء الوطن سمو ولي العهد رئيس مجلس الوزراء يرعى حفل ختام بطولة بنك البحرين الوطني للرجل الحديدي 70.3 \"البحرين 2026\" - شبكة تواصل الإخبارية",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8tQ3RqbWtQN1BJTnZpV2dVYWQtaUlZbUVtNnlvOWVfYk00TG45Ym9EbjMxcGY2clJ6TlJFZVBIRnlnUy1Bc3FRamVncnRfdnpnODlB?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "988302db",
+    "decision": "reject",
+    "reason": "Outside Bahrain and GCC scope",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Iraq museum displays 3,500-year-old Gilgamesh tablet fragment - News of Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeVNLZGlnSWlFQllSV1BMWVgyOFEtY0pENDVmTjJSNGlpMzBfWWRyLXh2dXpPV1htRGMwbWwxekRZMHpVSU9Wa2xuYjU0OEdzcGVCbURpRVJqR1J2eGhXekJsWURRMUQwb196YmlHSWQyczIxNWVtM0RYTDByWE9xTThudV9TanpYV1dyNGdjN3Z3bVFScXQ2ZkQ4am1VcVE3WEJR?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "3dabc278",
+    "decision": "approve",
+    "reason": "Positive Bahraini golf medals at Gulf championship in Oman.",
+    "category": "sport",
+    "region": "gcc",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Bahrain won gold in the youth category and bronze in the men's category at the Gulf golf championship",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByU3VaVWhJa1Ryb2R0Tmk1T2hGS3lsMFpEbGxZVlZXdDFMQ0R6OWVMS09kOTBNcWlZS043cDdEdWdUQTBtM2wtZlotYTdHRi12RjV3?oc=5"
+      },
+      {
+        "fact": "The achievements took place in the Sultanate of Oman",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByU3VaVWhJa1Ryb2R0Tmk1T2hGS3lsMFpEbGxZVlZXdDFMQ0R6OWVMS09kOTBNcWlZS043cDdEdWdUQTBtM2wtZlotYTdHRi12RjV3?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "سلطنة عُمان",
+    "angle": "الجولف البحريني يحصد الذهب والبرونز في عُمان، يا هلا بالأبطال"
+  },
+  {
+    "id": "4f27ea5f",
+    "decision": "reject",
+    "reason": "Duplicate of Ironman 70.3 coverage; patronage-led framing",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "تحت رعاية سمو ولي العهد رئيس مجلس الوزراء بمملكة البحرين .. الدنماركي هولم والألمانية نويبرت يتوجان بلقب بطولة بنك البحرين الوطني للرجل الحديدي 70.3 - صحيفة سويفت نيوز",
+        "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ILUhmRHRqdkVhNEpEUUtSWHpqdW1lTGJjU3RheUZ0UkI3YlMxOW0zYVN4LTV6OUNDcTB4cUFLUWRDRlo5RjNmUjBFYWZVQQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "b7e04a66",
+    "decision": "reject",
+    "reason": "Outside Bahrain-focused scope; Oman golf duplicate",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "برونزيتان تُزيّنان حصاد الجولف العُماني في ختام البطولة الخليجية - جريدة عمان",
+        "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KZ08zTG5wODFvOEtoaEV0TktPQ01oT2ZqZk5QeG5jNTJrQkdsbzNJWUFscnY4a01sTG9aZWxITDJYZ3VaYmd5cFNkT0pEbUxzNFHSAVZBVV95cUxPbkc4TnY3Nk1JcVFsc0M1eUpOQWhKbHBpQTZCU1Nwb0lUbXNYMWVzRjY1TzlLRWVWeWdlRDNNVVA5Y2VPOVl4YWZRV2N1QjlSYTJ2VC1LZw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "d5d9267e",
+    "decision": "approve",
+    "reason": "Positive Bahrain triathlon results; athletes named, no patronage.",
+    "category": "sport",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Emil Holm and Tanja Neubert claim wins at Ironman 70.3 Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY1BnbXJjeDRndVExTHlMczZjR2JqTzB1M3RtQnVDRnZjbm9paThlQXFrUkZlenBaSExEZy1VNzB4VDNmUWhQUFpsR3hhTldVSE5EYWRiNzV4WHBVdlBCU00yOVNNS2lsMVU4N1JyLWIwR2x5blBOVnZfdFRZem1nWmw4T2s3M2hmNWhyd2VKTU83YjE1NGZEXzRfVUk5TWpWVkVFaFVBRQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "الرجل الحديدي 70.3 في البحرين، وأبطال من العالم يختارون بلدنا"
+  },
+  {
+    "id": "9c6dd330",
+    "decision": "reject",
+    "reason": "Vague corporate partnership PR, not an event or place",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Sharmax enters Bahrain through partnership with one of the country’s longest-established automotive groups - Gulf News",
+        "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSmFpUllBSFdKeUxac3h1TzEyeExud2xJSElfRTlnNXVScnhWaDlxRXdGaFpSN1VlQ3Q0UVFWRm1rQ1d0SGI5VXBCVi1HZy0yT0xMaThCcjFzcW94eHlUMUs4ckc3RTZ6OE9XbTU4V1gyQ2tVY3FFbWtNTXNtTm4yNFNwS3lQSTJfM3JQTXBPVE1rZFZSeDNsVW9fR1dzSjFpcjlsTmxuT2o0eFBSaHdwRVlObVFVNUhyNFFHMFJsMGFNbmthOE8tbUhyZU9KRmVjNWt1am5EcHlJNjFjZVZhcVVlQnptbnBSWlFaYTZnaTcwZXUx0gGHAkFVX3lxTE9uVEZMaGNvdFZDMFdWbWtqLWxhZEgwckVTLU1TQ1pVTWNTM24tZ3ZWS210N1RDZzY1eURGNEFYNkFfdTZ4OHFxTmgtcWRyYk04WXNtQXJiOU1ZLWs4ZEVyY2NfeTR5YjdDcWRrbEZYQktrZ05UYTB5eDNMajZPaVNlVDZNRkw4bEJ0NWxrNWNfSnlELVY4aFNWdFd2bnpoZlhwaXRtYzR4bHQxNkVIcWZxVTdHRV9iRWVEeTB5bW5uelJWV1kya0pWUFRIOW1TZXZ4Y3JBUGZEdXdXc1JtNEUxWkpzVUNpQ1k2MGk1aExsY0dDY2hsVzAtR2FZeEpjd3Y2b3FwZTRF?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "b13338ed",
+    "decision": "reject",
+    "reason": "Operational airline update; location unclear, not positive news",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Kuwait Airways to resume transit services at Terminal 4 from December 14 - Gulf News",
+        "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTkdzeVlBcUYtTW5Id0NWeTJqWVR3WjI4Q0VPSE1FSVo3UXpRanpMWmhCSjlPYXdsVi1lTVBqRlM5ZzBlcVFnT25VWXlzUndLTDN6LTdxc1JhdHhXSkt1aGh6WjVtRzNHNEV0Q3dCS0J3eExpRVJGb0xFb01XZnVEcFZ1SUJUWkgxWmtvNWhWcm1vT3dDWUg3UTN1LWNrVXNTa0I2TXVPU2ZiSnRrdks5OHFSQ0FVZGMzSG9nWVFXWmjSAdMBQVVfeXFMTjJQeHdCQ3RqZG96bGxWR2I1M2poQzN2aTRuR3hoQmNOdlNUalBEdDNXU242Ti1vSk5PQ2lPcjJ1M21NWXpsY3BvbTRGR2kwVEJsRWhKU2xYRlkxbHNOR0gyMWVPN01GNzVQMmZITmNBd05xMjBscjlGcHFfLXdnWlV4dEc5Mzh2NlJZSHhyVzdlUjA2SkdkcGMwM1FGWVZmRjg4YTNScW9Qbm85ZUhpaWJIbFdSTTV1c0xBNEMyQXVPd2NzX015akRleE5YT2huS0poQQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "2c0674b8",
+    "decision": "reject",
+    "reason": "Industrial tender notice, not audience-relevant news",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "«المناقصات»: 305 آلاف دينار لتحديث أنظمة محاكاة تدريب المشغلين لقسم العمليات الخارجية بـ«بابكو للتكرير» - صحيفة الوطن",
+        "source_url": "https://news.google.com/rss/articles/CBMi-gVBVV95cUxQOE5FZk5UV1hRTkwyZ0txanRMTDZUcncwYTJ1TEhncDg4b0xBblJQZlpxeXNBUlRDbkEtMW93bVR0U2w1VHllS3F5cF9ETzk3OE5nZThzajZ3aW13Q01hdmt0VTY2c0ZLMnhSejZlNndLNTJHekd2THIwUmZFWlByTGRXUG14czVmYlFCaXVnNm1yWmViaF9vOXNlWWM0MUFoaXBOOVZnamZ2TnNvdE1PdXVjWFhWazkxR1BEMU5ONTc0dHJzbURKdzdPSUVMM1NSN3BHSkxVX3BOZnhWcm5XTWxUTjZCeTY1M3V3aEEyNms0YkhzN2RiNGdNbXp3cm92SXpXZ0tLcHpNcnNXeFByM2QwUzl3WVVTaUZ1c3NUWEpWUkNyUGNfSUhXc2dMSi16bUdibXBqeGYwSVMzcy1WMGw3OTNzY25meV9qQkZLY2lHamZnQmkzTUtKaUxZZjFpeUpVT3YwZ1V2bkpEck96dDNWREZZUHBoaHlRb3JKaEU2OTJpRW15U1ZnX3hZclRFUzd4b1I4YldfeTJzR1d6a01HSnVudjhLVkpmVlZfVFU0MHk2STZmZDkxVEU5Vk1Eb3dlVHRrMnBiV2RHcXhRbzNtWkJ5S3kzZmhGblRSLW40NW5BT2FXVmNOTm9LUG9WUkZIOXE2SW50VDlfcGVhYi1hLTdWRTBFSENmMVZqZlhORVB0VTgwbThJS1lLcjhzZFp5alJxdWFMb3U1amw4WWFWQ0JueE5seWFSMXNwa3BCVFRyTTNqdFBSUGpkbkc3c2g2UVFuSjgzaFk0NXNUZmM3VmJocE1FMERLTk5fYldoUXZhSVBYWGwxMmZkTmVFWnAtSTRHV2ZiSVhyYWRkSmFWdG1lM1FFTXJBOEhNdUlnc0pIcnE1YjBOOVk3S0R3S1ZoSDVFVS00UVNEQ3pRWGljMmtUd3Q3VWhEYmVhM2lxWGI3Z1F3SWhtbXRGcG5McFhYelFtUTF5TW56ampPM0RLWmExU1JQUEHSAVRBVV95cUxNREh3UFFBLVFCNUU0b0xyRE52ZkJoUVF0VXZ2WnRTM3U2NE9oN1N1eGtEOWxJYlZqZkl4UUIyN1ZiUnNMYW8xdHJ4cnIyY3hyWDRQS2Q?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "87ffe7f9",
+    "decision": "reject",
+    "reason": "Generic roundup with no verifiable specific events",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "From concerts to culture, where to go in the Gulf this winter - The National",
+        "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbDBrem1TUzR2cHpVcDFzRlhtTVhYX042eW40bV9FT2duaGpEdUVPZmhCZFJ1dTNNVUZXNjdQZFYxOUlWMUxRak84NWd4N1BJNnlTS3ZCaHAtXzVKTFZrRkxGLVVQQk5JV0tvQmpYNnB1NWdPSnVRbUprN0FZN2ZoaC11NU12bUJ1bjVyaEF3RDNiaXN0Rk94em9vWjA5U3VrQ1lKSVBacjl4SVpGaDY0Ug?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "f82086a6",
+    "decision": "reject",
+    "reason": "Celebrity gossip and out-of-scope country",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Russell: Malaysian crowd louder than Taylor Swift fans - Newswav",
+        "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRUR0QVo0WFdEUDhnSGFJTnduYmpsandPb3l5SC1UWDJpblpiWm5hQjBMM293dWhYd3NPbzFqZUN0Sm5OX3BZUE1KVERRaG9Tb1dxWDRHdWp1NmpSVmo3RWVMR25BSDBldWFfZDk2bURnYlJiWnhlcVpsR0NZVnFZby1LelJLQWlFVno5d195Zk9WWnFuSjZSbFJn?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "695dd451",
+    "decision": "reject",
+    "reason": "Title only, no event or content details",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "معرض الصور - News of Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16N3NWZzhGeVg3NWVLMkhyYjRDYm9QZ0VIODN4NTB2TjB2QVNTNmwtbG9XbnZkWlQ2WEF1eWhfbWpMUy1jTEthY2dSZzVjR3R2bWc?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "5d168cbc",
+    "decision": "approve",
+    "reason": "Positive motorsport finale in Qatar, verifiable from source",
+    "category": "sport",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Lusail is set to host the Motor Mania finale.",
+        "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSVRTMWVfbjh4ajJMSnYyNjZkY3JPRGtvaGRMY3VGMXNVMi1DV1FkZkU2dWhDMXBXcmVQUXR3Yi1Ja2pmRDdoZmRvZ1JRZnI4eEZXdzdEVVdxajgyTGJRZE9rbVdSb2QxSXJKYXVLZG1XVHFBc192bEU3STA4X0dvdUYwR3JXMDJkSllGck1mTy1fRlpsRUxDSm42b0FxUmMtOUZpZjJXMmVhM0ZZZ2NGcGdHa2hSYWtVMk9JMjh6UFFSVnNwTkZtX2ZrQQ?oc=5"
+      },
+      {
+        "fact": "Abed and Al-Aboud are chasing Performance glory in the finale.",
+        "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSVRTMWVfbjh4ajJMSnYyNjZkY3JPRGtvaGRMY3VGMXNVMi1DV1FkZkU2dWhDMXBXcmVQUXR3Yi1Ja2pmRDdoZmRvZ1JRZnI4eEZXdzdEVVdxajgyTGJRZE9rbVdSb2QxSXJKYXVLZG1XVHFBc192bEU3STA4X0dvdUYwR3JXMDJkSllGck1mTy1fRlpsRUxDSm42b0FxUmMtOUZpZjJXMmVhM0ZZZ2NGcGdHa2hSYWtVMk9JMjh6UFFSVnNwTkZtX2ZrQQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "Lusail",
+    "angle": "موسم السباقات يختتم في لوسيل، والمنافسة على اللقب بدأت وين الحماس؟"
+  },
+  {
+    "id": "c1f3a9b0",
+    "decision": "reject",
+    "reason": "Central bank MoU involves government institution, too close to official news",
+    "region": "bahrain",
+    "facts": []
+  },
+  {
+    "id": "f09730e3",
+    "decision": "reject",
+    "reason": "Foreign F1 team, outside GCC scope",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Toto Wolff credits Mercedes-AMG-Petronas partnership for ninth constructors’ title, but wary of 2027 challenge - Malay Mail",
+        "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOQ0Q0NDVPdUxLWWcxQWRlRnczcEJHcUVvTEE4RnJtRVBjZVNRTzJEeEp0dDRCYl9WblRHX3dBRzRoN21KdVhCdWFUdC1rTzdxZzhqWlU0RjlfUEFweWJsRmJkWGtncTh3MXJiUEtfblhzcXpjWW9WclN5Ry1id3VlYWI3dmFjSkNXc1RTOEg3Z2g3R204NHd3bjl6aWx3NzlxblBIYkZ0QlhQcEpUOWU2VDRyYndvTUlaRGdGX0FCaFpHbmdaQTBVdV9PWkpOeFNBblpNUkFaYVZ3bEQwcXp0VEVmNmdZbXRESUZ6enY2S0hNUmh6MEw00gH8AUFVX3lxTE1XOGRETHV2YVkybllPWHZZbmNpWDRMS3pidEdCcVFHVjdnUlBJOVhibnIyeGl5VzZKNzJfNFVhNGJTdmtiWFB6dWhLVHk5MHNNbHNPZFd0OU9NLVVxY2VCbEYwVnc2OTNZMm91VnMzZUVBZGg0eHBKNTZKVG84X2NwdHVfb0p2RGtWb2QzeTJ1QXVpR2d2c3JDN0xzc3N0WGN3OEh1UjhpRi1yeUUtQk9Zc2pIMlJrSFY4YndWR2ZMY3AwRnpMT2tTTlNxV3VNM2VNa1dqdWQ2NWR2Y3NQVV8zY3l4anktTjB6WlgxWlNJNDZMVVRQNVY1N0dOLQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "40c19c14",
+    "decision": "approve",
+    "reason": "Positive UAE tech event announcement, verifiable from source",
+    "category": "tech",
+    "region": "gcc",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Dubai is set to host GITEX World RobotiX in 2027.",
+        "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRXRFbUtuQXZ4UjR5QVhTeDhSZWphbVFwU0lpdHZUeGJGZ1o1MU1WSzl2ZENSRmpmdmxkMWdaWVVJdTk5WXcxZUFpYTl4bFFydFQycGU4dEMxckFfTkhRT1R3NmNodUtTcnhEdG1ucFJYWkxtMk5aQnZzV2pZQWU1akZCSjBpVldmdUJ3?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "روبوتات وتقنية من دبي لعام 2027، خلك متابع من الحين"
+  },
+  {
+    "id": "caaa8f7f",
+    "decision": "approve",
+    "reason": "Positive equestrian sport milestone in Kuwait, GCC event",
+    "category": "sport",
+    "region": "gcc",
+    "risk": 2,
+    "facts": [
+      {
+        "fact": "سباق زايد الخيري يسجّل مشاركته الأولى في سباق الكويت.",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zZlFmSUNBMWlVVWR5cExYNmZESGFxZi02dTVvYjFFVkhydjBVVDQyRDRkX1NNNEwyakdWWFA1aWN0bFhOV09DTzFfeWV5SmNpT1JvUnZlbjZZOHM?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "أول مشاركة في سباق الكويت، والخيل العربية تتكلم، تابع التفاصيل"
+  },
+  {
+    "id": "438220dc",
+    "decision": "approve",
+    "reason": "Positive heritage celebration in AlUla, Saudi Arabia",
+    "category": "heritage",
+    "region": "gcc",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Arabian Oud celebrates one of the world's oldest horse breeds in AlUla.",
+        "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSWpSZkYwR2hzbGlpYzltbnZwRjhHdmtXckJpNEFwX1Y5NGw2ZFVCMHVicmRiV09ZVldzNFE0OHp3RnBRRkVRMjdYMkFTeFMyd0xzdDU3cHZrX0M0N0JseFZmMHdlSGtESC0yQzhMbV9Tc1N3MkM5ODA5R0pmMEJuVmx1V0JUaHhZc1RTSzdaZkNkbVp0cG85NjJzQVc5NEVUYXVQcHFaWnl1M09oY3RrZ1p3TDVyR1JOd0w0Slh3?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "AlUla",
+    "angle": "خيل عربية من أقدم سلالات العالم تحتفي في العلا، تراث يستاهل الزيارة"
+  },
+  {
+    "id": "ccc1cd70",
+    "decision": "reject",
+    "reason": "Florida attraction, outside GCC scope.",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "General Construction Permit Filed for Indiana Jones and the Myth of the Jade Serpent at Disney's Animal Kingdom - WDW News Today",
+        "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOWtVNHFqRGJYVVdiWW9xUlhsdEdhaEV3eXFoVlFwbEdnX3BlZXVBSk9XWUMtX0lIVGxrZkktWWxYbUJ1RklhZV93WFE5V0tXcjlxUHpVdldEVzJmUDFfVllkd0ctWDJHcG8xcDdiN0NZSzh5ZmVnVzdSTkJjVm5Ec01UZnd2SVB5YUlzUGR6Z3BEZmFzeWpCVmpqdXplVUcxUmRZaUFPR1VmeDIwWW54YW94VnBBWnFBaGpDeEtUalFxVXhoemJfaVdMbjBza05VNF8w?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "03073e2e",
+    "decision": "reject",
+    "reason": "UK attractions list, outside GCC scope.",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "World's best attractions revealed with SIX in the UK - from indoor 'fun houses' to Viking theme park land - The Sun",
+        "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT2Y3SXAzekpLTFRiaXRIYnBfMmY5MGpFZUxWU29jUXFMR1JkVFl1S0FxQzI0SUlwVGFWQW9JMjZ5RGNQMnBPdXRrS3FYQzg0bk5UUGRPWmJtQkkxRHVqVkZwX1kzdGk2Ul85RHp2blhpcWkzQUV5bXZWdWJvZDRkR3ZDck42UUNwMk1xZA?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "8010cd48",
+    "decision": "approve",
+    "reason": "Positive ongoing festival with family shows and activities.",
+    "category": "event",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "مهرجان الشيخ زايد يواصل فعالياته ببرنامج حافل بالعروض والتجارب العائلية",
+        "source_url": "https://news.google.com/rss/articles/CBMiowVBVV95cUxOMlZQT01kVktoTHdOcE42eE15VzdTZTRUQ3UtdEhZSnhSejNtclVIQXVPckV5Slk4UzFmY1VxTVlWcW8xMDBMZzYxSU9PSnRZWGhwazBNWC04aHpsZzdOSU5ZY2lZY09mMHNkR2F0NTlDOURXeGpkY2VaUHEzVDdLNUZtN1dVa01ISVExUHd2eWF1dGprUzhGeWtUTkRFWEVHRUp6VXNrZDFJZkRJclFlWnlwUzB0RFBsZmYtcDFDUUhJMFV2QnhSSWF4YUZMU3pHOFNXUzVFTmRYVjlOUC0tMWdRUlZMeDA5ZjdvQllZTUx6aDNXM2ZpRDZ3aUFRSmR2TlI0Q18wbVQ4N3lhR1ZBSkVQQjFSVnFYLV9yYXBXY3BkcjQxWkxoMnJWYkJIbFRDTFh0UXJOU2VkUzk0ZWtKTWt2YkdxZ2xJYmpiZDM5NTBzZFpWdVJQRUpXWFdxcjlZeVVGSUpZY2k1Z3V5YVNMWjRLSk5yRm1nRkJCVEFna1RuTE9Yc1ZVczZMeG9JM2dDUmw1R0pYcTN4UE1YVE5hNjBYYUdsSEs1OFBwZEJ2SG1YLVU5WEo4NVdFNjc1RnIwakxJbzU5b0VTd2w0R3lsZlROcnB2MmZIcURTY2h3bm02cHVrNENBUksxNVlOQ2s5QmM3R0djazdsUFRRWFVWUXBaM29Kbm55TmJMc0ZBVGt3NkdaMGs2Sm1UUHkxRmNNT3djQ0VIR0pHY29xREt2VXhaZmNGVkRjNDY0ZzY0TUQtWG1WR1FORGotcWJRX0ZGSGd0aGlyVjVpcHNSTFFZZXJMZGJOZ3BkUTAzX3kxWkpQU0V3WU1UMUpJVHU5Uk1SaUxJbFJBSFNWeVNkOEd4MWh3M1pGNUxiLU9rY1RiSV9CSVE?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "مهرجان الشيخ زايد يفتح أبوابه للعائلة بعروض وتجارب ممتعة، لا يفوتك!"
+  },
+  {
+    "id": "7c6f3112",
+    "decision": "approve",
+    "reason": "Positive agricultural festival attracting visitors in Saudi Arabia.",
+    "category": "environment",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Makkah Agricultural Festival is drawing visitors to Saudi Arabia.",
+        "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVi12SHlQWkNmRncxd1ZhTEoyQU1SWWx6ZFBfeEN4RXg4eGJMSmRCU3hmUGVoa3NmSWRSVFo4NGNyX0F0dVN2TXJ4ckJtdzZBQXNELWl4WExHZVlPTFRIVnZXaXZ4Qk94bDZtRVd5R1hKcTFXaTlEbzdzaUx6ZEtFXzdKLWlwb19wU1paTFZyU3F2Y3p0VTRpQ3lYZ2t2bGFEUTk1UzJqMmFTLXU0TGZZ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "مهرجان الزراعة في مكة يجذب الزوار، تعرف على التفاصيل بالبايو"
+  },
+  {
+    "id": "50731e24",
+    "decision": "approve",
+    "reason": "Positive health festival launched in Abu Dhabi.",
+    "category": "community",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "انطلاق فعاليات «مهرجان الصحة 2026» بجزيرة الحديريات في أبوظبي",
+        "source_url": "https://news.google.com/rss/articles/CBMi6ARBVV95cUxPS18yWGQxclNjWnNpT1JuYl9YNHhsTkJ5NWtZZkZ2TkJRTXhlSm84YkhmbzZpRklLUEp2RHJKNGRCU0Rscy1EbmVsTVhhQjBsOWJjYllpNVFzbHZ3TmI1dzk4Y3ZlVzNuekMwd1B0X1R0QkYwZ2lMQnA4d2htamJTZktnQzJWbm9hbjF1M1FKc2FZbjYyODNoSDM0MmpKOGVPZkl1LThnTnpvdzFtYjk2cWxuVy1jSVJ1STY2OTVDckV2MVVxc2dzb19acXM0TmFXX3RzZWNnM2ZxUjlQR2F1UzBha3E2MEVLQlpKdHlvMFNYSG1QRlhuWjJLVDdUYTB4WHJKRHQ2aEc3bWlPTDE4LTJQWm9PMl9DWWVtR0lEbHVLUUdGN2oxY29VSURkRzdGbWZiY1doc3FIMG9pNFZMYWdtbUgwbEZCS215RXN4QUNvUDM4YTh6cldsU0h6NFZScm52bldhaDE0bkFJcFAtTDA1Z0FPYU1FVklPWkVLUWRRS1A4RVo4VzVsYzNtYzYxam1kVG8xSHgzRnJVVTY4dWZKODN2U2hFSGJRb2tOUE9lWFZoTVlxZFVUb0JRZjFidlEwd2F4Zzc1NHlNVTBXTlBIY3BGbXhxdUh4emhlZndBZnBBa2dEY3QxTFVqOU51Q2M3cGpRbkJhYko3ZWE3NWNYT241RmdibUhEcktILXAycmQ1V0g1YXR3bFQ3aHczUTRzemc4Z1B0dGNrOEozdi1WcjhEd3BMVHF6NFRqR3FzNjd5eWZyVFpsc2tVS1d2VmZCN1lndG1Hd0R0cmRnRUNNWE9IRmJM?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "جزيرة الحديريات، أبوظبي",
+    "angle": "مهرجان الصحة 2026 انطلق في الحديريات، صحتك أولاً يا أبوظبي!"
+  },
+  {
+    "id": "f6ea46fe",
+    "decision": "approve",
+    "reason": "Positive tourism visit guide for Guggenheim Abu Dhabi.",
+    "category": "tourism",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Guggenheim Abu Dhabi Visit Guide 2026 is published as a visitor guide.",
+        "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9NRWtyR1I4ZFd2bFU5SDFsVmRaeUhrNUs0OG9yN2Rsa21VYW5xdjA5cVVET2dsMjVkT0Rn?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "Guggenheim Abu Dhabi",
+    "angle": "دليل زيارة غوغنهايم أبوظبي 2026، خطط لويكندك الثقافي"
+  },
+  {
+    "id": "70d918de",
+    "decision": "approve",
+    "reason": "Positive Qatar Day news: Darb Al Saai opens for events.",
+    "category": "event",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Darb Al Saai opens for Qatar Day events.",
+        "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBtbjZOYllGaVo0VnFCU2l0QThqZ3FtbmhvOXFRREJ1Qm9OWmw4eEYzZkMtY0s5MVRRMEN3?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "Darb Al Saai",
+    "angle": "درب الساعي يفتح أبوابه لفعاليات يوم قطر، التفاصيل بالبايو"
+  },
+  {
+    "id": "4a9a148d",
+    "decision": "reject",
+    "reason": "Location unverified; not clearly GCC.",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Workers Prepare Ice And Snow Installations Ahead Of Winter Festival - Prokerala",
+        "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRDlQLUcwQnhYTmxaMkg2elA2WUpWWFc3Sm0wOEI4dkJ0Q0JQMElLQ0lKcnRkeWhMYS1SX3QxMGQxa3l1LVNjbjBSZGIzS3VEZkwxUVZJajdYR2dLZVY2cm5Pa1ZoQ3huamVuMkFHdDlFUTRyTXdUaW1IT0xtUWg1emtoMmJ6ODR0dkhJZ3BMTUlxd2x6emRoNUsxWEkweGtHMmFxaF95LWstWFh3bFVDS1doLVRzLWJXMDc2Y1NJeklfdw?oc=5"
+      }
+    ]
+  }
+]

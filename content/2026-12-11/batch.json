@@ -1,0 +1,565 @@
+{
+  "date": "2026-12-11",
+  "posts": [
+    {
+      "post_id": "D44-01",
+      "format": "story",
+      "region": "bahrain",
+      "post_type": "info",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "10:00",
+      "topic_key": "hawar-islands-nature-dec-11",
+      "title_internal": "Hawar Islands: wildlife and seagrass",
+      "hook": "جزر حوار: طبيعة تستاهل تعرفها 🌊",
+      "frames": [
+        {
+          "n": 1,
+          "text": "وين نروح الويكند؟ 🌊\nحطّ جزر حوار على قائمتك",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "turquoise shallow sea and sandy islet seen from above, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sand gold, pearl white, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "تبعد نحو 26 كم عن الساحل\nطيور مائية مهاجرة وشعاب مرجانية",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "flock of migratory waterbirds over calm turquoise water, distant silhouettes, Bahrain, early morning, cinematic, photorealistic, 35mm, warm golden light, sunset coral sky, palm green, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "أعشاب بحرية وأطوم 🐚\nعلى القائمة المبدئية لليونسكو للطبيعة\nشنو أول شي تبي تشوفه هناك؟",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: طيور | شعاب | أطوم",
+          "visual_prompt": "underwater seagrass meadow with soft sunlight rays, no animals' faces, Bahrain, midday, cinematic, photorealistic, 35mm, warm light, deep sea blue, turquoise, palm green, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "جزر حوار على بعد نحو 26 كم من الساحل 🌊\nطيور مهاجرة، شعاب مرجانية، أعشاب بحرية وأطوم.\nعلى القائمة المبدئية لليونسكو للطبيعة.\nشنو أول شي تبي تشوفه؟",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#سياحة_البحرين",
+        "#وجهات_سياحية",
+        "#VisitBahrain"
+      ],
+      "audio_suggestion": "soft ambient ocean pads with light khaleeji percussion",
+      "visual_prompts": [
+        "turquoise shallow sea and sandy islet seen from above, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sand gold, pearl white, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "turquoise shallow sea aerial",
+        "migratory birds over water",
+        "seagrass underwater"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Bahrain"
+      ]
+    },
+    {
+      "post_id": "D44-02",
+      "format": "story",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "12:00",
+      "topic_key": "gcc-golf-oman-bahrain-medals",
+      "title_internal": "Bahrain golf medals in Oman",
+      "hook": "الجولف البحريني يتألق في عُمان 🏆",
+      "frames": [
+        {
+          "n": 1,
+          "text": "ذهب وبرونز للبحرين 🏆\nفي البطولة الخليجية للجولف",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "golf course fairway with flag and green at sunset, Oman, golden hour, cinematic, photorealistic, 35mm, warm golden light, palm green, sand gold, deep sea blue, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "ذهب فئة الشباب\nوبرونز فئة الرجال\nالبطولة في سلطنة عُمان",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "golf ball resting near the hole on a manicured green, close-up, Oman, golden hour, cinematic, photorealistic, 35mm, warm golden light, palm green, pearl white, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "مبروك للأبطال 👏\nشنو الرياضة اللي تبون نغطيها؟",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: جولف | سباقات | تراياثلون",
+          "visual_prompt": "silhouette of a golfer from behind on a fairway at sunset, face not visible, Oman, golden hour, cinematic, photorealistic, 35mm, warm golden light, sunset coral, sand gold, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "الجولف البحريني يحصد ذهب فئة الشباب وبرونز فئة الرجال في البطولة الخليجية بسلطنة عُمان 🏆\nيا هلا بالأبطال!",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#الخليج",
+        "#عمان",
+        "#إيجابية_البحرين"
+      ],
+      "audio_suggestion": "uplifting khaleeji percussion with light strings",
+      "visual_prompts": [
+        "golf course fairway with flag and green at sunset, Oman, golden hour, cinematic, photorealistic, 35mm, warm golden light, palm green, sand gold, deep sea blue, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "golf course sunset",
+        "golf ball on green close up",
+        "golfer silhouette sunset"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByU3VaVWhJa1Ryb2R0Tmk1T2hGS3lsMFpEbGxZVlZXdDFMQ0R6OWVMS09kOTBNcWlZS043cDdEdWdUQTBtM2wtZlotYTdHRi12RjV3?oc=5"
+      ]
+    },
+    {
+      "post_id": "D44-03",
+      "format": "carousel",
+      "region": "bahrain",
+      "post_type": "info",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "14:00",
+      "topic_key": "unesco-three-sites-bahrain",
+      "title_internal": "Bahrain's 3 UNESCO World Heritage Sites",
+      "hook": "3 مواقع بحرينية على قائمة اليونسكو",
+      "slides": [
+        {
+          "n": 1,
+          "headline": "3 مواقع بحرينية في قائمة اليونسكو 🏛️",
+          "body": "تعرفها كلها؟ اسحب وشوف!",
+          "visual_prompt": "ancient stone fort walls beside turquoise sea, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, deep sea blue, pearl white, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "قلعة البحرين – 2005",
+          "body": "مأهولة منذ نحو 2300 ق.م، وكانت عاصمة دلمون.",
+          "visual_prompt": "textured heritage stone fort ramparts at sunset, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "مسار اللؤلؤ – 2012",
+          "body": "17 مبنى في المحرق، و3 مغاصات للمحار، وحصن بو ماهر.",
+          "visual_prompt": "old coral-stone merchant house alley in Muharraq, Bahrain, late afternoon, cinematic, photorealistic, 35mm, warm golden light, sand gold, pearl white, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "مدافن دلمون – 2019",
+          "body": "21 موقعاً تعود إلى الفترة 2200–1750 ق.م.",
+          "visual_prompt": "rows of ancient burial mounds on desert plain, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, sunset coral sky, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "أكثر من 10,000 تل",
+          "body": "6 حقول مدافن، بينها 17 تلاً ملكياً.",
+          "visual_prompt": "aerial view of burial mound fields across the desert, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, deep sea blue horizon, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "و6 مواقع على القائمة المبدئية",
+          "body": "منها معبد باربار وجزر حوار.",
+          "visual_prompt": "ancient temple stone foundations beside turquoise islet sea, split composition, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, turquoise, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 7,
+          "headline": "احفظ المنشور 📌",
+          "body": "وخطط ويكندك مع ربعك. شارك وتابع وين اليوم.",
+          "visual_prompt": "dhow sail silhouette against sunset sea, Bahrain, sunset, cinematic, photorealistic, 35mm, warm golden light, sunset coral, deep sea blue, pearl white, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "caption_instagram": "3 مواقع بحرينية على قائمة اليونسكو للتراث العالمي 🏛️\nقلعة البحرين (2005)، مسار اللؤلؤ (2012)، مدافن دلمون (2019).\nو6 مواقع أخرى على القائمة المبدئية، منها معبد باربار وجزر حوار.\nكم موقع زرت منها؟\nاحفظ المنشور وشاركه مع ربعك.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#تراث_البحرين",
+        "#سياحة_البحرين",
+        "#ويكند"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "ancient stone fort walls beside turquoise sea, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, deep sea blue, pearl white, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "Qal'at al-Bahrain fort",
+        "Muharraq old houses",
+        "Dilmun burial mounds"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Bahrain"
+      ]
+    },
+    {
+      "post_id": "D44-04",
+      "format": "carousel",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "16:00",
+      "topic_key": "gcc-roundup-dec-11-2026",
+      "title_internal": "GCC positive roundup: KSA, UAE, Qatar, Kuwait",
+      "hook": "جولة خليجية: 5 أخبار حلوة",
+      "slides": [
+        {
+          "n": 1,
+          "headline": "جولة خليجية: 5 أخبار حلوة 🌍",
+          "body": "من السعودية والإمارات وقطر والكويت. اسحب!",
+          "visual_prompt": "panorama of Gulf coastline with modern skyline and desert dunes, golden hour, cinematic, photorealistic, 35mm, warm golden light, pearl white, deep sea blue, sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "العلا – السعودية 🐎",
+          "body": "«Arabian Oud» يحتفي بإحدى أقدم سلالات الخيل في العالم.",
+          "visual_prompt": "Arabian horse silhouette from behind among sandstone rock formations, AlUla, Saudi Arabia, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "مكة – السعودية 🌱",
+          "body": "مهرجان مكة الزراعي يجذب الزوار.",
+          "visual_prompt": "lush green farm rows and fresh produce crates, Saudi Arabia, morning, cinematic, photorealistic, 35mm, warm golden light, palm green, sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "أبوظبي – الإمارات 🏝️",
+          "body": "انطلاق «مهرجان الصحة 2026» بجزيرة الحديريات.",
+          "visual_prompt": "island waterfront promenade with Abu Dhabi skyline in the distance, golden hour, cinematic, photorealistic, 35mm, warm golden light, turquoise, pearl white, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "قطر 🇶🇦",
+          "body": "«درب الساعي» يفتح أبوابه لفعاليات يوم قطر.",
+          "visual_prompt": "festive heritage market lanes with lanterns and warm lights at dusk, Qatar, cinematic, photorealistic, 35mm, warm golden light, sand gold, sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "الكويت 🏇",
+          "body": "«سباق زايد الخيري» يسجّل مشاركته الأولى في سباق الكويت.",
+          "visual_prompt": "racehorse hooves on a sandy track, motion blur, Kuwait, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 7,
+          "headline": "احفظ وشارك مع ربعك 📌",
+          "body": "تابع وين اليوم لأخبار الخليج الحلوة.",
+          "visual_prompt": "dhow sail silhouette against sunset sea, Gulf, sunset, cinematic, photorealistic, 35mm, warm golden light, sunset coral, deep sea blue, pearl white, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "caption_instagram": "جولة خليجية بأخبار حلوة 🌍\n🐎 العلا: «Arabian Oud» يحتفي بإحدى أقدم سلالات الخيل في العالم\n🌱 مكة: مهرجان مكة الزراعي يجذب الزوار\n🏝️ أبوظبي: انطلاق «مهرجان الصحة 2026» بجزيرة الحديريات\n🇶🇦 قطر: «درب الساعي» يفتح أبوابه لفعاليات يوم قطر\n🏇 الكويت: «سباق زايد الخيري» يسجّل مشاركته الأولى في سباق الكويت\nالتفاصيل في الرابط بالبايو.\nاحفظ وشارك مع ربعك.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#الخليج",
+        "#السعودية",
+        "#الامارات"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "panorama of Gulf coastline with modern skyline and desert dunes, golden hour, cinematic, photorealistic, 35mm, warm golden light, pearl white, deep sea blue, sand gold, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "AlUla sandstone landscape",
+        "Abu Dhabi waterfront",
+        "Arabian horse running desert"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSWpSZkYwR2hzbGlpYzltbnZwRjhHdmtXckJpNEFwX1Y5NGw2ZFVCMHVicmRiV09ZVldzNFE0OHp3RnBRRkVRMjdYMkFTeFMyd0xzdDU3cHZrX0M0N0JseFZmMHdlSGtESC0yQzhMbV9Tc1N3MkM5ODA5R0pmMEJuVmx1V0JUaHhZc1RTSzdaZkNkbVp0cG85NjJzQVc5NEVUYXVQcHFaWnl1M09oY3RrZ1p3TDVyR1JOd0w0Slh3?oc=5",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVi12SHlQWkNmRncxd1ZhTEoyQU1SWWx6ZFBfeEN4RXg4eGJMSmRCU3hmUGVoa3NmSWRSVFo4NGNyX0F0dVN2TXJ4ckJtdzZBQXNELWl4WExHZVlPTFRIVnZXaXZ4Qk94bDZtRVd5R1hKcTFXaTlEbzdzaUx6ZEtFXzdKLWlwb19wU1paTFZyU3F2Y3p0VTRpQ3lYZ2t2bGFEUTk1UzJqMmFTLXU0TGZZ?oc=5",
+        "https://news.google.com/rss/articles/CBMi6ARBVV95cUxPS18yWGQxclNjWnNpT1JuYl9YNHhsTkJ5NWtZZkZ2TkJRTXhlSm84YkhmbzZpRklLUEp2RHJKNGRCU0Rscy1EbmVsTVhhQjBsOWJjYllpNVFzbHZ3TmI1dzk4Y3ZlVzNuekMwd1B0X1R0QkYwZ2lMQnA4d2htamJTZktnQzJWbm9hbjF1M1FKc2FZbjYyODNoSDM0MmpKOGVPZkl1LThnTnpvdzFtYjk2cWxuVy1jSVJ1STY2OTVDckV2MVVxc2dzb19acXM0TmFXX3RzZWNnM2ZxUjlQR2F1UzBha3E2MEVLQlpKdHlvMFNYSG1QRlhuWjJLVDdUYTB4WHJKRHQ2aEc3bWlPTDE4LTJQWm9PMl9DWWVtR0lEbHVLUUdGN2oxY29VSURkRzdGbWZiY1doc3FIMG9pNFZMYWdtbUgwbEZCS215RXN4QUNvUDM4YTh6cldsU0h6NFZScm52bldhaDE0bkFJcFAtTDA1Z0FPYU1FVklPWkVLUWRRS1A4RVo4VzVsYzNtYzYxam1kVG8xSHgzRnJVVTY4dWZKODN2U2hFSGJRb2tOUE9lWFZoTVlxZFVUb0JRZjFidlEwd2F4Zzc1NHlNVTBXTlBIY3BGbXhxdUh4emhlZndBZnBBa2dEY3QxTFVqOU51Q2M3cGpRbkJhYko3ZWE3NWNYT241RmdibUhEcktILXAycmQ1V0g1YXR3bFQ3aHczUTRzemc4Z1B0dGNrOEozdi1WcjhEd3BMVHF6NFRqR3FzNjd5eWZyVFpsc2tVS1d2VmZCN1lndG1Hd0R0cmRnRUNNWE9IRmJM?oc=5",
+        "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBtbjZOYllGaVo0VnFCU2l0QThqZ3FtbmhvOXFRREJ1Qm9OWmw4eEYzZkMtY0s5MVRRMEN3?oc=5",
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zZlFmSUNBMWlVVWR5cExYNmZESGFxZi02dTVvYjFFVkhydjBVVDQyRDRkX1NNNEwyakdWWFA1aWN0bFhOV09DTzFfeWV5SmNpT1JvUnZlbjZZOHM?oc=5"
+      ]
+    },
+    {
+      "post_id": "D44-05",
+      "format": "story",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "18:00",
+      "topic_key": "ironman-703-bahrain-winners-holm-neubert",
+      "title_internal": "Ironman 70.3 Bahrain winners",
+      "hook": "أبطال من العالم فازوا في البحرين 🏅",
+      "frames": [
+        {
+          "n": 1,
+          "text": "أبطال من العالم 🏅\nفازوا في «Ironman 70.3 Bahrain»",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "empty coastal road along turquoise sea with running track markings, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "Emil Holm و Tanja Neubert\nيحققان الفوز في السباق",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "close-up of running shoes on asphalt next to a bicycle wheel, hands and feet only, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sunset coral, pearl white, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "البحرين وجهة للأبطال 💪\nتجرب التراياثلون يوم؟",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: أجرب | أشجع بس",
+          "visual_prompt": "swimming goggles and a medal ribbon resting on sand by turquoise water, Bahrain, sunset, cinematic, photorealistic, 35mm, warm golden light, sand gold, turquoise, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "Emil Holm و Tanja Neubert يحققان الفوز في «Ironman 70.3 Bahrain» 🏅\nأبطال من العالم يختارون البحرين.\nتجرب التراياثلون يوم؟",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#فعاليات_البحرين",
+        "#Bahrain",
+        "#إيجابية_البحرين"
+      ],
+      "audio_suggestion": "energetic khaleeji percussion remix",
+      "visual_prompts": [
+        "empty coastal road along turquoise sea with running track markings, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sand gold, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "triathlon running coast",
+        "cycling road by the sea",
+        "open water swimming"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY1BnbXJjeDRndVExTHlMczZjR2JqTzB1M3RtQnVDRnZjbm9paThlQXFrUkZlenBaSExEZy1VNzB4VDNmUWhQUFpsR3hhTldVSE5EYWRiNzV4WHBVdlBCU00yOVNNS2lsMVU4N1JyLWIwR2x5blBOVnZfdFRZem1nWmw4T2s3M2hmNWhyd2VKTU83YjE1NGZEXzRfVUk5TWpWVkVFaFVBRQ?oc=5"
+      ]
+    },
+    {
+      "post_id": "D44-06",
+      "format": "reel",
+      "region": "bahrain",
+      "post_type": "info",
+      "platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "time_local": "20:30",
+      "topic_key": "barbar-temple-three-temples",
+      "title_internal": "Barbar Temple: three temples stacked",
+      "hook": "3 معابد فوق بعض 🏛️",
+      "script": [
+        {
+          "t": "0-3s",
+          "on_screen": "3 معابد فوق بعض 🏛️",
+          "vo": "ثلاثة معابد، كل واحد مبني فوق الثاني! وين؟ في البحرين.",
+          "visual": "slow push-in on ancient sandstone temple foundations at golden hour, no people"
+        },
+        {
+          "t": "3-9s",
+          "on_screen": "معبد باربار\nبين الألفية الثالثة والثانية ق.م",
+          "vo": "معبد باربار، بُني على ثلاث مراحل بين الألفية الثالثة والثانية قبل الميلاد.",
+          "visual": "textured stone wall detail, drifting sand, warm side light"
+        },
+        {
+          "t": "9-15s",
+          "on_screen": "3 معابد، واحد فوق الثاني",
+          "vo": "ثلاثة معابد بُنيت واحد فوق الثاني، طبقة على طبقة.",
+          "visual": "stacked layers of stone foundations seen from low angle, no people"
+        },
+        {
+          "t": "15-21s",
+          "on_screen": "عمارة تشبه السومرية\nعلى القائمة المبدئية لليونسكو",
+          "vo": "عمارته تشبه العمارة السومرية، وهو على القائمة المبدئية لليونسكو.",
+          "visual": "wide shot of the temple site under a sunset coral sky, silhouette of palm in distance"
+        },
+        {
+          "t": "21-27s",
+          "on_screen": "احفظ السالفة 📌\nوشاركها مع ربعك",
+          "vo": "لا يفوتك! احفظ الفيديو وشاركه مع ربعك، وتابع وين اليوم.",
+          "visual": "dhow sail silhouette over a calm sea at sunset"
+        }
+      ],
+      "caption_instagram": "3 معابد فوق بعض 🏛️\nمعبد باربار في البحرين: ثلاثة معابد بُنيت واحد فوق الثاني بين الألفية الثالثة والثانية ق.م.\nعمارته تشبه العمارة السومرية.\nوهو على القائمة المبدئية لليونسكو.\nاحفظ وشارك مع ربعك.",
+      "caption_tiktok": "3 معابد فوق بعض 🏛️ معبد باربار في البحرين، على القائمة المبدئية لليونسكو. احفظ وشارك!",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#تراث_البحرين",
+        "#سياحة_البحرين",
+        "#Bahrain"
+      ],
+      "audio_suggestion": "mysterious cinematic oud with soft khaleeji percussion build",
+      "visual_prompts": [
+        "ancient sandstone temple foundations in layers, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, sunset coral, no people faces, no text, no logos --ar 9:16",
+        "textured heritage stone wall detail with drifting sand, Bahrain, late afternoon, cinematic, photorealistic, 35mm, warm golden light, sand gold, pearl white, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "ancient temple ruins sunset",
+        "stone wall texture desert",
+        "archaeological site drone"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Bahrain"
+      ]
+    },
+    {
+      "post_id": "D44-07",
+      "format": "story",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "21:30",
+      "topic_key": "dubai-gitex-robotix-2027",
+      "title_internal": "Dubai to host GITEX World RobotiX 2027",
+      "hook": "دبي تستضيف GITEX World RobotiX 2027",
+      "frames": [
+        {
+          "n": 1,
+          "text": "دبي تستضيف 🤖\nGITEX World RobotiX في 2027",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "futuristic robotic arm in soft glowing light, abstract tech scene, Dubai skyline in the distance, dusk, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, pearl white, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "روبوتات وتقنية من الإمارات\nخلك متابع من الحين",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "modern Dubai skyline at dusk with reflections on water, cinematic, photorealistic, 35mm, warm golden light, sunset coral, deep sea blue, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "شنو أكثر تقنية تتمنى تشوفها؟ 🚀\nالتفاصيل بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: روبوتات منزل | ذكاء اصطناعي | سيارات ذاتية",
+          "visual_prompt": "hands touching a sleek white robotic hand, close-up, tech lab, soft light, cinematic, photorealistic, 35mm, pearl white, deep sea blue, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "دبي تستضيف GITEX World RobotiX في 2027 🤖\nخلك متابع من الحين.\nالتفاصيل في الرابط بالبايو.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#الخليج",
+        "#الامارات",
+        "#ريادة_اعمال"
+      ],
+      "audio_suggestion": "modern electronic beat with light khaleeji percussion",
+      "visual_prompts": [
+        "futuristic robotic arm in soft glowing light, abstract tech scene, Dubai skyline in the distance, dusk, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, pearl white, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "robot arm technology",
+        "Dubai skyline dusk",
+        "robotics exhibition"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRXRFbUtuQXZ4UjR5QVhTeDhSZWphbVFwU0lpdHZUeGJGZ1o1MU1WSzl2ZENSRmpmdmxkMWdaWVVJdTk5WXcxZUFpYTl4bFFydFQycGU4dEMxckFfTkhRT1R3NmNodUtTcnhEdG1ucFJYWkxtMk5aQnZzV2pZQWU1akZCSjBpVldmdUJ3?oc=5"
+      ]
+    },
+    {
+      "post_id": "D44-08",
+      "format": "carousel",
+      "region": "bahrain",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "22:30",
+      "topic_key": "bahrain-startup-ecosystem-gser-2026",
+      "title_internal": "Bahrain startups valued at $1.6bn",
+      "hook": "الشركات الناشئة البحرينية: كم قيمتها؟",
+      "slides": [
+        {
+          "n": 1,
+          "headline": "كم قيمة الشركات الناشئة في البحرين؟ 🚀",
+          "body": "الرقم يفاجئ! اسحب وشوف.",
+          "visual_prompt": "modern Manama skyline at dusk with glass towers reflecting sunset, Bahrain, dusk, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "1.6 مليار دولار",
+          "body": "قيمة منظومة الشركات الناشئة من يوليو 2023 إلى ديسمبر 2025.",
+          "visual_prompt": "rising abstract bars made of glowing glass towers, Bahrain skyline, dusk, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "+759% مقارنة بـ2021",
+          "body": "هذا النمو مقارنة بتقييم 2021.",
+          "visual_prompt": "ascending staircase of stone steps toward a bright horizon, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, pearl white, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "ضمن أفضل 5 في المنطقة",
+          "body": "في الأداء على مستوى الشرق الأوسط وشمال أفريقيا (GSER 2026).",
+          "visual_prompt": "modern open-plan workspace with laptops and coffee on a table by large windows, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, pearl white, deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "ضمن أفضل 10 في الذكاء الاصطناعي الأصلي",
+          "body": "تصنيف AI-Native في تقرير GSER 2026.",
+          "visual_prompt": "abstract glowing neural network lines over a calm night sea, Bahrain, dusk, cinematic, photorealistic, 35mm, warm light, deep sea blue, turquoise, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "ضمن أفضل 15 في البحث والتطوير",
+          "body": "تصنيف البحث والتطوير في التقرير نفسه من Startup Genome.",
+          "visual_prompt": "laboratory glassware and tablet on a clean desk, hands only, Bahrain, daylight, cinematic, photorealistic, 35mm, warm light, pearl white, palm green, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 7,
+          "headline": "شارك الخبر 📌",
+          "body": "احفظ المنشور وتابع وين اليوم لقصص النجاح.",
+          "visual_prompt": "dhow sail silhouette against Manama skyline at sunset, Bahrain, sunset, cinematic, photorealistic, 35mm, warm golden light, sunset coral, deep sea blue, pearl white, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "caption_instagram": "منظومة الشركات الناشئة في البحرين بقيمة 1.6 مليار دولار 🚀\n+759% مقارنة بتقييم 2021.\nأفضل 5 في الأداء، وأفضل 10 في الذكاء الاصطناعي الأصلي، وأفضل 15 في البحث والتطوير على مستوى الشرق الأوسط وشمال أفريقيا.\nحسب GSER 2026 من Startup Genome.\nاحفظ وشارك مع ربعك.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#ريادة_اعمال",
+        "#إيجابية_البحرين",
+        "#Bahrain"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "modern Manama skyline at dusk with glass towers reflecting sunset, Bahrain, dusk, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sunset coral, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "Manama skyline dusk",
+        "startup workspace laptops",
+        "Bahrain Financial Harbour"
+      ],
+      "sources": [
+        "https://www.gccbusinessnews.com/gser-2026-bahrain-mena-startup-ecosystems/"
+      ]
+    }
+  ],
+  "day_theme": "beaches, islands, nature, family (applies to the Bahrain posts)",
+  "held_topics": []
+}
