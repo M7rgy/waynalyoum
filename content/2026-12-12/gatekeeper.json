@@ -1,0 +1,398 @@
+[
+  {
+    "id": "d5e52b8c",
+    "decision": "approve",
+    "reason": "Bahrain festival listing on Pearling Path; dates still unconfirmed.",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Muharraq Nights festival takes place on the Pearling Path, December 2026; dates to be confirmed.",
+        "source_url": "https://www.bahrain-confidential.com/bahrain-events-2026-guide/"
+      }
+    ],
+    "event_date": null,
+    "venue": "Pearling Path, Muharraq",
+    "angle": "ليالي المحرق على طريق اللؤلؤ.. ويكند جديد يستاهل التخطيط له، والتفاصيل بالبايو"
+  },
+  {
+    "id": "a5ffdefa",
+    "decision": "approve",
+    "reason": "Positive GCC sports achievement; UAE and Bahrain won golf titles.",
+    "category": "sport",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "UAE and Bahrain claimed GCC golf titles in Muscat, Oman.",
+        "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLXR5T3VqNWg5QlNEQlMtTzV0a1J2WFN3QTFjUlJ4ZVJHdjdqM0dPdXRqTTAxWG9yQ3lQcHpVemlPc3gwQUdZalNuWGQzYjJhN1ZidXR0Vzk3RDZkb2Z1ajFuME9qSGRNbHd2LUszREdIUTdRTVFtbDYyRTFMX1dGZ1owZWxtSTFzbHJzd0hQZnRaZHpXclk5WUFGNGhfWFh0cnR3ZF95akJZWFnSAVpBVV95cUxQNVgtaEdOUXktUnlzbFJfRm40ajdob0xTQ2t4U2FWOXU0d3lVd0J1YTlHWWNVODItc29rR2E4YUMzWlM4MEY1Ykh1OTlZaG5IUF9EemZKSTBMcUE?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "Muscat, Oman",
+    "angle": "الذهب الخليجي في مسقط.. بحريني وإماراتي يحصدون اللقب، هلا بالإنجاز!"
+  },
+  {
+    "id": "7e4c678f",
+    "decision": "approve",
+    "reason": "Positive UAE arts festival opening with Emirati play.",
+    "category": "art",
+    "region": "gcc",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Sharjah Desert Theatre Festival opens with the Emirati play Al Athar.",
+        "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ3ZPYVlqUUtzUzNTejBFT0ZHMXc4S3NwUnBFSG9nMFpPMWR1eUNyM1k3V0pMblhlTG5JeDJJUW9zTXJZY0RsaDd0Z0pKTzlVZ3U3dHBOazladmtLUjE0MldjSG01TFFNQUhBeFVDdzE3dDVTV1VvY3hhOFpaZ2dTRGpmbUp3alFETGRpT1lUWEVKVmM1dTl1c1FyWXpVSHhvdWFPb1lOUFI?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "Sharjah",
+    "angle": "مسرح الصحراء في الشارقة يفتتح بعمل إماراتي.. ثقافة تستاهل الحضور، والتفاصيل بالبايو"
+  },
+  {
+    "id": "b926b760",
+    "decision": "approve",
+    "reason": "Verified heritage achievement; UNESCO listed Bahrain's Ardha dance.",
+    "category": "heritage",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "UNESCO has listed Bahrain's traditional Ardha dance in 2026.",
+        "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMR1dlNFBkSVZtSklVeTlOYkRhSXZvdWtBQ2VSdFlPbVhnajFLakpBRmotLUp0SDVEcFpmOU5NN1l5Vy1YVUdxazNDMnhVZ2Q4dnhPbWF5MnN5ZkJNWXlwX1NuQWNDandacFBnLUgwUTJYa1hlVnZJcU45NWRsQQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "رقصة العرضة.. لا، رقصة العردة البحرينية تدخل سجل اليونسكو، فخر ما يتعوّض!"
+  },
+  {
+    "id": "8c1cbffe",
+    "decision": "reject",
+    "reason": "Vague industry piece, no specific Bahrain or GCC event.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "سياحة اليخوت.. مليارات المراكب - Masrawy",
+        "source_url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPRlZzdm5qajBNR1hJMTY0NFZrZWphNml2dGk4T0VtdXZSRV9hNjRmNlg0YjZ0aDhqSnc2OWVLelBPWVZybEhLbndjNERkc0ZRMWF3U1ZGMS0yT1ZvMExOMHZ0eE45bDcxVHBSellTc3JvdS1HdFZpaElmYkRWNXM0RGxxVGZIZzdheHhaY1ZVWnphUHB4RExoY1R1b1N2MUZGNENlR1Q1bE9hTm4wMzdVSE9FQkVTdHVRTEM0NG5XenE1UVVrNFpDUGc5N1ZDWFU2eERRczU5aWRQei1SYXdpZEF3RHJ6TmVVOU93eS12N2Y1TDh1R0k3R2ZVcUV4Y3R6ZnVTSVVkaXNRUmNHR2N0bkF0YkRXdGtBUnJpQjdnWGpRb0FHclRUblk5eVZ4OWY2ZG5USFIwWGdKRTd6bkdzZVVRY9IByAJBVV95cUxNUGZhOHpwMDNwekZ6eXRTNVdVa0lKcTUwRGN0UGNUaEt1YXFzS3QyRUNxRkI4eEhCWlU3T2doZUl5MF85NHMyUEtiQnExcm9zMzZxQkZFWXJlY085M1RkbEptSlROTkRkUDVkSkhMeTNnTUlQLVhLT2c2V0tEUEFIVU0xcXdEMlhLTDRSQ29NbmZ0UFJQQUtEWC1KU290VjNFOUpRaHRhUF9ycUtHREpOWXV1OGVkLVpJVGs4WWpTZW9WcGVkdEJoN253c2N6RzRldzZtOFNpQXhndGlYRm43enlBNGhCMWdJYUtLQlZfUXk0dXpSMm5MT3loWXh1Q01EcG5haEFUWFV5RWNQQUhwTzBZT3ZTOXVMRDA1Vjk0X0xlZ3IxMjU3ZjBXaDNCUVJrQ015dHdMQ3lrT3dTeTJCYTdKWC1SeEdV?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "66eb36a7",
+    "decision": "reject",
+    "reason": "Religious travel topic with no verifiable facts.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "العُمرة إلى مملكة البحرين - جريدة وجهات",
+        "source_url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1iWEt0SGd6dm1CcG1PQU0tNjVOLXh5N0pDbDFmdS1PX1lQczRSR3A5dnNveHF4X1lPNWZ0ZmJJTnZuQU0?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "49b56e4f",
+    "decision": "reject",
+    "reason": "Celebrity sports gossip, outside GCC scope.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Max Verstappen misses awards gala and sends video message to Shanghai - SPEEDWEEK.com",
+        "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQakw5UzhwcjFWTURNWUdnVVNGOW1teGgta09UNnNNNHR6ZlRGTFhCalIzdTBoTGJnLWtwaWpYamJfY2JOM2R1UUJrMHpsSmVVNVlVWU1qZ3VwbzBmTGJSUTNxblg0WXg5cTRYUkZRT1dpR1lSQzRLZ1ZZLVpQQ1QxS3ctUXBSMm52bkdHWW8zWU9mV0JVanlqZGpPUmJOS201MXM1RlNB?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "31753093",
+    "decision": "reject",
+    "reason": "Empty title with no usable content.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "- Tourism Daily News - Tourism Daily News",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KMDlEeUZ1MXlrdzRhelRUWDQtNWNCOW1mWGVMZEp1QkNsOXA3bC1kNWVBNjBGM0VvSzAzbDZnQ1NfbnQtY01LRGtBcFR1cUl3aFhxekMzSmJlVTA?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "9126df02",
+    "decision": "reject",
+    "reason": "Subject is a royal figure; patronage-related news.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "«الأهلية» تحتفي بالأعياد الوطنية و«عام عيسى الكبير» بمهرجان في مدينة سلمان - Alayam.com",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XcFlDdWZ2MEVsZDllOGl6UC1yZ3ZkZTRKOGYtNHJVQjRTT0pCcktwdlkxaENlQm5uMERYUWZySGI2Ylk1WjBLODA3VWNQVFpwNWdlTWlwS2hHMmdTQkt5QXM1RQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "35ba1222",
+    "decision": "reject",
+    "reason": "Video game awards, no GCC place or event.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "'Grand Theft Auto VI' caps record-breaking run with top Game Awards win - Gulf Daily News (Bahrain)",
+        "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMnc5cVpfNE1kTVVkZFFWblRGc29GZ3g4VlFMcE81SG1sREZQQTlyU3R5RWE5UE5FSlBldnc3amFkRDVfMHc4QzUwdi1lQnNlR0hrNDFETUp4cmJvMmo1ZVMxUDJLaUhRYUw4UGhCeHREM0VpSHBxa01nYV9xYVFmRE5IdDM0NEpDN1hfUEh4N1FLUnhrUnRHN0VYZUVTZzdObWdCLWpzVlRHVklSbmZmbw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "a6940444",
+    "decision": "reject",
+    "reason": "Royal figure as subject; award news centres a named Shaikh",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Kuwait's Shaikh Mohammad wins inspiration leadership award for AI technologies - Gulf Daily News (Bahrain)",
+        "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaktHZ0ljLU9pQ0FfSDRjMnlUQjVKY1hiTzhsUTRYNlZnR1Bqbm56alJVSWp4MTdlNVFrbjVLQ1MxaTA1a1ZORkdCRHdTM3hUZ3RrTDRIVnpHWjU0NDRKQm9GdUVzWjVWaURReG5yRUJiLUhKbm9lR1N3OU9EWTI1aVRadzRWeEtHS2I4LUtLcHJlMGZJelhaUDhVRl9zVTNka0FFRkY2ODBrQ3AyTVJNdFo3M0FWUEdzREFz?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "b081c8e6",
+    "decision": "reject",
+    "reason": "Vague headline with no verifiable event or achievement",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "THE VOICE OF A NATION - News of Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtdlZqLS1pS1A5eF9KWkswc2hFYlEwdGtwSjhMZ2NXalptNm1qT2p2VDVZc0tjSHZiOGpqVHE5Zk5NYmlZVGdnS2pSSzFqOGRTdXdPN3U0Sjd0MHBJRG9ucURTcURIdS1vU1VrV0ozNA?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "76c4b302",
+    "decision": "reject",
+    "reason": "Sports governance dispute; not positive news",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "McLaren responds to Formula 1 World Championship decision: Two questions remain unanswered - SPEEDWEEK.com",
+        "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc2daOXNLdUh4TW9TV1VJaWxYQkpIM0NQcjNCRk9Na2I5MHdIQXRMMzlzNXJPaTNVNFJZUDFwZ1B4NXZEUjJTcmFCOU1KMERlb0hSYXdBYzVaQ3NzbTQ4WlBFaHgybnJWZHlFY2lJSFE2WFVSMndCR2FfZzExSzJrQWZVUGVaMU0zSFJxMFExUUpKallaLW9UTU83cWY?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "5a2ee6a9",
+    "decision": "reject",
+    "reason": "Out of scope: outside GCC; religious pilgrimage",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Dec 21: Medical exams begin for sponsored pilgrims - Nessma TV",
+        "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYTJMZ0JrNzBCXy1WZUpLbTFRZWRib3JqNGJULWVVaHF0U2drc3FleTU0TzFrbHd6bXlvTEJnSXJzVHBwZXlpdS1oU05SNmc5RlBKVk0xM1dudm5VdWg1cEZQcVYyUFVHMDFvZU5SYjY3dER3TWlFZmJRY1RVOGZXbmZjZ2Q4cUFHSUJna2tObVVfR0NlNGtjckl30gGfAUFVX3lxTE00ZU9TRmFoVjVlS2QtSFNlT29admUtYUxjMFpjS2pJNW5WLVB3RzlGM0pLZ3o2LVNmR1BtNnllR3NFSl9nbnRZdzVDVmtGamRVLTExcFdoaVRMOTZUN1N0V1FKUEhaV3dEYnRJLVVwOHI0Z3FMYVV2eG52dzNrYV9uWHZpY0F4WTlPM1JuanA0N3g3VWhiVUlDTnY0dXNrRQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "677e9316",
+    "decision": "reject",
+    "reason": "Out of scope: not Bahrain or GCC",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "World's oldest wild bird, 75, spotted nesting in Hawaii - News of Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSUNhQ19PUHFVQTAyaWVDbzhTTGdJa29nZ3RjRzA3TGEtOXNOVGotQy1COTdMNVR0OUpYTDJ5VVF5cGJfUUtEUWZKc0RDaG5IODhnVzlhUGxmSVZaQ25VWldMbGRKUXRlNDQ4LVhkTG14bVozRUtyeFh4NE9ndXhWWU5LNTU4dm52YmdmMEYwNUlVNlotaGFXZw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "a61c90c7",
+    "decision": "reject",
+    "reason": "Out of scope: maritime route outside GCC",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "New direct maritime line planned between La Goulette and Civitavecchia - Nessma TV",
+        "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObVNaMVpyOEhfTm1RaWotRGM2OC1aRXY2R2FuQXJfV08yVkNsYnczR3hpcGhscnp6WlBfYndkNVJnSlF0c1BybzVhakFNUDZubU5IRm9zZXhTMVlXbm1DWmNLeWJWT2sxOGl4OW5EVHpjSS1VVHVjSWNTVDhOdGxubG5UU0dFamltSlpPMndDQlBFUWlRMUtXTk8zc2F3bWpTRmd6Q2JIelR1end4ZGItRXNPYVhfZ9IBuwFBVV95cUxQVkN0N1FWcFVEdFhva0YtRTcwcWxxcmdwR3dVWk13MW9GenlRWEVIN2tOUzlQMklXNk1oX2Y2dmpza3FIWnlwVV9CX0VLek03M20wWjhoRGFuMV9Udk4yaDdQSXpTZ2dCaUxralJJR2xLS1N6U2hFZGg4S2VaNm85N2xneW1TUTAtdnI4V1c4QlZjd1hHUkJ1dVhVYkE5bV84clRCd19KcWhBdGRLd3Q0bmFFaktOTFJCR1BN?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "e8219e55",
+    "decision": "approve",
+    "reason": "Bahrain tourism cooperation news; positive, no date or venue given",
+    "category": "tourism",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "FTAV explores tourism cooperation with Bahrain travel office",
+        "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZjFMbGFMN0VPVkgxX1NrOFAwTFdSRmxUUVQ5MFFqSVNsU05vRUhlOWFRajFCVHF0c3BqVF9EYUtaSFVmSmdnRjhMMEpWNU91Q19INXA4NkdIVENQOHQxYzRHanNHaWpqRE96WXluN1h5T0hweXkwcFZsZUtIWERFcGswTjdIcTJoM1YzYXFwc1JJeFBpbGQwbE1QUi10Q1d0aFdCVmhFYXHSAa4BQVVfeXFMT2N6bmlKenJwODR6bUVTTmxDYmpITGFPOERFemwxNWpERXZKcDc2SWVKYWtFMlpPYzA0TFJCTXp2cWotUFB6SVN1S2FPUU9XcHpBX0FiVFl0YXZVN2M4djNOV08wd2U2aEVQVnFWaGVhN1FuS2FsU0l6R3RTbUNucnR6ZGdLZ1JLRjBzMU9WS0RRczBRR05UREhXNU9DUF9UZHVGcnhXWk53eVRlZWN3?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "البحرين تفتح أبواب التعاون السياحي مع وكلاء السفر، والتفاصيل بالبايو"
+  },
+  {
+    "id": "f06afcde",
+    "decision": "reject",
+    "reason": "Out of scope: event in Milan, not Bahrain or GCC",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Milan: Artisan Siwar jbabli wins award - Nessma TV",
+        "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ0E1d3RpWXY2QmlkdkFCYm1jTDdteDI3bkI2WV9ZRW0wM2RlUWVFeTBEMnExTnBON0R2dmVvYnRKNExWaHhWMHl5cFhDSkJlZTJRZTlJd2tLazllaHRvT1d3cUhkdXZXYlZQSVJHMU1QZmZMdWd6aUYwb2dJS1FaYVNFbV9MYThySEHSAY8BQVVfeXFMTzVZSzFzeXhFbE8yYWdYc0s2ZWFZbndTMm1lbmotOW41UjNzVGdaWHdQVVZoWlBrYW9aVGI1UktsbjhsNnB0STY0OFdIN1JwQUV5SjNBVk55cWVhLXJtNG1oWndYcUNaWndpTG91Z3hJX0wtZGRqd0tDV3BrbnBCd1hFQkdLcWoxTVdvOF8xYmM?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "f0b66ac9",
+    "decision": "approve",
+    "reason": "Positive Kuwait car culture story; no date or venue given",
+    "category": "art",
+    "region": "gcc",
+    "risk": 2,
+    "facts": [
+      {
+        "fact": "American automobiles drive cultural exchange between Kuwait and US",
+        "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWlpyVzVTN2FlU2ZtQ01ZSEdMaVRkRW9pNDhiaV9Pa3dFaXZtcFZTMkFXRkhuQm0zZXhYVktHVlRqa0hqSUtUUTZZOUt0NXVJN2tJYW5KY2I4VDhlSU1RVER5NV9yNVAyb0F0bHRGdVcxTHVyZ3BnNmswVXg3TVZTRlByQnc3YlVSNkh3WV9Od3ZoMU1VbDdOR2FwZC0tdTRYVDQ0ZnNYdVNxUV94SF9WbW5R0gG2AUFVX3lxTE8xRnp4a0lhMUhTTEtlQUV0aVBDanRIQ210YU1qdUNxVTJqeW9GQzNlcjBDUGNPTjh4OFVzRnhLLUxmdU93aVpmUFBVZmRZWDltdkx0V3h1OFJXUGx3RVNFR3JyZF8tdHVxSDFFUmlwSWZvTE5PT3lBMkdkcjV3a3hWaXlEamJJS0RacUdqeHFWd0xlbkhKTTFrVkktZ1NxYkxJY1FXZk0zckRBWnBGNTlQWk96bVVR?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "السيارات الأمريكية تجمع عشاق السيارات في الكويت، والتفاصيل بالبايو"
+  },
+  {
+    "id": "27983947",
+    "decision": "approve",
+    "reason": "Positive Kuwait environment initiative on public parks; no date given",
+    "category": "environment",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "'Sustainable Impact' initiative highlights role of public parks",
+        "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMEJ4SkFGZTljSzdSVlFIUk5EdkZuck9nN0dSUmUtYlB4X1ZGbURwTzBsV3ppM2J4bENrSURsc2h4c2o3TXNJenJQX1M4V1pNTlcwcXd2czliTjl2a01pWHU5T0V2cGNoSUk1aU9xcDEzYlB1b1BxT0pJcmZ0M0pXb1VCNTJMeVA2YlVfSDBqU1phUGtIdVFiOXBDd19TMDlCdE1FSTFTNXZydknSAa8BQVVfeXFMT3RKWmo3VEhVVjU0TG12UUNXeXMxcUxWZ0NQc1F3V05nRUQzNEdJNXhqTVFNU01KeWlia2tfRlNpTkNIUGQteUgyOFg0bEJydVliUFlraG1maGdQcWhtbEJXVFFYSy05MHhjUl9CQUdfc1lja3NIYUIzUFhjRk1xdDRpX1JGNkVTV1FaVUs0Ylc2M2FiV1dRSmVOTGlrYS0xZzA0LXVldnF1VnhKSE9ibw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "الحدائق العامة مساحات تستاهل الزيارة في الويكند، والتفاصيل بالبايو"
+  },
+  {
+    "id": "fdabc94a",
+    "decision": "approve",
+    "reason": "Positive community development project in Al Hamra, Oman",
+    "category": "community",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "RO 20 million transformation project aims to enhance Al Hamra's quality of life",
+        "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxMTDR4TlNWV0Z5TThTUTZ2V0VMY0ZhNWNlYlZrMHZEeng0ZmdpUThhcVN5N1FySlgweTBsQ3dlVjczNEg1SmR3WnowQUJ1dlU3RlRLcXQ5SVdDRUs3a3pZX0JFNkczZ09yWjZGOEtQaGZnYXMzc0pjZFlWbnhXcXprYlpZTGV1azdnc3F5X2U2Vk4xLXRWYmtkSEJYTnV3Y2d3M1M5WE50QlktUGNocUHSAVpBVV95cUxOSnFwZ2pEMzFUbGl0ZXd0enpBMmVDZWtHN3NiQjZzM1RNTWFJY0w2Uk5NSHpyTkJ5LUI1amlJRmYyZ0wxWlNCVDVxMUJRUk5VTzJmQ213aVhSM2c?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "Al Hamra",
+    "angle": "مشروع بعشرين مليون ريال عُماني يرفع جودة الحياة في الحمرا.. شنو الإضافات؟ التفاصيل بالبايو"
+  },
+  {
+    "id": "ace93e38",
+    "decision": "approve",
+    "reason": "Historic sports participation at Kuwait's NBK Run",
+    "category": "sport",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Over 300 UAE runners made their historic debut at Kuwait's NBK Run",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UZnpQT1h2WTBSMUxTWExlSU8xUU05bWpWYXlTdUFLUG1ORGVIQWFtUzdSb2pUckVjdEVoYk1famF0Ny1HSVJHQ2l6d2ZEUElobUxBZF9US29aOWc?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "Kuwait",
+    "angle": "أكثر من 300 عداء إماراتي يشاركون لأول مرة في NBK Run بالكويت.. ركض يجمعنا"
+  },
+  {
+    "id": "76083fd7",
+    "decision": "reject",
+    "reason": "National cybersecurity policy, security-related topic",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "الإمارات ترفع جاهزيتها السيبرانية مع تسارع تبنّي الذكاء الاصطناعي - صحيفة الخليج",
+        "source_url": "https://news.google.com/rss/articles/CBMiswVBVV95cUxNQUdMNXBLUGtYT3A0V0M5WTBCZU9FRkdTWmMyejVCSVBoS1RZUUFDeXlvTzYtUE02UlQ4ZWdJUXhMaVhCTzUtYzhsbXF5SjZITGZsVVY0U1E3TVFTc1Nnd0NpX2E0RE95VUI2UTI2Wjc2Z2xUdFRmdTFIVUNoR3JiSFdJLUdqWlV3SlJPMWxsV0ZQT2VkSkpsVkhhejkyT2ZNdEtWRDVKUVB5SzdfQS1sU2F3REs1cG9iNWRBRi1TUVctUFIxUDctM1gtTjJzb1Ezai1Xc1NHbXBsQXFlMnpHZmxYR21QUFd0a25rWW12Wk9DdldWams3eU5MZk44UVlkUzBlYjVjcXQtVTBsSDNPVndVQ1JEOXFuWlhMZUlOSXA3c0wzWjZuR0JGM3ludm1xX1FYS2ZFSjkwTjUzRTFraEMxcVd3MlVXUW5oMFI1cnhyT2ZyY2tNWEMxS3ZHMmJydjgwRndVNVRib2ZHdXRTNkM4dUREVmlPQWZQTzNMaWxkUlJhVmVsOXIyczB0RGY0Sms2cVlsZEh1VkNwb3pRYS04ZFE1RE1VdV9jcGtIMTl6TEZhWFI0aWVPVmJIV243NmhxT3FPQkFOSDdUOExCXzk0SWhPczJlSlpqY04xdUdPajl1c0V2cFVKOXF0U0I0RjBPRFotQXdsTXR5V2tkYjZRQ045QU1lNnViZEJqRWtTeUJYYU42WmlmaE1yM2xBRllkNnpnTmVhYUdIQnJ2MlMwcjJyR2VCbklTNkI5eGZ0SlJHVF81OXNXTW93NnFjd3JuRktGdXVTSGZHYkU0UHVYdkljaUhIaEU0T1ZYR0ZXWnFsSWE1anZpUmI1dGEtVkcyNW8yMVR2c1NzRndxY0dHTzBwSWw0V19KaTIyX3Y1R2lWRW5UdDJzMDQ1RXZ2SDlN?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "0c858b75",
+    "decision": "reject",
+    "reason": "Out of scope: Vietnam",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "استغلال عمق اقتصاد الليل. - Vietnam.vn",
+        "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84amRWQVNqUmZBelpVTkt2ZVhYeEM1QTBtNklKU1NSdlZzSEJLTC0xOHhyYnkxWExTSTJPOG9MbURYbmZ4OFZXZnU2bk5hZTVJUVZYZXVzWmowLVN5OFN1OGUxX1F2dU1V?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "f6bcfba0",
+    "decision": "reject",
+    "reason": "Corporate cargo PR, not in target categories",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Zeal Global Expands African Footprint with Oman Air Cargo GSA and Launch of Dedicated Nairobi–Muscat B767 Freighter Service - thesamaja.com",
+        "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTmFvdTU3Z096Qm1xZVdwcXRfbUNSOE50aEF0RUlUM0FDb1doQUNrRVp5VWpFWTFXVmpXcEZkRm5IVzhQX3g5Mk5oamdUdTBaSkM4X09xNWw0T1RKU2x3MExvSjdlVDdVSTdUQXl2UGlYR0MzcDFSekt0dEttWE1jeE14bVlJR2ljZXAxRTc2dl9QU1FxWGxwMDZwMEFnZm9zRGIyQVBObmhWVjZVUWZOVmhnb3B1WmwzX2RtNHdYbXJPZ0VEN0pndEpTMWhKTUM4ME9WQjdPVXZCbjhjamw0VDVOT2MtenM?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "79bd8561",
+    "decision": "approve",
+    "reason": "Qatar National Day events at Katara Cultural Village",
+    "category": "event",
+    "region": "gcc",
+    "risk": 2,
+    "facts": [
+      {
+        "fact": "Qatar National Day 2026 events are being held at Katara Cultural Village",
+        "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZUJ5aXNDNHNpeWx4VlhWY0VqUjFNZjZNVjlLajV1bDQyUGdjNjdRZmRKejVwY1NKNFlWT09wSFB6X25FOWczM19RRUhheVFxdktXb2FRQ2gyQW1jeGVnOVVIT1htQUVnNEdVcDBBaDYzN3pUZC12NjlrWEtzbjZ2TFNJYWdWd0lDTUtSeVMtNEItM3RsM3FJc1F1TUdnQkp3dk1lbw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "Katara Cultural Village",
+    "angle": "أجواء اليوم الوطني القطري في قرية katara الثقافية.. تراها تستاهل الزيارة. التفاصيل بالبايو"
+  },
+  {
+    "id": "6e9da4b9",
+    "decision": "approve",
+    "reason": "Concert lineup at Riyadh Season, cultural event",
+    "category": "event",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Ahmed Saad and Balqees perform a concert as part of Riyadh Season",
+        "source_url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxORG5URVlqWTBWZE1STHZwYTc0eFRVNEFab25tZktZOEgzOWxBZnlFa3pYeXAzRTBxMFQteVM2Y3h2SEprc0IxMXA5ZWpwYk94RkgwOWhpcFJlbW10dWtEOTdHekRhSUVZY1Nkbm9id0FXRy1VcXBVN19iWF8zdVFad0Z4MjRncnlSNG45aEhoNjUxMTBzVjZwWmFNemFNeDJWNHg0TzBPUzlUMEY2R0dPelFZSEZ2R2Z5UWNFQ19ITHZtZF94R1lJT2JoZ0ZMcUttQlF0OHJaRVEtT1BLSDYxa094aFhMSmFxV3dQM0JoQjQ0ZmprSXNNLWhfeWVOU0ZZUFFTR0NWOTBreXIxdFZ5VzZDSGNwbXdZZFJJNHNTaVJ5SldnV2laUy1fZmg0RTAwTnBPX183OVBRdFcydHJPdDhoNm9hSlhTR2lwTVNCTlhyWnZYaHdv?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "موسم الرياض",
+    "angle": "أحمد سعد وبلقيس على مسرح موسم الرياض.. طرب مصري وخليجي بليلة وحدة. التفاصيل بالبايو"
+  },
+  {
+    "id": "53724d04",
+    "decision": "approve",
+    "reason": "Upcoming GITEX Dubai edition, tech and innovation event",
+    "category": "tech",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "«جيتكس» in Dubai is scheduled for 6 December 2027",
+        "source_url": "https://news.google.com/rss/articles/CBMigwRBVV95cUxPSkRXcmpHczFheXp4YlVhVjNPZVFnR0hxVEo1eTFCaFlhSGdmMmI3N2owd2NRanJYa2s5OXVNbVBfNW93UW5MMjRXUXRvWE1SSmdOZWVmQzk5RnNEVGVmNEdiME1EdHVqR0V4bEJCT0hOVndRYVRlQXoxeTdnazBJSk51VVc0d1hQLVR6eGdPUWQyVFJNek5yQmh6cmhLR1FxZGh3Vl9CR0R5cVJ4NkdMeUJMb3d2N0dlZ25VNVhtRWJObVNZZmFJMGR0b1I0WTJUMWI3TkxNMFBvMGYzUkVmcGhqc05CNjdIOHJENTBNLTNpTXFLUnlVOE4wbF85cW01U0cwRUpoV3FaU0NsbXk3MDVZNXVpNXQ5VE1BeTVEV3RVNUlBSmlRLTJJdmlxbGE5OWFDTXI0VlRHNzUxank5cmxBbjRDb2pZRzVQLTVGV3ZwU2YwNFJpRERIRWROd1ZMSW96T1I3ZkRJd3pKVkM4ZzY3SS1ucVFWZndFc1lzN3VoeDR4UU9oUm1JbmJaRVItQ2pobjJMcGhWMUhlQ2hYcHlDZldTaTk0aTQ2aElYcDVBbi1OLXJMeDZPcTMySXhzcWxld2lLVVNZa3MxSXVSTzMybWFiOWFGUjI0cEFFRkFaSjhMdmthVTdjUnpGaWhHeFV6VTZlanctZlNicjlsWElNQnU1T1ExTEE?oc=5"
+      }
+    ],
+    "event_date": "2027-12-06",
+    "venue": "دبي",
+    "angle": "جيتكس دبي يرجع 6 ديسمبر 2027.. خطط لها من الحين، الابتكار يبدأ من هنا"
+  }
+]
