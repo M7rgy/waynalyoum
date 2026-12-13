@@ -1,0 +1,427 @@
+[
+  {
+    "id": "d5e52b8c",
+    "decision": "approve",
+    "reason": "Positive Bahrain festival listing; dates still to be confirmed",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Muharraq Nights festival takes place on the Pearling Path, December 2026.",
+        "source_url": "https://www.bahrain-confidential.com/bahrain-events-2026-guide/"
+      },
+      {
+        "fact": "Source states exact festival dates are still to be confirmed.",
+        "source_url": "https://www.bahrain-confidential.com/bahrain-events-2026-guide/"
+      }
+    ],
+    "event_date": null,
+    "venue": "Pearling Path",
+    "angle": "ليالي المحرق على طريق اللؤلؤ... التفاصيل بالبايو"
+  },
+  {
+    "id": "5beaf262",
+    "decision": "approve",
+    "reason": "Positive Bahraini sports achievement, verifiable recap",
+    "category": "sport",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Bahrain Pearls won the Oman Women's Netball Championship.",
+        "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTDRnSEFMXy1KZmNQSl9jSEV4dGZoVHlHelFkZk5iNmc2X2FHX1VGSkh5OXBJZjV5RkRXUGJNUVFPc05kMURKd05vUlczWnAyeFZVMjg0eUE3dGJteXJ3UTJWT1pqWXBZT2luenpPbklLVEZqLWxwWDUzai1ZUGdnSG5idzA1TG1wdjdxb3R1T2pHSGM?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "فريق بنات البحرين يرفع الكأس في عمان... شدّ حيلك يا لؤلؤ"
+  },
+  {
+    "id": "8351ec41",
+    "decision": "approve",
+    "reason": "Positive heritage festival coverage supporting local and youth projects",
+    "category": "heritage",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Participants say the Heritage Village festival strengthens the presence of Bahraini heritage.",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzRkp2SHBHZTEtbklRRkRwSlgwZGZYNGprSjVRVzl0UEMwWUFmdmtRLWlJYUZ5Um5zQzd2QW1jaFNWS2FfeG4tS0hjMWlmN2x2V0p5LXhER2tVckYyYzF0cGFReV9hUjZnT1preUVOaERkZw?oc=5"
+      },
+      {
+        "fact": "The festival is reported to support national and youth projects in Bahrain.",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzRkp2SHBHZTEtbklRRkRwSlgwZGZYNGprSjVRVzl0UEMwWUFmdmtRLWlJYUZ5Um5zQzd2QW1jaFNWS2FfeG4tS0hjMWlmN2x2V0p5LXhER2tVckYyYzF0cGFReV9hUjZnT1preUVOaERkZw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "القرية التراثية... حيث الموروث البحريني يعيش من جديد"
+  },
+  {
+    "id": "78d12599",
+    "decision": "approve",
+    "reason": "Positive community event: CSR awards and book launch",
+    "category": "community",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Platinum Gala of the ILA included six awards for CSR.",
+        "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObmwyR3JMd0NGSFpTN3Y2YmZXWVR2NnlRX0ZQYm9WSzFUVWt3WmlKUDN2YmpHNGozclhvLVh0OUJIM3JLYnplczlZZ2RLN1FINjdfN0hrWUUxSE9JTUZIWU9obzlkSkg5QU5tMUtZZHdYeXNTdWZqd2NJLWE2YlcxVnRVVlJvbjMwUThsN2lPak5Qd1BQaG0tS1VIYWxROTZjQXMyTDFjN3E4RDg?oc=5"
+      },
+      {
+        "fact": "The gala also featured a grand book launch.",
+        "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObmwyR3JMd0NGSFpTN3Y2YmZXWVR2NnlRX0ZQYm9WSzFUVWt3WmlKUDN2YmpHNGozclhvLVh0OUJIM3JLYnplczlZZ2RLN1FINjdfN0hrWUUxSE9JTUZIWU9obzlkSkg5QU5tMUtZZHdYeXNTdWZqd2NJLWE2YlcxVnRVVlJvbjMwUThsN2lPak5Qd1BQaG0tS1VIYWxROTZjQXMyTDFjN3E4RDg?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "ست جوائز للمسؤولية المجتمعية وإطلاق كتاب في حفل واحد"
+  },
+  {
+    "id": "80620c10",
+    "decision": "approve",
+    "reason": "Positive UAE festival with confirmed opening date",
+    "category": "event",
+    "region": "gcc",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Khorfakkan Marine Festival opens on December 25.",
+        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DTlYxU3VMaWJESC1uNy1WWU5YTjh1RWNOV0NpakpsaEU0Mk4zY2dSQ2IxcEpDd1VOTWNqTE1YeDl6dUQ0Z2VoYk9iVjdTRkdQVVhQMG5PdG9vdw?oc=5"
+      },
+      {
+        "fact": "Morocco is the guest of honour at the Khorfakkan Marine Festival.",
+        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DTlYxU3VMaWJESC1uNy1WWU5YTjh1RWNOV0NpakpsaEU0Mk4zY2dSQ2IxcEpDd1VOTWNqTE1YeDl6dUQ0Z2VoYk9iVjdTRkdQVVhQMG5PdG9vdw?oc=5"
+      }
+    ],
+    "event_date": "2026-12-25",
+    "venue": "Khorfakkan",
+    "angle": "مهرجان خورفكان البحري يفتح أبوابه في 25 ديسمبر... والمغرب ضيف الشرف"
+  },
+  {
+    "id": "e4895463",
+    "decision": "reject",
+    "reason": "Duplicate of netball championship story",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Bahrain Pearls Clinch Inaugural Oman Women’s Open Netball Title - Oman Observer",
+        "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd1RfMENnNllUeDNVazhoOEg3R0x2cXMxcmQ5cHJQVXlyUGZNdTJWUmJJMWJKaUVJNnhPbTVJOHpiQkc1T1dNY1lWM3hadl9iNXFVYVlRbXJQcnpIT3ZTenNNQmQ1TUdDR3YxdHBMaU1PSEtWS1FvamZJNU5jZjN4WkZmXzJoY0VlMkdmZWpxVmFmMDJWbURVZmFkZTRYNzJMVExmTGRRVFhBaE1RX3I0WUJhQW0yZVJSaTdBSFFKYzVZVGNr0gFaQVVfeXFMUFZaZktOb0pJdDl2eGpzUHRXV0hJdWxfaGRvWnN0UktINlhIRE9QLWhORWF3R2xvUm5sWjR5SkpGNG10emM2OUJydmFUZjg2cHZqQ0dkUE1kYW1B?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "6ada7398",
+    "decision": "reject",
+    "reason": "Title too vague; no verifiable details",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Fabulous festival - Gulf Today",
+        "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xVGo4SkI0ZjFDVHNweVZjSzlLb2NGeU9uQW9OWFJhUUJaaVQ0S01tM0MwZ1FLTGVNWlRrNHU3bWdhb3FmUW90REl3cThpMGRvUTZ2bWk0dnlJbG9SaXNVWlRFYUUzNm94aXdqelJn?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "b3d922e2",
+    "decision": "reject",
+    "reason": "Royal figure as exhibition subject",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "استمارة المشاركة بمعرض \"عيسى بن سلمان في ذاكرة البحرين\" - جريدة البلاد",
+        "source_url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNdUx5cTV0dE9WelpVOURMNlVoanVSNVRYTUJ2TFhzNklHc1Y4XzVneHFISUNTVXJEOF9vbzJ5R1VNSGpNODV0eDM3NXNwOGRMT0ozU25EM2Q2SGtQUXoxSVJLQ24xdkRELW5EZGl5V2Nsd3VtcVgyS3F2NDRtOHAtNjBxY0hPcHpQMFFxeGhybkxWcVJHYWpjQ3g2SkZmWHU0U2pmNEQ0SG53eHRyTV9fVTBPUjNMTW9hSnp5TWl1c2ZMeFBFVXd0TkxfcVNidDJuOU5keXF6V2plVERKUzhKQ05paHd0UnRSVkxPdTBPMmVaSDcwN1dNSGNBaGwtTmxWZVdCRnNhZ0lWbG9Ob1kwZFl5OVUzZkltS2FLd3p3am5OTHRvbXZoVTJOYkF0VkFkd1o1My1oWkhUajZ1MWs1SGwtal9kZHFKRGUwa29WVFFMbXFPWTdxWUt2dzNMUkZJQk9GdUs5TWtzQ2xaZXVDQQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "b68a9d1d",
+    "decision": "reject",
+    "reason": "Ministerial political statement",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "وزيرة الخارجية تشيد بالمواقف العروبية الأصيلة لمملكة البحرين - الخلاصة نت",
+        "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RQUZBT1JJR0N5M1I0clBvYWIwTXNROGR2Wk00eGNoblp4bXEyVEstMXlSaW5pOHVyUUNwbjBuMUQ4M3JDWjVOVjQtX1A2Y09QUnc?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "2cadf78e",
+    "decision": "reject",
+    "reason": "Bahraini activity held outside GCC (Paris)",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "عاصمة الموضة باريس تحتفي بالإبداع البحريني في عرض أزياء ومعرض فني بمشاركة «أرتيزانا الرائد المبدع +973» - Alayam.com",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pbnpBcExjdHlKWlN1N0dtSHNpRTBZX0xxa1I5Szk1Z3lfdXhQaC1pc21VazdlZ0JqcjZRRFNwZGU2dWJzLVE1TmJvLUNYeXhsVTZHc3phVWl3ODI1M2w1RlhuYw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "eb5ca81a",
+    "decision": "approve",
+    "reason": "Bahraini festival activities focused on learning and creativity; positive cultural event.",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Activities of the Layali Al Muharraq festival (مهرجان ليالي المحرّق) open horizons for learning, creativity and knowledge exchange.",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kbkhxenJ1TVkyZEpjZlQyTUswMVFjSkZHM29LVGNyVmwwSVdGVVNTcFFXOV82c3lONnVPUTBJZlRiSUxfZFFaR3FaNC1ISFhfTW91Qk04SUtyTXFQOFRIN216aw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "ليالي المحرق مو بس سهرة، فيها أنشطة تعلّم وإبداع تستاهل زيارتك."
+  },
+  {
+    "id": "f8fe4c0f",
+    "decision": "reject",
+    "reason": "Vague human-interest story; no verifiable event details",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "From a rooftop kitchen to millions of views - News of Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTng3aVc2SzhYTXhxalJIbmE0OUVjZmNnSjJpRGp5cFgtVUIyNENZYmxBLWM5cnM3ejVQeWlLOFd5OEE5V1hQY1Q3QXlmOEJ4aGtlMkptYWdqLXRPWER2dDFMNUVYMnVtZm9Bdmwtd2NyNDFZWjJKZjVjSWxOMFluYUxuOGlER0dtQmpHbg?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "e6954620",
+    "decision": "approve",
+    "reason": "Qatar tourism initiative with many offers; positive GCC tourism news.",
+    "category": "tourism",
+    "region": "gcc",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Qatar Tourism launched the Hayya Rewards initiative.",
+        "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSEowaU5GZnFUN0FFbGUzUmJUOUhhUERiNHozZ1ZRbmtLblJwamdpZ3J2YmFZeHk2S25fR2dIVmtyMmZkZVBZSFlWUHhtNkxuZFhLX3NzcVVFTEhFVnk5eFZkQm9Dc01GNmc4ank0UXBfOVBxUmx0WnUxNkpIZE9feUtQNGJOMnRVVTByTGNHbFVJNmNfLWdBQlZ6eG95NTFBZ251SV9SVURiMUhlS3hndU82NjdSaTJm?oc=5"
+      },
+      {
+        "fact": "The Hayya Rewards initiative includes more than 7,000 offers.",
+        "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSEowaU5GZnFUN0FFbGUzUmJUOUhhUERiNHozZ1ZRbmtLblJwamdpZ3J2YmFZeHk2S25fR2dIVmtyMmZkZVBZSFlWUHhtNkxuZFhLX3NzcVVFTEhFVnk5eFZkQm9Dc01GNmc4ank0UXBfOVBxUmx0WnUxNkpIZE9feUtQNGJOMnRVVTByTGNHbFVJNmNfLWdBQlZ6eG95NTFBZ251SV9SVURiMUhlS3hndU82NjdSaTJm?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "هيا ريوردز فيها أكثر من 7,000 عرض، وقت تخطط لرحلتك لقطر."
+  },
+  {
+    "id": "4e54363d",
+    "decision": "reject",
+    "reason": "Duplicate of eb5ca81a (same festival story)",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "أنشطة مهرجان ليالي المحرّق تفتح آفاقًا للتعلّم والإبداع وتبادل المعرفة - خبر صح",
+        "source_url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxNbFk0c3pTQkRINVc3amdkZ3RMZ3NiUTN2MER0WDd6aGFUSU9mQ1JQN0RMOHlEMnV2czJxZGxJTUk2dF9hYl81bHJxWTJrby1RWDY5S2c5SWhiVHJTZUpWQ0lmaHNaZEg3ZzVmWVZiQnVFQUNNS0pqbzVHMTZvY2NkbHBGeFNJazIxQ0xoRlNBLTlkTXhkTEhrMGZwMGNZOUFqYmk0NGhWcFMxSEpGMjFzUkt4QmxNODNCWldXeHQxa1BsclE1cGdXYjFMejhYMHk4UVpuQ3dYbWtJTTJGWlFvcjVJUlBCWEladUtqVEV3Ul9jUVRsTzEzN1hiSGhjN3BvUFNjaVVyaXRFSmVacmJkX0dMc19JOHZwLVJqdVNCS3NRVDdyS0FnODRNYUxmSXlrTk9OT3cwZEdyak1xVm1mTWo4Q2E1bEp2MXRjWUZIZEhRNWpRT1g4dFc3OFY5Zk0yaVlFZlM3NkpyNUNkLWJGckdmWTZXTkRlT2IzS3RKbHRNX3ExUWZUbGsyaVVXTDZ0dUw4d1pPd0hqRTJUNHdBRmVNVl80WTFvN1FfR3NWTE5EYkNlcTNzellzMWZRX1ZwZVFUSTg2ZWw3bGF3d0N2Rm9vWTdFNGp4UTFaaWkxMy0xTUgyQmJ6UnFJNG9nUTdGUG5vZXV4UXBLdnU1V01JN1JTZmpMTTZrUGx2amdLVExQTFJYdVpuUkMwbHNfUUwxb0txLXZB?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "d9389ba0",
+    "decision": "reject",
+    "reason": "Sports loss for Bahrain; no positive angle",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Nepal A beat Bahrain to win Gelephu T20 series title - OnlineKhabar English News",
+        "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hME9lSnpHNDJmYk1nU1NTam45NHBsWGJzczl3ZEdVT19faHhDTEhlUlVqbHo2UkNhNmV5UzBZR2RaYVhPSkFyc0ZuaVBYMEFXRkJPZDRXM3BhUmY2YmlxeDFnelVJX2NTLUE?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "01fda7bd",
+    "decision": "approve",
+    "reason": "Bahrain Post heritage activity at Layali Al Muharraq; positive cultural news.",
+    "category": "heritage",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Bahrain Post presents the history of postal services at the Layali Al Muharraq festival (مهرجان ليالي المحرّق).",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uU3otQUNZaGM3QUdzd3ZIdWtMRjkyYmVnTWNCNy1fZUg1QWRfWEFCNnlzTUExSlR0S3VzLWtkQUtsSE8tU2Z2MVdMejVWaFhzQ0pnV2VWbjhMbllVdDJRWVRFZlhiNXg3eGlETy0wbmU5Zw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "بريد البحرين يرجّعنا لتاريخ الرسايل، وين تلقاه؟ التفاصيل بالبايو."
+  },
+  {
+    "id": "0e801e38",
+    "decision": "approve",
+    "reason": "UAE company dnata wins three industry awards; positive achievement story.",
+    "category": "tech",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "dnata won three titles at the Aviation Business Middle East Awards 2026.",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90b3htOFJxQ0tIRkpqYU1jX2ozM3otZXh6dXBMYy1IdV9FWHpLc2c2VnZsV2k2MkxMUG5jdGxtaklGLThlN09XYkN1TFl4WWRmWnBr?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "دناتا تكسب ثلاث جوائز بصناعة الطيران، فخر خليجي يستاهل الاحتفاء."
+  },
+  {
+    "id": "6f73a57c",
+    "decision": "reject",
+    "reason": "Minister's statement; government official subject",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "وزيرة شؤون الشباب تترأس اجتماع لجنة التعاون مع مراكز تمكين الشباب - جريدة البلاد",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PUUJFR3h1aWhsVnM3d0pHWVRuZWY4OHVYM1NiYlhMdldpdE1ZNzMzZDlwQzJHSjBUWU5CUGJJTC1MY3RQLTJCTnBkV3R4TkxPWEx1S0ZkbmJkVE5JZHR3OC1YaURwWGx0dWk1Ui1xTk5Rdw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "6f5d8306",
+    "decision": "approve",
+    "reason": "Saudi Hajwala inaugural season concluded in Riyadh; positive event recap.",
+    "category": "event",
+    "region": "gcc",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "The inaugural season of the Hajwala event concluded in Riyadh.",
+        "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1TRndvRlJ5UldEVUdIajdDMVdJdk1rQlZUT3RlZ0VkNVpldlAzZmhheS1LMkRiaXB6V2lwcV9qS19TQUtPN2FJX2tR?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "الرياض",
+    "angle": "موسم Hajwala الأول في الرياض انختم، وش اللي فاتك؟"
+  },
+  {
+    "id": "5c2fc9f3",
+    "decision": "reject",
+    "reason": "Event outside GCC; Disney Florida content",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Monsters, Inc. Door Coaster Track Reveals Twisting Multilevel Layout in New Aerial Photos - WDW News Today",
+        "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd3hrd1VHUVBsRlMxODE2RHZLU1NOY2pvajVZTGhyMmZqWE0wU3BPRWVMblNRdDhTb2NFVkRNeXVZRkhUa0tvRVBmWmhJUkozcERicEFPNnhNUG9qb2tSd0d6aC1PVFVTNW9fa1lscUg3ZFFGY0tMNWdVa0hpQ05nbzhlMmFJZkRESEVzdUhTaTdtODRJNEFZZGNiTVN1Q2NobVhpTTFZS1V1NE1PUzNrMXBoUUs?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "30f5afa3",
+    "decision": "approve",
+    "reason": "Positive verifiable concert news in Kuwait with strong ticket demand.",
+    "category": "event",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Tamer Hosny, Adam and Al-Shami join for concerts in Kuwait.",
+        "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1OcmdFZkMyejVNZFMwVURQbWM1UVVpRmF3VkJDWWVYTmVEVWI1dUFWeGJUenZoNHhTS2xHYWZoZ2ctSnpYQkdvMA?oc=5"
+      },
+      {
+        "fact": "Tickets for the Kuwait concerts sold out within 10 minutes.",
+        "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1OcmdFZkMyejVNZFMwVURQbWM1UVVpRmF3VkJDWWVYTmVEVWI1dUFWeGJUenZoNHhTS2xHYWZoZ2ctSnpYQkdvMA?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "ثلاث نجوم بحفلات وحدة بالكويت… والتذاكر خلصت بعشر دقايق!"
+  },
+  {
+    "id": "dc8bfc0f",
+    "decision": "reject",
+    "reason": "Duplicate of approved Kuwait concert story.",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "نفاد تذاكر حفل تامر حسنى وآدم فى الكويت خلال 10 دقائق - المصري اليوم",
+        "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03ak44a1FEemZaRlVOSTZmNi1NOXpETHZIZ09zNTlyV0NmY2MwU0FjTUpPcnZxa3Z2cExISDZsZHhVdDFGb0ZBZVZVTHB3UlBoc05UUTJ2SDh3RTNhRU9Z?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "f36eda93",
+    "decision": "reject",
+    "reason": "Duplicate of approved Kuwait concert story.",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "نفاد تذاكر حفل تامر حسني وآدم في الكويت خلال 10 دقائق - ايجي بودكاست",
+        "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE00REZmQXJWQlEycUFQOTB3anA0VlZvbHlpeGszekY5OW9CVGdxSHdlSmQ1ajFpY2t6c3dQN0dEaXJJYzdW?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "5f218902",
+    "decision": "approve",
+    "reason": "Positive study showing social value of Riyadh Season 2025 investment.",
+    "category": "event",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Study: each riyal invested in Riyadh Season 2025 generates SR5.8 in social value.",
+        "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNkRxMVRDWXAta0x0UTlQSFM0dUJSTGh3SktNVmN4VEhYNHlzWk9WTWlyZEh5NlVXMkxJYVExcHZXVDJqeGU5M3FMcjZCcHJnc2Nlc0dIWlhXRURkdGltaVdNOHZTSnJ2M3dPZGhSZzhtYjBqWV9DWmNkeHpSMVRfREg3UURJQ3JoOUJCR3FZV193RHZ3Z2VwWmN2SmxybjhFSnJqYjBCWkpqNElFNWI1RUtEN3hGOVk5T1YwZkJVMUpadnFwZUp4cWk5WnAtN3JQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "Riyadh",
+    "angle": "كل ريال ينصرف بموسم الرياض يرجع 5.8 ريال قيمة اجتماعية!"
+  },
+  {
+    "id": "84e14d29",
+    "decision": "reject",
+    "reason": "Embassy-hosted event; diplomacy-linked, outside positive-only scope.",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Indonesian Embassy in Kuwait Hosts Cultural Showcase With Traditional Arts and Cuisine - Wisevoter",
+        "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRzByblB6eUhFTG54dk1vN1RWcURFX2RJbHpZMVZramVqRXZ2Sk9tWjJMdkdaYjMtTDJ5OFA3Q25oeU0xN0JST3BSWjlJeDlrX0I3RTRmNkNrdGpBUjZxak1tZl9jUDFpb0Q2aFMteDZhTFpBWVVCUURQaGNwTzNpejdES1Z1dw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "435e5903",
+    "decision": "reject",
+    "reason": "Duplicate of Riyadh Season study story; intergovernmental source.",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "المنظمة العربية للسياحة تعلن نتائج دراسة الأثر الاجتماعي لموسم الرياض 2025 - Masrawy",
+        "source_url": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxQYXltaFBnN041SEszLVFDZGFqTHJwdENJbkJ1Y0RteFZiNWpFTzNjVnZHZkhhNnZFbjdSRFhJNWJibnJJSGtvcHNsYV9DYTlxWDY5OVpJd0ZZRXFOVFlBV0gzcHdvdFJhOTZoOXJCME9BU3J2T0Rra0ZJZXB2NEdpdHlleVlmWldycDZQcUtOeDhXU2pSWFBSeU9GNnVRZGxNcUsydElQeTZQUlBUX1VPQS1ZVHM5aUZWU2ZmTjI2UVYzQ0dieU02T0pWVFlJS3Y4TVVfcjdWNlNsYXc0QjF2TVB3UlR1V0xmY2JieENLVWtBakM3dzE1ZkNsdlh1SFFuR3prVjZBMk9fZ2tJS2t4cWRQd2RUMVE2V0pZQzgybThmdE1SZ0pTeUNwN09VWVg4VFN6U211MGxhQ1F5ZkNObzhYU1d2NWxsdkxTR1ZOQlhBR2IyVEpWbWoyM05wcU5xTmFnMXZRNVFCYUdISkpYTmhpNXYya2xOR19fbld0ckRKTmJ5MkJyQllXX254Zml1azBLZjVnZWlPRWNocmp4TUx1RGFRNmZrUVRWRWJhS205UGs1ZFdDM2c2Q0E4MEdyYkl4Tnl3LVN0aWNKTXJLN3FESTU4ODBTNnBSODVUYmg0Nl9sTW9UOGU2OW14bThaNmw4OVpyWEhlanZpdmZnZk9fQTlmeTROaHV3U0ZYRXBhSUN3SjZjUTJYZW9famJzVVBvYXMwdVJicEcxVkJqd0c2RXkxZ3NoTEl1bElZZ2p1ZVU3a1ltdTNKNFdYZHQwcmpaRW1HX1doVXpYM3FwOTJXSEdmQdIB5gRBVV95cUxQYXltaFBnN041SEszLVFDZGFqTHJwdENJbkJ1Y0RteFZiNWpFTzNjVnZHZkhhNnZFbjdSRFhJNWJibnJJSGtvcHNsYV9DYTlxWDY5OVpJd0ZZRXFOVFlBV0gzcHdvdFJhOTZoOXJCME9BU3J2T0Rra0ZJZXB2NEdpdHlleVlmWldycDZQcUtOeDhXU2pSWFBSeU9GNnVRZGxNcUsydElQeTZQUlBUX1VPQS1ZVHM5aUZWU2ZmTjI2UVYzQ0dieU02T0pWVFlJS3Y4TVVfcjdWNlNsYXc0QjF2TVB3UlR1V0xmY2JieENLVWtBakM3dzE1ZkNsdlh1SFFuR3prVjZBMk9fZ2tJS2t4cWRQd2RUMVE2V0pZQzgybThmdE1SZ0pTeUNwN09VWVg4VFN6U211MGxhQ1F5ZkNObzhYU1d2NWxsdkxTR1ZOQlhBR2IyVEpWbWoyM05wcU5xTmFnMXZRNVFCYUdISkpYTmhpNXYya2xOR19fbld0ckRKTmJ5MkJyQllXX254Zml1azBLZjVnZWlPRWNocmp4TUx1RGFRNmZrUVRWRWJhS205UGs1ZFdDM2c2Q0E4MEdyYkl4Tnl3LVN0aWNKTXJLN3FESTU4ODBTNnBSODVUYmg0Nl9sTW9UOGU2OW14bThaNmw4OVpyWEhlanZpdmZnZk9fQTlmeTROaHV3U0ZYRXBhSUN3SjZjUTJYZW9famJzVVBvYXMwdVJicEcxVkJqd0c2RXkxZ3NoTEl1bElZZ2p1ZVU3a1ltdTNKNFdYZHQwcmpaRW1HX1doVXpYM3FwOTJXSEdmQQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "9b8efb53",
+    "decision": "reject",
+    "reason": "Headline-only feature; no verifiable facts to use.",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "كيف غيّر موسم الرياض حياة زواره وأعمال المشاركين؟ - أريبيان بزنس",
+        "source_url": "https://news.google.com/rss/articles/CBMigANBVV95cUxObXJmbEZyOXFMLXpNVzY0d2wwc1Z5UDBXZVdoakVUZ0xZVU5WdjZOYXhVUjgxN1hndnNnQ242NUtNeHN4bWdyaXhNYXJoZXZEMl9xT2NORGFQdFF6YTFKNlBlU3dDSGZhbVBpanZ2YmZFSWxPLTVWZmpiQnFMX3FtdDVibDY1NER3ejdFVUFNVW9uNXRyQTRnRzlubXV5SWREY2V4MjJsd01DOU9jZHFtVzJIY05fLUZkYjR6cGl4N2pHVlpNODROTHB5dUVIWEFQc19DYlBDdG5QWVBzYV9sSmEwNEd1UmgwYlQxcnc5aHhvV0ZBXzYzeHNMX3ZoaFZINThUVy13Q29fa0RUckhPTUE1T1dITVczZnZaZ29HZWxUZkppQ21pT2Y1LUNZQ2MwRFk1eUFmWVNqalNUT1VsZ3JaNHI2cklDdE4xOVZ5MmdyR001c2JiLWtQaG9Fck9oQnZxdy1jUUJrWGtycGdVTTZrMW1NTEFLV2JjMmtLblQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "808d72e7",
+    "decision": "approve",
+    "reason": "Positive Omani film achievement at an international festival.",
+    "category": "art",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "An Omani film won the Jury Prize at a film festival in Morocco.",
+        "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORi1QYmJlOE1QWGdNSFhaYW84NWk5VE1GNVlHdjFQeV9FanlMUkZBNk1FUjc5elpmaGZDRlV2VUZRVmVqYzU2ZUVybVR2U2xlWGJ1ZzNHVzM3dmFkZGJpblNjeVd5MlJvcjlvM3cxYlBIc1hsTWNnYmlvUW00UzNhcEZ1WkM0TXFWdVpPVTVjb0M?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "فيلم عُماني يحصد جائزة لجنة التحكيم في مهرجان بالمغرب… التفاصيل بالبايو"
+  }
+]

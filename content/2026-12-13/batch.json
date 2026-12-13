@@ -1,0 +1,571 @@
+{
+  "date": "2026-12-13",
+  "posts": [
+    {
+      "post_id": "D46-01",
+      "format": "story",
+      "region": "bahrain",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "10:00",
+      "topic_key": "bahrain-pearls-oman-netball-championship",
+      "title_internal": "Bahrain Pearls win Oman netball title",
+      "hook": "بنات البحرين يرفعون الكأس في عُمان 🏆",
+      "script": [],
+      "slides": [],
+      "frames": [
+        {
+          "n": 1,
+          "text": "فريق Bahrain Pearls يفوز ببطولة عُمان لكرة الشبكة للسيدات 🏆",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "netball ball resting on a clean indoor court floor, close-up, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and pearl white, sunset coral accents, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "شدّ حيلك يا لؤلؤ 💙\nفخر للبحرين في عُمان",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "netball hoop silhouetted against a warm sunset sky, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sunset coral and deep sea blue, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "شنو أكثر رياضة نسائية تتابعها؟\nشاركنا رأيك 👇",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: كرة الشبكة / كرة السلة / كرة الطائرة / غيرها",
+          "visual_prompt": "pearl white netball on turquoise-toned court lines, top-down view, Bahrain, daytime, cinematic, photorealistic, 35mm, warm golden light, pearl white and deep sea blue, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "فريق Bahrain Pearls يفوز ببطولة عُمان لكرة الشبكة للسيدات 🏆\nشدّ حيلك يا لؤلؤ، فخر لنا كلنا.\nشنو أكثر رياضة نسائية تتابعها؟",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#الخليج",
+        "#عمان",
+        "#إيجابية_البحرين"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "netball ball resting on a clean indoor court floor, close-up, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and pearl white, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "netball court",
+        "netball ball close up",
+        "trophy gold"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTDRnSEFMXy1KZmNQSl9jSEV4dGZoVHlHelFkZk5iNmc2X2FHX1VGSkh5OXBJZjV5RkRXUGJNUVFPc05kMURKd05vUlczWnAyeFZVMjg0eUE3dGJteXJ3UTJWT1pqWXBZT2luenpPbklLVEZqLWxwWDUzai1ZUGdnSG5idzA1TG1wdjdxb3R1T2pHSGM?oc=5"
+      ]
+    },
+    {
+      "post_id": "D46-02",
+      "format": "story",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "12:00",
+      "topic_key": "kuwait-hosny-adam-shami-concerts-sold-out",
+      "title_internal": "Kuwait concerts sell out in 10 minutes",
+      "hook": "الكويت: تذاكر الحفلات خلصت بـ10 دقايق!",
+      "script": [],
+      "slides": [],
+      "frames": [
+        {
+          "n": 1,
+          "text": "الكويت 🎤\nتامر حسني وآدم والشامي يجتمعون في حفلات وحدة",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "empty concert stage with glowing coral and blue lights, wide shot, Kuwait, night, cinematic, photorealistic, 35mm, warm light, deep sea blue and sunset coral, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "التذاكر خلصت خلال 10 دقايق ⚡",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "crowd silhouettes from behind out of focus facing a bright stage, Kuwait, night, cinematic, photorealistic, 35mm, warm golden light, sunset coral and sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "لو كنت بالكويت، كنت لحقت تذكرة؟ 👀",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Quiz/Poll: لحقت تذكرة؟ أكيد / فاتتني",
+          "visual_prompt": "hand holding a blank ticket stub in front of blurred stage lights, Kuwait, night, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "الكويت 🎤 تامر حسني وآدم والشامي يجتمعون في حفلات وحدة.\nوالتذاكر خلصت خلال 10 دقايق!\nلو كنت بالكويت، كنت لحقت تذكرة؟",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#الخليج",
+        "#الكويت",
+        "#ويكند"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "empty concert stage with glowing coral and blue lights, wide shot, Kuwait, night, cinematic, photorealistic, 35mm, warm light, deep sea blue and sunset coral, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "concert stage lights",
+        "crowd silhouette concert",
+        "ticket stub"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1OcmdFZkMyejVNZFMwVURQbWM1UVVpRmF3VkJDWWVYTmVEVWI1dUFWeGJUenZoNHhTS2xHYWZoZ2ctSnpYQkdvMA?oc=5"
+      ]
+    },
+    {
+      "post_id": "D46-03",
+      "format": "carousel",
+      "region": "bahrain",
+      "post_type": "info",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "14:00",
+      "topic_key": "heritage-village-festival-bahrain-youth-projects",
+      "title_internal": "Heritage Village festival supports youth projects",
+      "hook": "تدري إن للتراث مهرجان يدعم الشباب؟",
+      "script": [],
+      "slides": [
+        {
+          "n": 1,
+          "headline": "تدري إن للتراث مهرجان يدعم الشباب؟",
+          "body": "القرية التراثية... الموروث البحريني يعيش من جديد",
+          "visual_prompt": "textured heritage stone wall with warm lantern light, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "مهرجان القرية التراثية",
+          "body": "مشاركون يقولون إنه يعزّز حضور التراث البحريني.",
+          "visual_prompt": "traditional Bahraini heritage alley with stone arches, Bahrain, late afternoon, cinematic, photorealistic, 35mm, warm golden light, sand gold and pearl white, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "حضور أقوى للموروث",
+          "body": "التراث البحريني يبقى حاضر بين الناس، مو بس بالذاكرة.",
+          "visual_prompt": "close-up of hands weaving palm fronds, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, palm green and sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "يدعم مشاريع وطنية",
+          "body": "حسب ما يُنقل، المهرجان يدعم مشاريع وطنية في البحرين.",
+          "visual_prompt": "Bahrain flag-colour-free abstract scene of a dhow sail at sunset over turquoise water, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sunset coral and deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "ويدعم مشاريع الشباب",
+          "body": "وكمان مشاريع شبابية، يعني الموروث والمستقبل مع بعض.",
+          "visual_prompt": "silhouettes of young people from behind walking toward a lit heritage courtyard, Bahrain, dusk, cinematic, photorealistic, 35mm, warm golden light, sunset coral and sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "تبي التفاصيل؟",
+          "body": "التواريخ والمكان: التفاصيل في الرابط بالبايو.",
+          "visual_prompt": "old wooden door with brass details in heritage stone wall, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 7,
+          "headline": "لا يفوتك",
+          "body": "احفظ البوست وشاركه مع ربعك محبين التراث.",
+          "visual_prompt": "pearl white lantern glowing on sand-coloured stone, Bahrain, sunset, cinematic, photorealistic, 35mm, warm golden light, pearl white and sunset coral, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "frames": [],
+      "caption_instagram": "تدري إن للتراث مهرجان يدعم الشباب؟\nمهرجان القرية التراثية: مشاركون يقولون إنه يعزّز حضور التراث البحريني.\nوحسب ما يُنقل، يدعم مشاريع وطنية وشبابية.\nالتفاصيل في الرابط بالبايو.\nاحفظ وشارك مع ربعك 🤍",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#تراث_البحرين",
+        "#فعاليات_البحرين",
+        "#إيجابية_البحرين"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "textured heritage stone wall with warm lantern light, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "heritage village stone alley",
+        "palm weaving hands",
+        "traditional lantern",
+        "dhow sail sunset"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMickFVX3lxTFAzRkp2SHBHZTEtbklRRkRwSlgwZGZYNGprSjVRVzl0UEMwWUFmdmtRLWlJYUZ5Um5zQzd2QW1jaFNWS2FfeG4tS0hjMWlmN2x2V0p5LXhER2tVckYyYzF0cGFReV9hUjZnT1preUVOaERkZw?oc=5"
+      ]
+    },
+    {
+      "post_id": "D46-04",
+      "format": "carousel",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "16:00",
+      "topic_key": "khorfakkan-marine-festival-morocco-guest",
+      "title_internal": "Khorfakkan Marine Festival opens Dec 25",
+      "hook": "خورفكان – الإمارات: مهرجان بحري يفتح 25 ديسمبر",
+      "script": [],
+      "slides": [
+        {
+          "n": 1,
+          "headline": "الإمارات: مهرجان بحري في خورفكان 🌊",
+          "body": "من ضيف الشرف؟ كمّل وتعرف",
+          "visual_prompt": "turquoise sea and a wooden dhow near a rocky coastline, golden hour, cinematic, photorealistic, 35mm, warm golden light, turquoise and sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "الافتتاح: 25 ديسمبر",
+          "body": "«مهرجان خورفكان البحري» يفتح أبوابه في 25 ديسمبر.",
+          "visual_prompt": "calendar-free scene of festive lanterns along a seaside promenade at dusk, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "المكان: خورفكان",
+          "body": "على ساحل الإمارات، حيث البحر هو البطل.",
+          "visual_prompt": "calm bay with small boats and mountains in the distance, golden hour, cinematic, photorealistic, 35mm, warm golden light, turquoise and palm green, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "ضيف الشرف: المغرب",
+          "body": "المغرب ضيف الشرف في «مهرجان خورفكان البحري».",
+          "visual_prompt": "colourful woven textiles and lanterns on a seaside market stall, evening, cinematic, photorealistic, 35mm, warm golden light, sunset coral and sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "البرنامج والتذاكر؟",
+          "body": "التفاصيل في الرابط بالبايو.",
+          "visual_prompt": "wooden pier stretching into turquoise water at sunset, cinematic, photorealistic, 35mm, warm golden light, turquoise and sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "لا يفوتك",
+          "body": "احفظ البوست وشاركه مع ربعك محبين البحر.",
+          "visual_prompt": "dhow sail silhouette against a coral sunset over the sea, cinematic, photorealistic, 35mm, warm golden light, sunset coral and deep sea blue, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "frames": [],
+      "caption_instagram": "الإمارات 🌊 «مهرجان خورفكان البحري» يفتح أبوابه في 25 ديسمبر.\nوالمغرب ضيف الشرف.\nالمكان: خورفكان.\nالبرنامج والتذاكر: التفاصيل في الرابط بالبايو.\nاحفظ وشارك مع ربعك.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#الخليج",
+        "#الامارات",
+        "#وجهات_سياحية"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "turquoise sea and a wooden dhow near a rocky coastline, golden hour, cinematic, photorealistic, 35mm, warm golden light, turquoise and sunset coral, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "Khorfakkan coast",
+        "marine festival boats",
+        "dhow sunset sea",
+        "seaside promenade lanterns"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DTlYxU3VMaWJESC1uNy1WWU5YTjh1RWNOV0NpakpsaEU0Mk4zY2dSQ2IxcEpDd1VOTWNqTE1YeDl6dUQ0Z2VoYk9iVjdTRkdQVVhQMG5PdG9vdw?oc=5"
+      ]
+    },
+    {
+      "post_id": "D46-05",
+      "format": "story",
+      "region": "bahrain",
+      "post_type": "info",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "18:00",
+      "topic_key": "bahrain-post-postal-history-layali-almuharraq",
+      "title_internal": "Bahrain Post shows postal history",
+      "hook": "تدري إن للبريد تاريخ يُعرض؟ 📮",
+      "script": [],
+      "slides": [],
+      "frames": [
+        {
+          "n": 1,
+          "text": "تدري إن… 📮\nبريد البحرين يعرض تاريخ الخدمات البريدية",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "vintage brass letterbox on a heritage stone wall, close-up, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "في «مهرجان ليالي المحرّق»",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "old envelopes and handwritten-style paper tied with string on a wooden table, Bahrain, warm evening light, cinematic, photorealistic, 35mm, warm golden light, sand gold and pearl white, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "آخر رسالة ورقية كتبتها لمين؟\nالتفاصيل بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Question box: آخر رسالة ورقية كتبتها لمين؟",
+          "visual_prompt": "hand placing a sealed envelope into a vintage letterbox, Bahrain, sunset, cinematic, photorealistic, 35mm, warm golden light, sunset coral and sand gold, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "تدري إن… 📮 بريد البحرين يعرض تاريخ الخدمات البريدية في «مهرجان ليالي المحرّق».\nآخر رسالة ورقية كتبتها لمين؟\nالتفاصيل في الرابط بالبايو.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#تراث_البحرين",
+        "#فعاليات_البحرين",
+        "#إيجابية_البحرين"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "vintage brass letterbox on a heritage stone wall, close-up, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "vintage letterbox",
+        "old envelopes stamps",
+        "postal history",
+        "heritage stone wall"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE5uU3otQUNZaGM3QUdzd3ZIdWtMRjkyYmVnTWNCNy1fZUg1QWRfWEFCNnlzTUExSlR0S3VzLWtkQUtsSE8tU2Z2MVdMejVWaFhzQ0pnV2VWbjhMbllVdDJRWVRFZlhiNXg3eGlETy0wbmU5Zw?oc=5"
+      ]
+    },
+    {
+      "post_id": "D46-06",
+      "format": "reel",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "time_local": "20:30",
+      "topic_key": "layali-almuharraq-learning-creativity-dec-2026",
+      "title_internal": "Layali Al Muharraq: learning and creativity",
+      "hook": "ليالي المحرّق مو بس سهرة ✨",
+      "script": [
+        {
+          "t": "0-4s",
+          "on_screen": "ليالي المحرّق مو بس سهرة ✨",
+          "vo": "تدري إن ليالي المحرّق مو بس سهرة؟",
+          "visual": "Slow push-in along a warmly lit heritage stone alley at dusk, lanterns glowing, no people faces"
+        },
+        {
+          "t": "4-10s",
+          "on_screen": "«مهرجان ليالي المحرّق»\nديسمبر 2026 | طريق اللؤلؤ",
+          "vo": "المهرجان على طريق اللؤلؤ في ديسمبر 2026.",
+          "visual": "Textured stone walls and old wooden doors along the Pearling Path, golden hour, gentle tracking shot"
+        },
+        {
+          "t": "10-17s",
+          "on_screen": "أنشطة تعلّم وإبداع\nوتبادل معرفة",
+          "vo": "أنشطته تفتح آفاق التعلّم والإبداع وتبادل المعرفة.",
+          "visual": "Close-up of hands crafting and sketching at a wooden table, warm light, no faces"
+        },
+        {
+          "t": "17-24s",
+          "on_screen": "المواعيد الدقيقة؟\nلم تُعلن بعد",
+          "vo": "والتواريخ الدقيقة لم تُعلن بعد، تابعنا وراح نخبرك.",
+          "visual": "Dhow sail silhouette over turquoise water at sunset, slow pan, no people"
+        },
+        {
+          "t": "24-30s",
+          "on_screen": "احفظ الريل 📌\nالتفاصيل في الرابط بالبايو",
+          "vo": "احفظ الريل وتابعنا، والتفاصيل في الرابط بالبايو.",
+          "visual": "Lanterns glowing in a heritage courtyard at dusk, crowd out of focus in the distance"
+        }
+      ],
+      "slides": [],
+      "frames": [],
+      "caption_instagram": "ليالي المحرّق مو بس سهرة ✨\n«مهرجان ليالي المحرّق» على طريق اللؤلؤ في ديسمبر 2026.\nأنشطته تفتح آفاق التعلّم والإبداع وتبادل المعرفة.\nالمواعيد الدقيقة لم تُعلن بعد.\nالتفاصيل في الرابط بالبايو.\nاحفظ الريل وتابعنا 🤍",
+      "caption_tiktok": "ليالي المحرّق مو بس سهرة ✨ على طريق اللؤلؤ في ديسمبر 2026، مع أنشطة تعلّم وإبداع. المواعيد الدقيقة لم تُعلن بعد. التفاصيل في الرابط بالبايو.",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#فعاليات_البحرين",
+        "#تراث_البحرين",
+        "#Bahrain"
+      ],
+      "audio_suggestion": "warm khaleeji oud-and-percussion chill remix, gentle build",
+      "visual_prompts": [
+        "heritage stone alley with glowing lanterns, Pearling Path, Bahrain, dusk, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue, no people faces, no text, no logos --ar 9:16",
+        "hands crafting at a wooden table with warm light, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, sand gold and sunset coral, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "Muharraq heritage alley",
+        "lanterns dusk",
+        "hands crafting workshop",
+        "dhow sunset Bahrain"
+      ],
+      "sources": [
+        "https://www.bahrain-confidential.com/bahrain-events-2026-guide/",
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kbkhxenJ1TVkyZEpjZlQyTUswMVFjSkZHM29LVGNyVmwwSVdGVVNTcFFXOV82c3lONnVPUTBJZlRiSUxfZFFaR3FaNC1ISFhfTW91Qk04SUtyTXFQOFRIN216aw?oc=5"
+      ]
+    },
+    {
+      "post_id": "D46-07",
+      "format": "story",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "21:30",
+      "topic_key": "riyadh-season-2025-social-value-study",
+      "title_internal": "Riyadh Season 2025 social value study",
+      "hook": "الرياض: كل ريال يرجع 5.8 ريال",
+      "script": [],
+      "slides": [],
+      "frames": [
+        {
+          "n": 1,
+          "text": "الرياض – السعودية 🇸🇦\nدراسة عن «موسم الرياض 2025»",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "modern Riyadh skyline at dusk with warm glow, wide shot, golden hour, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "كل 1 ريال مستثمر\nيولّد 5.8 ريال قيمة اجتماعية 📈",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "abstract stack of gold coins glowing in warm light with Riyadh skyline blurred behind, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "شلون تشوف الرقم؟ 👀\nالتفاصيل بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: رقم كبير / متوقعه",
+          "visual_prompt": "festive city lights and lanterns glowing at night in Riyadh, crowds out of focus, cinematic, photorealistic, 35mm, warm golden light, sunset coral and sand gold, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "الرياض – السعودية: دراسة عن «موسم الرياض 2025» تقول إن كل 1 ريال مستثمر يولّد 5.8 ريال قيمة اجتماعية 📈\nشلون تشوف الرقم؟\nالتفاصيل في الرابط بالبايو.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#الخليج",
+        "#السعودية",
+        "#ويكند"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "modern Riyadh skyline at dusk with warm glow, wide shot, golden hour, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sand gold, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "Riyadh skyline dusk",
+        "city lights festival night",
+        "gold coins glow"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNkRxMVRDWXAta0x0UTlQSFM0dUJSTGh3SktNVmN4VEhYNHlzWk9WTWlyZEh5NlVXMkxJYVExcHZXVDJqeGU5M3FMcjZCcHJnc2Nlc0dIWlhXRURkdGltaVdNOHZTSnJ2M3dPZGhSZzhtYjBqWV9DWmNkeHpSMVRfREg3UURJQ3JoOUJCR3FZV193RHZ3Z2VwWmN2SmxybjhFSnJqYjBCWkpqNElFNWI1RUtEN3hGOVk5T1YwZkJVMUpadnFwZUp4cWk5WnAtN3JQ?oc=5"
+      ]
+    },
+    {
+      "post_id": "D46-08",
+      "format": "carousel",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "22:30",
+      "topic_key": "ila-platinum-gala-csr-awards-book-launch",
+      "title_internal": "ILA Platinum Gala: CSR awards, book launch",
+      "hook": "6 جوائز وكتاب في حفل واحد",
+      "script": [],
+      "slides": [
+        {
+          "n": 1,
+          "headline": "6 جوائز وكتاب في حفل واحد 🏅",
+          "body": "شنو سالفة الحفل؟ كمّل",
+          "visual_prompt": "elegant gala hall with warm chandelier glow and empty round tables, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, pearl white and sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "حفل Platinum Gala",
+          "body": "من تنظيم ILA في البحرين.",
+          "visual_prompt": "platinum-toned award trophy on a table with soft bokeh lights, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, pearl white and deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "6 جوائز للمسؤولية المجتمعية",
+          "body": "الحفل تضمّن 6 جوائز تقدّر العمل المجتمعي.",
+          "visual_prompt": "six golden award statuettes lined up on a table, soft bokeh, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "وإطلاق كتاب كبير 📚",
+          "body": "الأمسية شهدت إطلاق كتاب بشكل مميز.",
+          "visual_prompt": "stack of elegant hardcover books with warm light and a pen beside, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, sand gold and pearl white, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "تبي تعرف أكثر؟",
+          "body": "تفاصيل الجوائز والكتاب: في الرابط بالبايو.",
+          "visual_prompt": "open book with warm lamp light on a wooden desk, Bahrain, night, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "شاركها",
+          "body": "احفظ البوست وشاركه مع ربعك المهتمين بالعمل المجتمعي.",
+          "visual_prompt": "city skyline of Manama at night with soft glow reflected on water, Bahrain, blue hour, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sunset coral, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "frames": [],
+      "caption_instagram": "6 جوائز وكتاب في حفل واحد 🏅\nحفل Platinum Gala لـ ILA تضمّن 6 جوائز للمسؤولية المجتمعية.\nوشهد كمان إطلاق كتاب مميز 📚\nالتفاصيل في الرابط بالبايو.\nاحفظ وشارك.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#فعاليات_البحرين",
+        "#ريادة_اعمال",
+        "#إيجابية_البحرين"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "elegant gala hall with warm chandelier glow and empty round tables, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, pearl white and sand gold, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "gala hall evening",
+        "award trophies",
+        "book launch",
+        "Manama skyline night"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObmwyR3JMd0NGSFpTN3Y2YmZXWVR2NnlRX0ZQYm9WSzFUVWt3WmlKUDN2YmpHNGozclhvLVh0OUJIM3JLYnplczlZZ2RLN1FINjdfN0hrWUUxSE9JTUZIWU9obzlkSkg5QU5tMUtZZHdYeXNTdWZqd2NJLWE2YlcxVnRVVlJvbjMwUThsN2lPak5Qd1BQaG0tS1VIYWxROTZjQXMyTDFjN3E4RDg?oc=5"
+      ]
+    }
+  ],
+  "day_theme": "تدري إن… heritage & surprising facts (applies to the Bahrain posts)",
+  "held_topics": []
+}
