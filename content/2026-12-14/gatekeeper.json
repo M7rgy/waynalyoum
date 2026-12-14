@@ -1,0 +1,406 @@
+[
+  {
+    "id": "d5e52b8c",
+    "decision": "approve",
+    "reason": "Positive Bahrain festival listing; dates still to be confirmed",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Muharraq Nights festival is planned on the Pearling Path in December 2026; dates to be confirmed.",
+        "source_url": "https://www.bahrain-confidential.com/bahrain-events-2026-guide/"
+      }
+    ],
+    "event_date": null,
+    "venue": "Pearling Path",
+    "angle": "ليالي المحرق على مسار اللؤلؤ قادمة في ديسمبر، التفاصيل بالبايو"
+  },
+  {
+    "id": "be650e15",
+    "decision": "reject",
+    "reason": "Vague corporate PR, no public event or experience",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "BCFC Renews Its PCI DSS Certification, Reinforcing Payment Security Standards - News of Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSlJKbXlpNlBUUHdJNlMzUTAwcDF5SWlQZUNPV1hlQ3BoNklpZ1hCd2E4SURHWmQtNHpBUWRqdWVMN2gyQ1VBanUwQmwtQWp5a2tHdzh4eVV2NEdKRU1aeGJxeDI2bzdfMjhOekZOZjNUOG9zRmdFRDBsV2RfbjZFdDJ4MjZyTUNyRkIycWRnUlVXLUZ5RHY4UVktR0syOGstcFRjNmdCZVN2Smc4bWxXaGU4UTBfTG43?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "b7659210",
+    "decision": "approve",
+    "reason": "Positive Bahrain heritage story: pearling culture celebrated",
+    "category": "heritage",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Pearling heritage was featured at a celebration hosted by AGU.",
+        "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTVJnY19GWDBVbnM3RFNYdHo5TVhBYWRaRjB2WE05dXZYTS1WeVFwNlNRNm1ESHREaU9vc1RqNmJvZWE2S2t6ZlZxRGhzQnFPV283Zl9kU2VxU2g2NmNaQXhOU1UwWmhUX3dfc1lYOTFnSk1TQ2trWnA2ekI5clRDYnFLZ2lkNHNQT3c0cV9RcXNZek90MnFPWjY0dEc?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "تراث اللؤلؤ يتصدر احتفالًا جامعيًا، حكاية البحر اللي تستاهل تعرفها"
+  },
+  {
+    "id": "c2321541",
+    "decision": "reject",
+    "reason": "Government ministry workshop, spending-related, outside youth scope",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Interior Ministry workshop targets smarter spending - News of Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOXzdCemlIMzRlS1cyX1NyY0t1Y0g2amRILWtSaVM2eFZHY3l3Yy0tR2F6UHA4V0JpYm9VekJYZWNqdUxETGNhN1dFcFRYeEJaNDc2d2xlTHN3bk1SYW1WdERtcUlMSWcyeEFNTi1lSXV3R2N2OVhHNWdZdFNPNVp6N1BuOEJPTWRrcEE3VF90TkhQbVRBdkdZ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "838da57c",
+    "decision": "reject",
+    "reason": "Government bodies committee news, not positive lifestyle content",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "64 equal opportunity committees now active in government bodies - News of Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYkMySGJINU9lLUFWMlg5UlZMNnZnRjlVWFNXTFo5d0hHMzZ1SEFvZENfVUFYamRUbnZPQy0tcUZnM2FGX3NsVXdQR0VmSFI3b1Ytb1FjckRtcGNOa0hFazhPMC1XcVhsU09nUzlqVHZ1OGdJdndXRGs4VHRQV0xEczJEZ2RaeFFLbWNmLXJXWXBkZ01RVHpmT19ZWmdWdmo0cDJPc1Z6VQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "f8a92f2b",
+    "decision": "reject",
+    "reason": "Royal figure and diplomatic envoy news",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "HRH Crown Prince affirms strong UK ties as envoy bids farewell - News of Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcXFEeHpXU0JaSWpDR3pVdXlhbkx5aVV3VldtcUFHa1RtcXAzYlpNLThmRzJrMmpqYl9RZlFOTWM2cEFiN19uVGFoY3l6eDdHMm9KTVp4dzRvcE9MelpFRWFaODVyeDdXS2VfV0kwUG9IYVQtUUptbDhGVVZjd1NWZnNzeXlwbm0zWExEZElTNmUzby1IQ1M2ZDB4dUdRekExYXk3cGp3?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "005d1e42",
+    "decision": "approve",
+    "reason": "Verifiable Bahrain tech achievement: digital innovation award",
+    "category": "tech",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "BisB won the \"Excellence in Digital Innovation\" Award.",
+        "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbFlUU0VoUGNPTjZwZXl2bXQxdGtFbjJLNnpVYnIxZnhMUTBXZnc2aEpsa29aZ0x3VV9aOWR1a2x0UXhNYUhxdXl4RDNYV2F3YjR2OEpOazFPUEdpYlRkQmViUkplTG8xT3VzNlNYRF9yYmF0V2RYZXI1bVYwTzdoc0c5OVBBX0E0X2lpU3dvTGZlZTA?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "البحرين تتقدم بالابتكار الرقمي، وبنك بحريني ياخذ الجايزة"
+  },
+  {
+    "id": "f288ecda",
+    "decision": "reject",
+    "reason": "Park named after royal figure; patronage-centred news",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Abu Dhabi park named after HM King Hamad opens - News of Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVVmFnNXFlSHVSclFQRTBzNFpvU3ZvRXJZcXBST2hLVmNTZ2pGNnQ0bHVJRjlWRmJRS1d0UDhmeW1vS2xnaGg2MHRZbWgtNm45QndNeVZtblA4LTRMYy1BUFRIOUlvOU05MEtzOFB3?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "dce4d49f",
+    "decision": "reject",
+    "reason": "Chamber visit PR, no concrete event or experience",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Bahrain Chamber visits farmers’ market - News of Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWXhaaGt3c09aOG9aZmRIRFlXSVFlb1J4dFI1ZGgxMDFBWWpERlVGTXdQemhMdklkNDRQRk5LYWRjMEZwUWVncElScnRqemFuTDJ5V1JKTW5fMUJvbERpVXhnelM0ZjU0QlhIN1ZxaTFuSUxrV1Z2eE5mNllzTXduUDRGbDc?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "39617bdf",
+    "decision": "reject",
+    "reason": "Outside Bahrain and GCC scope (New York)",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "A Japanese cocktail bar and a $400 Wagyu omakase are opening at the same Tribeca address - Time Out Worldwide",
+        "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOanB0dkNQOUljQ1Bia2NGQzlhZm9WYjVVczVUSGs0eUgtbk5JTWZKZXdmSHNoam04NlZpZXhVOXBTbVdOSmVhMF9kcUUwel94VGMtQUt0ZW1ZQVdxcUZNS01OcTdmRzZwX3p2MlZfQmlZa25fWGg2Yklxa3FyODRhQmRnTVRCbEpiQVkwR3NKbnR5a1FLdHpKVWxyeTVIdWVxTWt6QVVsVEJjUkpMY0ZfU3VGclJyaTRTb09iYXNXajJNUV9NTU9Vc2hvSQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "7bb86b8e",
+    "decision": "reject",
+    "reason": "Tourism award news not specific to Bahrain or GCC",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Rio and Arab countries shine at tourism’s Oscars - Agência de Notícias Brasil-Árabe - ANBA",
+        "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBudWc3eE1FQUJ4VnZDekZmenpsSXl0WjFhR2hTenZOWktrRDJaNVUyWlhJekNNaG1RVTVZSHNOSE9CeVVQZHBpUHVjSWRFSnhITU1QYy1zQ0xKblpHSk9EVDdlRnFlaHR3dThOYzBYTEtSd2RZdVhIV3FxTQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "73a8ad5b",
+    "decision": "approve",
+    "reason": "Positive local art society anniversary and annual exhibition",
+    "category": "art",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "جمعية البحرين للفنون التشكيلية تحتفي بمرور 43 عاماً على تأسيسها",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nMHZ0ZTlPZzRsSk9rM3NRUlJFTngtU3VDU0RQZndhczNnNzl0M1daUjdlUkJGRVV5MGYtMXpOWUVIOXlGU1ZPVDVXTXd4SmlyNWF4Qm9wblktSXlsVWs2Ty1hcw?oc=5"
+      },
+      {
+        "fact": "معرضها السنوي يستعرض ثراء التجارب الفنية في مركز الفنون",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nMHZ0ZTlPZzRsSk9rM3NRUlJFTngtU3VDU0RQZndhczNnNzl0M1daUjdlUkJGRVV5MGYtMXpOWUVIOXlGU1ZPVDVXTXd4SmlyNWF4Qm9wblktSXlsVWs2Ty1hcw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "مركز الفنون",
+    "angle": "43 سنة من الفن التشكيلي في البحرين.. وين تشوفه؟ التفاصيل بالبايو"
+  },
+  {
+    "id": "1b649d82",
+    "decision": "approve",
+    "reason": "Positive Bahraini global achievement recognized by Guinness",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 2,
+    "facts": [
+      {
+        "fact": "البحرين سجلت إنجازا عالميا معترفا به في غينيس",
+        "source_url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQdlJ5ZktLdThWX0lPaGZGZDRqSDJxaDNkOVdLRDBUV3NudGNvRy00d01oY3Z3Y0RpT2JKV2RWYnhLMnViR3Fibk00Q2ZRb3VnMTBQeXR1N0x4OWVCYW14c1JCa280MFVITjZKZE5qM19OMHBtTUhLUFhUYzJ4R0ZBY005WEpWbTh1Z0kwVkRtQnJLazdZUXZsazZEN18xTzNjRzhTcHBZZ1FXZzZEMExtbDlVOEswMDVoQnA0VjA4bTBpbTNTdV9waVRIR3hPT0xEeDRIbjF0MUgxM3B1dTdMaG55ZUp5R2t0bHdQNGU2cDlqRHZiQi1LOFVVVkxjWi1SMWFmSmxMdjZNbUVfNTkzT1J2b0NjbG1NUG5Od3hlalNjVGR3eEphVnhpQ1UteFFVd2tNUlFaYW84b0NGUkV3anJ4bERIOWZlYkZjZA?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "البحرين تدخل سجل غينيس العالمي.. فخر لنا كلنا! التفاصيل بالبايو"
+  },
+  {
+    "id": "c12fb61d",
+    "decision": "reject",
+    "reason": "Restaurant news from Lake Havasu, outside scope",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Throwback: Opening Havasu’s Frigate restaurant was no easy voyage - Havasu News",
+        "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbHpHOWJNcldxeFV3OUxIN3BnbVRGZzY1TDRodE5KUmlOY2FkVlJzZkhBV21meVpkVU1yb2lKeXFWV2JmQUMwSlRvMFJKZUFSVkc4SHR6Q3V3QjlWWW00NjlFa2xENHRweXhRLWh3Sy1qelFiSXh2OGJxSUJqNS0zVUZ2V1AzdHoxZHd0SXh5ckc1M1hoZ0N6amE1aUV2TlZVNWl1Qm9JSU9tb1I2eWVMeWxTWWxVaU04dGxqbVVLYWM5ZC01WXQ4NWdRU01sYTJySGRXRkMyc0VGdk5WVlpuRXBZTGZTZw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "0dc6331b",
+    "decision": "approve",
+    "reason": "Positive Abu Dhabi cultural season launch",
+    "category": "art",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "DCT Abu Dhabi launches the Sardiyat cultural season",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQTlFKSHdNOHQ0cUdMMmxZOFYxeERKZkJBYVkyd0ZUWVl1cHlMbGNMOXVucS02WEpTOHRrZTJpVDBBUWNfcDkwQVkxOTVNQWdvcWNN?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "موسم ثقافي جديد في أبوظبي اسمه سرديات.. شنو اللي ينتظرنا؟"
+  },
+  {
+    "id": "50c2d9ad",
+    "decision": "reject",
+    "reason": "Malaysia news, outside GCC scope",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "F1 return to Sepang among Malaysia’s proudest moments in 2026 - Newswav",
+        "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUmNtYU9zUkM0SXZNa0xMbE9xOTlzMDhYRnFiMFJjakVmWmY0OGNUUUNubXRQR01US05hUFB2ZFp4WUEyWDJ3VUpTOGxvUjVzdFk3MmRKRTEwUVprbVo1ZmVITDBTdWc0eHhVQ0htdnZ6ZU5zdjc4OEhKT2U5ajVKNUlxZzlINGdrTmw5Ul90UU1tVmJzOENiSGdXMF9DNndjRFBsZw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "7d01774b",
+    "decision": "reject",
+    "reason": "Vague corporate contract PR, no event or experience",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Middle East Business: Sanzen awards $381m contract for its landmark Sharjah community - Gulf Daily News (Bahrain)",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KWThNWDBGMG5KZDk4aXdFQUFsOFI4Zng5UUVHR3UtdnlraDJST1RPUEctVEhINzFsNVZHcGFZakFlQkxRdk1Ib0dKQWYzeldMVndB?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "313abe56",
+    "decision": "approve",
+    "reason": "Positive heritage tourism visit to Muharraq Nights",
+    "category": "heritage",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "NBB delegation recently visited Muharraq Nights along the historic Pearling Path",
+        "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX1lxNnh0ZHhxRlVyZC1RQktYMEU5Q2Nic3JzWXRfOVNZR2psMDhPXzJDbEFuNnFDN2pwYnlpUU50TGJBbXNpVUdCNGcxUjRDQksxeGRqZDdPTmt3Sk01NThzeVZ0MndlTVVzOHY3ZzRxLVpublVnMFRMdHZybHFnZQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "Pearling Path",
+    "angle": "ليالي المحرق على طريق اللؤلؤ التاريخي.. وين تحب تتمشى؟ التفاصيل بالبايو"
+  },
+  {
+    "id": "d4840ca8",
+    "decision": "reject",
+    "reason": "Golf result with no GCC event or venue",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "English duo Fitzpatrick, Woad win PGA-LPGA pairs event - Kuwait Times",
+        "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOalUtaDJLMDRXZ2htdklHaU13c1dmN2Q3WW84MUpEODNFSl83X0QzbnJaVXF3VFBVSml4VVpmZnA3eTRRMGlLMzRmc3N4ZVhDM3lNWnR5RlJOTXNkWDNZb0hvT0l5SkljejNJcmhGWURHcWdSQlZpRFktY003VmQ3OGM2b2kzVzd2Z1JMSENPNUZnLTl4Wkw5QW1EcWk1YkVEM2xFSVpqVGI4MWpfWlFxeElB0gG2AUFVX3lxTFB0NmV1SEo1aTRfYVZhRFZyTG9GdUxqSGRyRGRWU1VGc0o5bDJJNG9HQ1VfQ3F2aUpsRzh2MHJ4cWE2Ni10YU5aZ0c5c0dJQXViaDFYSWhTSFk1SDZQQmJERHVGRTRWRVBfcVdTUFY2Tmkya0gyTTdvLTlYMnBOS3BvclBXcnZLRnRnakhHSGgtODZnOVhTOHZ2SnFUVUJqSWJzRkhJY1M1T19Ybk55QkZWWVFWSEh3?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "13783cd4",
+    "decision": "approve",
+    "reason": "Positive Riyadh Season art night announcement",
+    "category": "art",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "«The Arab Icon» is the first artistic night of Riyadh Season in 2027",
+        "source_url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxORFFLM3FNZFBaT0dFM0Y1Z20tclRodDBtQWtNUjhsc2pOYWVCeFpJM2pGZW9OVGI2QUwtVHlaT2QwZkZjdnowal8zaDJvQzVvcVo3MDdwMWg5U0JxY0plWmJPNFlZT1gyLUJFalhscGNjSzZpYkJHWFRGTndtRWhuZ1VKTnhvWGNnMWEwWGlRUVltT3dMeEFCTDM1LXRkQ1M1NHl1VlNkN041TUJReXNLYmk3VUtzRFBqODJLbVZkNzhsdGIzNGU0eDk5QXVLem4ydk9NTW9VSlZKYUZJelFnczdqSTJUbFE4clVXVE1XVVpWVFBpWDlNZThmR2NBUERxZXZOTzZRd3lyQmdIU3J0NTFXQjA1V2VyS3o3NnFsRnpmRWJYZlNJNFJ4Yks0VkxhLTRHcTRMazZUUHM3czRPMjRQbEZaVkNJalkzTDNEOW1taW1kX3hjU1VLajRiaWU5?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "موسم الرياض يفتتح ليالي 2027 الفنية بـ«The Arab Icon».. التفاصيل بالبايو"
+  },
+  {
+    "id": "0656473d",
+    "decision": "approve",
+    "reason": "Festive street decorations for a UAE heritage festival",
+    "category": "event",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Street decorations are being installed along the routes of مهرجان ليوا in Al Dhafra.",
+        "source_url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNNVVnWGNqQno3M1ZGM1ZXZ0dPbzFMbFJfX0h6NEU0VzJqRzNIWjlocDNsLVhJX0Frd1lOc3M1blNKNXl0RTE2WEJiQTF4dzJEZzJkbU9Ga2wtci1Sa1JkS3doNnFvMzd5Z1VzaFFHY1oyTzZNcVk4cEljQVg2TEJ2YVBPaEFvek43R2Z5a01scXBJcmt1WG15aW5haGVzNHJEb2pOOW1fVGpzMHZ5U3BKbFROX0lXUzVvbEM2NGNWRUdVckdiYUlyRWZUVXdUYlpLXzBvUURoMU9HRG9SOVZnVXV1NmVMYWJsUno3S1RRS0ZSUzJIeThmd3dpc2I1RlowTTRHQmZyTkkwcHl3UGJYLU9Ed25HQklqa2Q4QWgxdGpFS3M5MmlpNlpLVHRrUnYzRm5xeFFlclFOV1ZzRnJhTFI1WnR4enJxbHJiU3hFVkhUUTV1TjlMbVJMU0JYc1VBeXRyamNzVXNELXNuby13bVNHUE1JZ3d2bVM4RDRNbGNSSktfQk11OVBzUE40Sy1LVi02WGNB?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "الظفرة تتزين لاستقبال مهرجان ليوا، ويش تنتظر عشان تزوره؟"
+  },
+  {
+    "id": "a7b837bd",
+    "decision": "approve",
+    "reason": "Kuwaiti tech competition with honored winners",
+    "category": "tech",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Gulf Bank honored the winners of its 5th Datathon.",
+        "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUTNsWGZsRFp0bE01RjFybkRieVEyY254NlBxdldzQUV5ZmdKOFhxNS0yTVd2RFFsTFdnQldzQkcwOF9nTDI1Rkh2c3NWSjBQWXZ0SFhpdjdQSVV2bnMyc242aUx5cHpVcVhEQjRFMnYtVzB1MXF5N1lKd18wd1h3cHYyYVBUdGJ1eUt3RHJlQm95cklnenBv0gGbAUFVX3lxTE1Ca0tiVmNvYlZsaF83dmEyRElldnRISVo0NWFTSVZWNUM2VnF6NGpRNDBzOEFLZnd3ZjdWeEtwa0dZU3gxUTI2cm5SQ2lIUm9iWVgzWWJVdURndGkzZFduT3ZjeFFZdlJNZWVyTXVGV1JDODRJMGUydG45dDFEUWtlYlV6cEVtXzB2Sk9OR0I3dDl3VkhBcnBfN2s4?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "الداتاثون الخامس في الكويت: شباب يحلّون التحديات بالبيانات"
+  },
+  {
+    "id": "9ad6acda",
+    "decision": "reject",
+    "reason": "Corporate payment product PR, no place or event",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Oman Air launches ‘Travel Now, Pay Later’ service with TasHeel - TradeArabia",
+        "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ0tFMGJaUV9iaEw3dmd6QUFWRTBmNkt0VUVzYllOY2Z0T2tTSzRxb2VGVWFZNGxSMHpna1NtV0pIbGRWZThFenBsUmp0QnlLVFlndkYwdkdPYlJuQ1FqNGtObzZVV2pUenFWYVpjQ2dRLXhnOUtwYWVaV2g1eERTRnFxaXdOSXFSdFB4aS16VXhsb1psT2pPbXhPWFpIdlV5eUNnRlZDVWRDM09OWUI0bDlsc2syQzFT?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "40d98bed",
+    "decision": "approve",
+    "reason": "Positive impact report on Riyadh Season results",
+    "category": "event",
+    "region": "gcc",
+    "risk": 2,
+    "facts": [
+      {
+        "fact": "Riyadh Season reports a social return of $1.55 for every $0.50 invested.",
+        "source_url": "https://news.google.com/rss/articles/CBMi3ARBVV95cUxNYlNwcEQ2alNjU0FWeDFxWUd0dzdKbWhJXzZTYkFmUlJDUEpKY0xuYTk4VVNjcVpPa2pRTElKbWRja2k1OHZORGNRMnNqSWhIMS0tbWxNREdqV05DTmJWSjlLamNyd0R4VmpRSkFKZk1IUFh0NU1rY1NUY0JUNHQ1UjBOekhVY0J6Vzd2c29TMjZYckhiM3BHZVlNdXp2ZHA4djlueUxUVERpekRicEliYkFIQWdGeTl2WnFsQ0ZjXy1sVEVMMlljZTVyb21ZVEEyYUVSaDRLWnFJNWp0RHNZRzdMclF6Z0R0OE16cjNEQTZjVGRSYXdQVktWSXFUenYwZWpjZ0dfdmxHZUZ0Wk54cTU4YnA1SjJxbWZ3dGs2NjZnWGFjRk51b3VtV0g4VmxfQzVRanN0SU5tcEM5UFlQZDh4VnNmUWNoSlVQOTZvUkFtMlN4VTh3RjdnTDNWU3AxTnBvTVNMMTgxb0R1RzJIUTFERmNQNUU3TVdkTHVlSlNULVAzSHRvYnRfeVRMUkhBNk9DeUZNcmJ6bkNSMWg4RDQ4UGtmQnBVenRaUzBaWDZIWjQ5NGQ2MER3MzhHMUR5MXE0M1dINnJ5OF9PM1dtSTFZRW1qR2lUSHFJUWNtTmVTVEVMVlhHV1JzRDNORUlkVmFVbE5IVWpMUzNVT3B3NEhJUEw2T1RaaDJGUU1WNHh4MGRoNjlBMFAzQU9INEJ3ZFduNUVhSFFNTEJQOTBrdVpJc2ZSZWZfNGY4cHJFeWFXYzQwUVc4YUN0bHRiRHVJeVROTW5aOHQtdnkt?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "موسم الرياض مو بس فعاليات، له أثر اجتماعي واضح"
+  },
+  {
+    "id": "454ff4da",
+    "decision": "reject",
+    "reason": "Government labour policy, not a positive event",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Kuwait tightens worker protections with digital wage checks - ARYnews.tv",
+        "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT0txRU5rYTVVbTVxcy1VSjNURjJaRU1fblBYbXhPQ2FGOU5BdmpnSmFQY0kxbGszeTZOM2JqVnd0clBPNEp3ZEducHRVejctQkI4TE1QdDdGcmlXbFZlaUZQVmdCQ3JhekJOS1FCMG41aUNCVmQ2MTlyQ3k1S1JTc1c2cw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "bc65bd7e",
+    "decision": "approve",
+    "reason": "Dubai car shopping festival with six events on 19 December",
+    "category": "event",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "«دبي للتسوق للسيارات» takes place on 19 December with six main events.",
+        "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UcENVR19xU0poWm1JWnBLYnhXUkFzWUIteFBwcUhQMGUzNE5xb3A2cDQ2aldOdDNVZG0zYzBweXl0MjlIS0hKMlMxaTdrMlk?oc=5"
+      },
+      {
+        "fact": "The festival offers a variety of experiences alongside its main events.",
+        "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UcENVR19xU0poWm1JWnBLYnhXUkFzWUIteFBwcUhQMGUzNE5xb3A2cDQ2aldOdDNVZG0zYzBweXl0MjlIS0hKMlMxaTdrMlk?oc=5"
+      }
+    ],
+    "event_date": "2026-12-19",
+    "venue": null,
+    "angle": "يوم 19 ديسمبر موعد للسيارات والتسوق في دبي، ويش تبي تشوف؟"
+  },
+  {
+    "id": "743f9781",
+    "decision": "reject",
+    "reason": "Outside GCC scope, US theme park news",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Pirates of the Caribbean Permit Filed Ahead of 2027 Closure - BlogMickey.com",
+        "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ3M4MmJOOGlZc2tLaUxSLUR4dXFmS3QzekxibUtlMnlpQTU0T1RSZXVDUHVMRVFEU0xueEFXem1qYy0tNnF4bFZVd0h5aEVOT0lkUHlQQjc0Yk9raWlTSzhlSEFyWDVXWDRuU0x1aURzcmRwbEJnU1pnSG5BZ1RoRHlMNU9QemtUWlcxb2MyYlp4MDVORVE?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "e0daebb8",
+    "decision": "reject",
+    "reason": "Duplicate of Dubai car shopping festival item",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "«مهرجان دبي للتسوق للسيارات» يعود مع 6 فعاليات - صحيفة الخليج",
+        "source_url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxQeU41SDBvRF9ieUM1WjhkM192YVV6RFZGM3E4YXlkMEtsZXVQU0x0UjN4Sk52amxfSmc2dXdGLWltbWM4ZjlwVFdMVTRVLWxvMTg2ZElhcFpBQlVyQ2g2QnplMjh2SlFVMW1abHU4YXloOUNwVDRjaG9PWmpzVnh6WUVEcjI3eEltQklNNU9xekJWOEIxNlRDS0pCYzItT0liSEZKSHZiUXhDZ1lid2czanhvSzNLZlo1c2E5dUF2Y2hNeXFTcE5uQk8wa0VQSGdsWkdwRzl2U3hJRVRNLWQxMzFocTQxS2ZBWTJZOTI4VmVoNm5JanpaRzZTSU1YUnhCVm1lLVZEal9xMHMxVTJlcm8wS1RvaDRqczI1VVBBc0RxNTd1ckpBMkRqZEhGcWZrTzEwSVU4aGluREV2NnZyMDljUVp6aTJSYkpzR3g4SXk2Y0hKN05xWDBpZWxKaWM2WXdzUU1YNlRCcXQ0TkUzUGFoMXRoMktHR3ZvekNfS1ZfX2I2QmIzc3hlSUhjMG5ibzdjN2hnRmFfREt1aTJzSlBBLUJTd3VDTFdwMzBOZnNwbDgyOFBPMGhYOEhNbVhtblh2ZjczN0F2UUZvcXY5aDZ4a2N6QlZYbkE?oc=5"
+      }
+    ]
+  }
+]
