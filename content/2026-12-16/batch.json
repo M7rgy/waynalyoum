@@ -1,0 +1,420 @@
+{
+  "date": "2026-12-16",
+  "posts": [
+    {
+      "post_id": "D49-01",
+      "format": "story",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "10:00",
+      "topic_key": "max-amini-standup-bahrain-dec-2026",
+      "title_internal": "Max Amini stand-up in Bahrain this weekend",
+      "hook": "وين نروح الويكند؟ ضحك مضمون 🎭",
+      "frames": [
+        {
+          "n": 1,
+          "text": "وين نروح الويكند؟\nضحك مضمون 🎭",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "empty stand-up comedy stage with a single microphone on a stand and a wooden stool, warm spotlight beam, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sunset coral tones, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "Max Amini يجيب عرض الستاند أب للبحرين هالويكند",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "close-up of a vintage microphone in a warm spotlight with soft out-of-focus audience silhouettes from behind, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, pearl white and sunset coral, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "مين تاخذ معك للعرض؟\nالتفاصيل بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: بروح / ما أقدر",
+          "visual_prompt": "crowd of silhouettes seen from behind laughing in a softly lit theatre hall, out of focus, Bahrain, night, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sand gold, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "وين نروح الويكند؟ 🎭\nMax Amini يجيب عرض الستاند أب للبحرين هالويكند.\nالتفاصيل في الرابط بالبايو.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#فعاليات_البحرين",
+        "#ويكند",
+        "#Bahrain"
+      ],
+      "audio_suggestion": "light upbeat playful groove, no vocals",
+      "visual_prompts": [
+        "empty stand-up comedy stage with a single microphone on a stand and a wooden stool, warm spotlight beam, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sunset coral tones, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "comedy stage microphone spotlight",
+        "audience silhouettes theatre laughing",
+        "stand up comedy stage empty"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ0JBcmg1LTVWa28xRjVoYWJzbXR6Y1BCaVRSZ0RiMkdKNFRKYzEtVElzVDhvZzRIN1QyVWNlTHo1ZXR0LWVfT3dRVzBraGF3UWU5S3Y2Sm45Vm1MRlU5X1NEZUdpTFlPZU5wbXh0T0tkODNXY0p2Y3dFeXFUQkRnWXROREptd0ZpY3NJUUVUcnBjYk1fV0Y2M05IVk9LRmQ0?oc=5"
+      ]
+    },
+    {
+      "post_id": "D49-03",
+      "format": "carousel",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "14:00",
+      "topic_key": "lyvy-startup-bahrain-pitch-win",
+      "title_internal": "LYVY wins Startup Bahrain Pitch",
+      "hook": "من خطف لقب Startup Bahrain Pitch؟",
+      "slides": [
+        {
+          "n": 1,
+          "headline": "من خطف لقب Startup Bahrain Pitch؟ 🏆",
+          "body": "تلميح: اسمه 4 حروف. اسحب وتعرف 👈",
+          "visual_prompt": "laptop and notebook on a modern desk by a window overlooking the Manama skyline, hands resting on the keyboard, golden hour, Bahrain, cinematic, photorealistic, 35mm, warm golden light, pearl white, deep sea blue and sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "LYVY",
+          "body": "فازت بـ Startup Bahrain Pitch.",
+          "visual_prompt": "golden trophy on a clean white table with soft bokeh of the Bahrain skyline behind, sunset, cinematic, photorealistic, 35mm, warm golden light, pearl white and sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "فوز يرفع راية ريادة الأعمال",
+          "body": "خبر يفرّح كل من يتابع الشركات الناشئة في البحرين.",
+          "visual_prompt": "silhouette from behind of a person looking at the Manama skyline at sunset from a rooftop terrace, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "الفكرة الكبيرة تبدأ بخطوة",
+          "body": "ومن يجرّب ويعرض فكرته يقرّب من حلمه.",
+          "visual_prompt": "hands sketching ideas on paper next to a coffee cup, warm light from a window, Bahrain, morning, cinematic, photorealistic, 35mm, warm golden light, pearl white and palm green, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "القصة كاملة؟",
+          "body": "التفاصيل في الرابط بالبايو.",
+          "visual_prompt": "modern co-working space with empty desks and large windows, soft warm light, Bahrain, late afternoon, cinematic, photorealistic, 35mm, warm golden light, pearl white and deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "شلون ترى مستقبل الشركات الناشئة؟",
+          "body": "احفظ البوست وشاركه مع ربعك رائد الأعمال، وتابعنا لأخبار أكثر.",
+          "visual_prompt": "sunset over the Bahrain coastline with the modern skyline and turquoise water, cinematic, photorealistic, 35mm, warm golden light, sunset coral, deep sea blue and sand gold, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "caption_instagram": "من خطف لقب Startup Bahrain Pitch؟ 🏆\nLYVY فازت بـ Startup Bahrain Pitch.\nفوز يفرّح كل من يتابع ريادة الأعمال في البحرين.\nالقصة كاملة والتفاصيل في الرابط بالبايو.\nاحفظ وشارك ربعك رائد الأعمال 💡",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#ريادة_اعمال",
+        "#إيجابية_البحرين",
+        "#Bahrain"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "laptop and notebook on a modern desk by a window overlooking the Manama skyline, hands resting on the keyboard, golden hour, Bahrain, cinematic, photorealistic, 35mm, warm golden light, pearl white, deep sea blue and sand gold, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "startup pitch stage",
+        "co-working space modern",
+        "Manama skyline sunset"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PeS1MdGtBNmlTTVhUYnNCTk1PdHBfb19LLUs3Q2ttVWd4VmJNTy0tOF9OTno3aS1oaVZZY3NlU0tERVBrYTNab0lVOFhmYWJldnlGNVd2eTItalg0ZDFOMVVWMzFlN0Z0WTBxazlZczZIMGEzZXkzZVMyekZhQQ?oc=5"
+      ]
+    },
+    {
+      "post_id": "D49-04",
+      "format": "carousel",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "16:00",
+      "topic_key": "six-kings-slam-riyadh-27-30-dec-2026",
+      "title_internal": "Six Kings Slam tennis in Riyadh Season",
+      "hook": "تنس عالمي في الرياض – السعودية 🎾",
+      "slides": [
+        {
+          "n": 1,
+          "headline": "تنس عالمي في الرياض – السعودية 🎾",
+          "body": "«6 كينغز سلام» جاية. تعرف متى؟ اسحب 👈",
+          "visual_prompt": "tennis court at golden hour with a racket and ball resting on the hard court, Riyadh, Saudi Arabia, cinematic, photorealistic, 35mm, warm golden light, deep sea blue court, sand gold and sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "27–30 ديسمبر",
+          "body": "موعد بطولة «6 كينغز سلام» للتنس.",
+          "visual_prompt": "tennis ball mid-air above the baseline in warm light, Riyadh, Saudi Arabia, golden hour, cinematic, photorealistic, 35mm, warm golden light, pearl white and sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "ضمن موسم الرياض",
+          "body": "البطولة تقام ضمن فعاليات موسم الرياض.",
+          "visual_prompt": "Riyadh skyline at dusk with glowing lights and warm sky, Saudi Arabia, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "المكان: «بذا فينيو»",
+          "body": "سجّل الموقع في جدولك قبل ما يفوتك.",
+          "visual_prompt": "empty modern tennis arena with rows of seats and a centre court under soft stadium lights, Saudi Arabia, evening, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "سينر يدافع عن لقبه",
+          "body": "حامل اللقب سينر مستعد للدفاع عن لقبه.",
+          "visual_prompt": "tennis racket leaning against a net post with warm light across the court, Riyadh, Saudi Arabia, golden hour, cinematic, photorealistic, 35mm, warm golden light, pearl white and sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "التذاكر والتفاصيل؟",
+          "body": "كلها في الرابط بالبايو. احفظ وشارك ربعك محب التنس 🎾",
+          "visual_prompt": "tennis court seen from above at sunset with long shadows, Riyadh, Saudi Arabia, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sand gold and sunset coral, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "caption_instagram": "تنس عالمي في الرياض – السعودية 🎾\n«6 كينغز سلام» تقام في 27–30 ديسمبر ضمن موسم الرياض.\nالمكان: «بذا فينيو».\nحامل اللقب سينر مستعد للدفاع عن لقبه.\nالتذاكر والتفاصيل في الرابط بالبايو.\nاحفظ وشارك ربعك محب التنس!",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#السعودية",
+        "#الخليج",
+        "#وجهات_سياحية"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "tennis court at golden hour with a racket and ball resting on the hard court, Riyadh, Saudi Arabia, cinematic, photorealistic, 35mm, warm golden light, deep sea blue court, sand gold and sunset coral, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "tennis court sunset",
+        "Riyadh skyline dusk",
+        "tennis ball racket close up"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT29BN1k4Y0FyaUJ6ZmpDYnZXRTN3eUhvVGZ0czRFRms2TS01cXhlRUFLZ2k2SHA5RkNCLTVkVkhvSTZCYTBERXBZOEJDSDJaR2E1OXpReG5NeEwyNzkwbGM4R1dOdU50b1FOUWlQTlR4b1V0U3JIbHJvdWZrRzJOWjlNeUNINVV1MzVXQi1reWNxUQ?oc=5"
+      ]
+    },
+    {
+      "post_id": "D49-05",
+      "format": "story",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "18:00",
+      "topic_key": "al-noor-school-national-day-2026",
+      "title_internal": "Al Noor school National Day heritage celebration",
+      "hook": "العيد الوطني بروح التراث 🇧🇭",
+      "frames": [
+        {
+          "n": 1,
+          "text": "العيد الوطني بروح التراث 🇧🇭",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "school courtyard decorated with red and white festive ribbons and lanterns, heritage stone textures, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, pearl white, sunset coral and sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "«Al Noor International School» احتفلت بالعيد الوطني بأجواء وطنية تعكس التراث",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "children's hands holding small paper decorations in red and white with a traditional dhow model on a table, Bahrain, afternoon, cinematic, photorealistic, 35mm, warm golden light, pearl white and sunset coral, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "كيف احتفلت مدرستكم؟\nالتفاصيل بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Question box: شاركنا أجواء مدرستك بالعيد الوطني",
+          "visual_prompt": "row of small paper flags in red and white fluttering in warm light against heritage stone wall, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, pearl white, sunset coral and sand gold, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "مدارسنا تحتفل بعيدنا 🇧🇭\n«Al Noor International School» احتفلت بالعيد الوطني بأجواء وطنية تعكس التراث.\nكيف احتفلت مدرستكم؟ التفاصيل في الرابط بالبايو.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#تراث_البحرين",
+        "#إيجابية_البحرين",
+        "#VisitBahrain"
+      ],
+      "audio_suggestion": "warm patriotic acoustic instrumental, soft percussion",
+      "visual_prompts": [
+        "school courtyard decorated with red and white festive ribbons and lanterns, heritage stone textures, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, pearl white, sunset coral and sand gold, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "school celebration decorations red white",
+        "heritage stone wall Bahrain",
+        "paper flags fluttering golden hour"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1lZFJIMC1QYWczdFhSQzdQcjFIQWU3YjQ4UTB4ZG9EQVZIQktlNFZtMmlDRnVHbllxUWtyV3BQazhVWnZERU5RS0Q5X0oxaUxwbXNyMXZ4MGtncXV6S1NqdzZJNA?oc=5"
+      ]
+    },
+    {
+      "post_id": "D49-06",
+      "format": "reel",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "time_local": "20:30",
+      "topic_key": "national-day-horse-racing-cups-bahrain-2026",
+      "title_internal": "National Day racing cups and top horses",
+      "hook": "خيل وكؤوس بأجواء العيد الوطني 🐎",
+      "script": [
+        {
+          "t": "0-3s",
+          "on_screen": "خيل وكؤوس بأجواء العيد الوطني 🐎",
+          "vo": "خيل وكؤوس بأجواء العيد الوطني!",
+          "visual": "slow-motion horses galloping on a sand track at golden hour, dust glowing in the light, wide shot, no faces"
+        },
+        {
+          "t": "3-9s",
+          "on_screen": "كؤوس مرموقة\nاحتفالات العيد الوطني | البحرين",
+          "vo": "كؤوس مرموقة تتصدر سباقات احتفالات العيد الوطني في البحرين.",
+          "visual": "close-up of a golden cup on a table with soft bokeh of a racecourse behind, warm light"
+        },
+        {
+          "t": "9-15s",
+          "on_screen": "خيول من الطراز الأول",
+          "vo": "وخيول من الطراز الأول تدخل المنافسة.",
+          "visual": "horses' legs and hooves kicking up sand in slow motion, side tracking shot, no faces"
+        },
+        {
+          "t": "15-21s",
+          "on_screen": "أجواء تليق بالمناسبة\nسباق وفخر وطني",
+          "vo": "أجواء تليق بعيدنا، وسالفة تستاهل تتابعها.",
+          "visual": "crowd out of focus in the grandstand with red and white colours, golden hour glow"
+        },
+        {
+          "t": "21-27s",
+          "on_screen": "المواعيد والتذاكر؟\nالتفاصيل في الرابط بالبايو",
+          "vo": "المواعيد والتذاكر؟ التفاصيل في الرابط بالبايو.",
+          "visual": "silhouettes of horses and riders from behind walking toward the sunset on the track"
+        },
+        {
+          "t": "27-32s",
+          "on_screen": "احفظ وشارك ربعك محب الخيل 🐎",
+          "vo": "احفظ الفيديو وشاركه مع ربعك محب الخيل!",
+          "visual": "slow pan across a sunset-lit racetrack rail with warm coral sky"
+        }
+      ],
+      "caption_instagram": "خيل وكؤوس بأجواء العيد الوطني 🐎\nكؤوس مرموقة وخيول من الطراز الأول تتصدر سباقات احتفالات العيد الوطني في البحرين.\nأجواء تليق بالمناسبة.\nالمواعيد والتذاكر: التفاصيل في الرابط بالبايو.\nاحفظ وشارك ربعك محب الخيل!",
+      "caption_tiktok": "خيل وكؤوس بأجواء العيد الوطني في البحرين 🐎 المواعيد والتذاكر: التفاصيل في الرابط بالبايو.",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#فعاليات_البحرين",
+        "#تراث_البحرين",
+        "#VisitBahrain"
+      ],
+      "audio_suggestion": "upbeat khaleeji percussion remix with cinematic drums",
+      "visual_prompts": [
+        "horses galloping on a sand racetrack, dust glowing in the light, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, sunset coral and deep sea blue, no people faces, no text, no logos --ar 9:16",
+        "golden racing cup on a table with out-of-focus racecourse behind, Bahrain, sunset, cinematic, photorealistic, 35mm, warm golden light, sand gold and pearl white, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "horse racing slow motion sand",
+        "racehorses galloping sunset",
+        "golden trophy cup racecourse",
+        "grandstand crowd blurred golden hour"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYVd6ajRwTXlONFloNVljaF8zMUMwc2JyV0M0bjA1MW1SdlVseXpES05fakU3Y19kbXA5N3kxZlJ1eHU4TS1rNXAxY0doeTg5aERpTE93ZnVPaUJ2ZVVGX01EUkJvWUdQcXlnV2R4Q293ZS1wSTZVemtYQXl0TlBtaWZ6dG9Fb3ZZT1kydW9xbzFZYVhnamFBQ3VhT3Jsb2hVQVFoSXN4RzcyS3dvUGV0MGtOdnA1TmR1Tk5UMUY4WFdvc3BvcUNEZmc5ODUtMjg1eFRz?oc=5"
+      ]
+    },
+    {
+      "post_id": "D49-07",
+      "format": "story",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "21:30",
+      "topic_key": "qatar-national-day-gulf-celebrates",
+      "title_internal": "Gulf residents join Qatar National Day",
+      "hook": "الخليج كله يحتفل مع قطر 🇶🇦",
+      "frames": [
+        {
+          "n": 1,
+          "text": "الخليج كله يحتفل مع قطر 🇶🇦",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "Qatar waterfront at dusk with festive lights glowing over the water and traditional dhow boats, golden hour, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, pearl white and sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "مقيمو الخليج يشاركون في احتفالات اليوم الوطني لقطر",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "crowd out of focus along a festive Qatar corniche with warm string lights, evening, cinematic, photorealistic, 35mm, warm golden light, sunset coral and sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "فرحة وحدة وربع من كل مكان 🤝\nشلون تشاركهم فرحتهم؟ التفاصيل بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Emoji slider or question box: ارسل تهنئتك لقطر",
+          "visual_prompt": "hands raised holding small festive lights against a warm twilight sky over Qatar, silhouettes from behind, cinematic, photorealistic, 35mm, warm golden light, sunset coral and deep sea blue, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "الخليج كله يحتفل مع قطر 🇶🇦\nمقيمو الخليج يشاركون في احتفالات اليوم الوطني لقطر.\nشلون تشاركهم فرحتهم؟ التفاصيل في الرابط بالبايو.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#قطر",
+        "#الخليج",
+        "#وجهات_سياحية"
+      ],
+      "audio_suggestion": "warm festive khaleeji percussion, light and uplifting",
+      "visual_prompts": [
+        "Qatar waterfront at dusk with festive lights glowing over the water and traditional dhow boats, golden hour, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, pearl white and sand gold, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "Qatar corniche festive lights evening",
+        "dhow boats dusk Gulf",
+        "Gulf celebration lights crowd blurred"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMi_wJBVV95cUxOYlEyNERodG80NXdNcVpMQjB4czFEc0Y0MUNSNElmUjZCaGtpdWdqQlEwZ0V2cUowRFFrdk5tbUo1XzlYRlY0WVpJWENRTG5LZlB1R0xOeWotUXYtZjE1eHNzUENBN2F1M1Z2V2Jtcnl0a1BvSEFJMUFuTEYwX0lPQm52Qi1jSDBZZmRTUTdPUkFzTV93RW02S0RpMUhMZFZCN0dnMjNHa1llNmcwN2ZxaGV0S3JDdTczRGtCRl9qWm93R0FuMWpXRmY4OXJaNExCWVFQM1VYei1oTzlleE5yMXoyQnEyU2ZTU29ULUZ1SnA5V0kwYjVPcl9UUVpac2FDSDhDaDZjbWw5QXJTY3U0bENtNE5ta3Q1MU8tWU9OUW9BUkl6MkxIdHE4dWFzUGhMenpPcllLU1l5TjFiZXUtaDVLSm81ZVhyQldJQnhMTzFQUUJ1ZXA4T3NFbGlzWmMyZnBrTEpvVnAzNnotSnhLVzVlclgzSkE4X09ZRThfa9IBhANBVV95cUxQem5Lbm5DUk9Xa0FHeDN4cjV6SXFOaldmQjdNUE9rRXhsZzF6MWFITkRMSkFEMG1JR2pGM0poNEZOX3RjY1ZPdEp4ZzNhblVqeGpkY3FkRENDYTFYeWZCME42S1VDc3pwcTg4RzlBS1l6aVVLU0k3NTNxdXpWY3RRZ1d2T2pPdC1rZG90ckF5QWJXVEtpUkdTOExaR3Y3b0dBS183ajdrSk41RHcyQnB1NVEyTF94TzFvb1dmUkxsQ1dLSHhMRUZrOWhybzM2UGtveHVlVTZOUDdIcjlFVXdjdTdkZUhEM0ktUGdyanB6VWRKUjR6b2xHQUhWOXhBTEtLZmRZNktQdEx3ZTVIMVBHZ2U0Z1Y1SU56N1dOOXZBeU9IbDNfRkgwSXh6YmFIX1VBcjVsY25XTXBSTEltMjdMS1lUbHc3cUZlc3dJRGZqa2lfYjlpd2ExOFNZdExuSDNldDBUSnV1bnhKbGVQbHEyQ0RxNkdwODVRUFhLdHJfbnFWMlRt?oc=5"
+      ]
+    }
+  ],
+  "day_theme": "weekend guide (Thu–Sat events) (applies to the Bahrain posts)",
+  "held_topics": [
+    {
+      "topic": "Zayed National Museum named most beautiful",
+      "reason": "unverified names: ['متحف زايد الوطني']"
+    }
+  ]
+}
