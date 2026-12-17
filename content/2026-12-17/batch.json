@@ -1,0 +1,452 @@
+{
+  "date": "2026-12-17",
+  "posts": [
+    {
+      "post_id": "D50-01",
+      "format": "story",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "10:00",
+      "topic_key": "national-day-celebration-activities-dec-2026",
+      "title_internal": "National Day activities and cup",
+      "hook": "احتفالات العيد الوطني بالبحرين 🇧🇭",
+      "frames": [
+        {
+          "n": 1,
+          "text": "احتفالات العيد الوطني بالبحرين 🇧🇭\nفعاليات ومنافسات للكل",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "Bahrain skyline with red and white festive lights glowing at dusk, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sunset coral, pearl white, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "ومن ضمنها «كأس العيد الوطني» 🏆\nوين تبي تكون؟ التفاصيل بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: فعاليات | منافسات",
+          "visual_prompt": "Golden trophy on a sand-gold podium with softly blurred festive crowd behind, Bahrain, late afternoon, cinematic, photorealistic, 35mm, warm golden light, sand gold, pearl white, sunset coral, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "احتفالات العيد الوطني بالبحرين فيها فعاليات ومنافسات، ومنها «كأس العيد الوطني» 🏆\nوين تبي تكون؟\nالتفاصيل في الرابط بالبايو.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#فعاليات_البحرين",
+        "#إيجابية_البحرين"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "Bahrain skyline with red and white festive lights glowing at dusk, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sunset coral, pearl white, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "Bahrain national day lights",
+        "Manama skyline dusk",
+        "festive lights night city"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwM3I2T1FKN284bEpLa2tWUFJGakJlTGJmY1VUVXZIbWdpU19uV0hXUWJ0V1ZJcVVDNDJnTlVoZmdiRWg1SW8wMjhBTUd6YzlDV3cwRk9yWkZYVFJ6NnJZcWxVQlQ?oc=5"
+      ]
+    },
+    {
+      "post_id": "D50-02",
+      "format": "story",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "12:00",
+      "topic_key": "riyadh-season-amira-al-gharam-play",
+      "title_internal": "Riyadh Season play trending",
+      "hook": "السعودية: مسرحية تتصدر الترند 🎭",
+      "frames": [
+        {
+          "n": 1,
+          "text": "السعودية – الرياض 🎭\nمسرحية «أميرة الغرام» تتصدر الترند",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "Grand theatre stage with velvet curtains and warm spotlights, empty seats in soft focus, Riyadh Saudi Arabia, evening, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sunset coral, sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "في «موسم الرياض» الكل يتكلم عنها\nحضرتها؟ التفاصيل بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: حضرتها | ناوي أحضر",
+          "visual_prompt": "Silhouette of audience from behind facing a glowing theatre stage, Riyadh Saudi Arabia, night, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sand gold, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "مسرحية «أميرة الغرام» تتصدر الترند في «موسم الرياض» 🎭\nحضرتها؟ التفاصيل في الرابط بالبايو.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#السعودية",
+        "#الخليج"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "Grand theatre stage with velvet curtains and warm spotlights, empty seats in soft focus, Riyadh Saudi Arabia, evening, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sunset coral, sand gold, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "theatre stage curtain spotlight",
+        "Riyadh skyline night",
+        "audience silhouette theatre"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44d2ExZl84ak94d1k3d19LV19HWV9fQ0hTOWR1Qk5BcFAzbHlwQ29HQnZZSzRtSERaendOcnd2d1BVbUlkRmdQcjYzcXJhQTR4cFQtRjZB?oc=5"
+      ]
+    },
+    {
+      "post_id": "D50-03",
+      "format": "carousel",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "14:00",
+      "topic_key": "rehc-horse-racing-17-dec-2026",
+      "title_internal": "Weekend guide: REHC horse racing",
+      "hook": "وين نروح الويكند؟ سباقات الخيل",
+      "slides": [
+        {
+          "n": 1,
+          "headline": "وين نروح الويكند؟ سباقات الخيل 🐎",
+          "body": "سباق بمستوى عالي ينتظرك.. اسحب وشوف التفاصيل",
+          "visual_prompt": "Racehorses galloping on a sandy track seen from behind, dust rising, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, sunset coral, deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "يبدأ 17 ديسمبر",
+          "body": "سباق الخيل بمستوى عالي يبدأ في 17 ديسمبر.",
+          "visual_prompt": "Starting gates of a horse racing track at sunrise, empty, Bahrain, early morning, cinematic, photorealistic, 35mm, warm golden light, sand gold, pearl white, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "يومين كاملين",
+          "body": "السباق يستمر يومين، يعني عندك فرصة تختار الوقت اللي يناسبك.",
+          "visual_prompt": "Wide view of a racecourse with white rails and green infield, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, palm green, sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "المكان: REHC",
+          "body": "السباقات تنقام في REHC.",
+          "visual_prompt": "Grandstand with blurred crowd in the distance over a racecourse, Bahrain, late afternoon, cinematic, photorealistic, 35mm, warm golden light, pearl white, sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "التذاكر؟",
+          "body": "التفاصيل في الرابط بالبايو.",
+          "visual_prompt": "Close-up of horse hooves kicking up golden sand on a racetrack, Bahrain, sunset, cinematic, photorealistic, 35mm, warm golden light, sand gold, sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "لا يفوتك",
+          "body": "سباق خيل بمستوى عالي، الويكند يستاهل.",
+          "visual_prompt": "Silhouette of a racehorse against a sunset sky, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sunset coral, sand gold, deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 7,
+          "headline": "احفظ وشارك ربعك 🐎",
+          "body": "احفظ المنشور وشاركه مع ربعك، وتابع وين اليوم لخطط الويكند.",
+          "visual_prompt": "Dhow sail silhouette and racecourse rail at golden hour, Bahrain, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sand gold, pearl white, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "caption_instagram": "وين نروح الويكند؟ 🐎\nسباق خيل بمستوى عالي يبدأ في 17 ديسمبر.\nيستمر يومين.\nالمكان: REHC.\nالتذاكر والتفاصيل في الرابط بالبايو.\nاحفظ المنشور وشاركه مع ربعك!",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#ويكند",
+        "#فعاليات_البحرين",
+        "#Bahrain"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "Racehorses galloping on a sandy track seen from behind, dust rising, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, sunset coral, deep sea blue, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "horse racing track sunset",
+        "racehorses galloping",
+        "racecourse grandstand"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV1BQbmhGd1dpcTVzdmxZUTZlMTBtU1lMTEMxUU92YkJaWlgwMWpfX25qZUU5VS1vZXM1dGZraDNObk5hTmdjNzZCcTVrRlBiQTJhSXZFUDBWekhtR3ZvOEotTEN4YW5JZ0Z3OGFuRktIZVhTTDZRVU9xb3NtdGJubEJ0MjA4MmZ3eGVYU1Vud1p2ekJu?oc=5"
+      ]
+    },
+    {
+      "post_id": "D50-04",
+      "format": "carousel",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "16:00",
+      "topic_key": "global-village-drone-shows-jan-4",
+      "title_internal": "Dubai Global Village daily drone shows",
+      "hook": "دبي: عروض درون كل يوم ✨",
+      "slides": [
+        {
+          "n": 1,
+          "headline": "دبي: عروض درون كل يوم ✨",
+          "body": "الإمارات – دبي. وين أحلى مكان تختم فيه الويكند؟ اسحب",
+          "visual_prompt": "Hundreds of glowing drones forming light patterns over a festive park at night, Dubai UAE, blue hour, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sunset coral, sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "المكان: «القرية العالمية»",
+          "body": "عروض الدرون في «القرية العالمية» في دبي.",
+          "visual_prompt": "Festive lit-up pavilions and promenade at dusk with blurred crowd, Dubai UAE, evening, cinematic, photorealistic, 35mm, warm golden light, sunset coral, sand gold, deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "كل يوم",
+          "body": "العروض تنقام يومياً، يعني ما تحتاج تنتظر يوم معين.",
+          "visual_prompt": "Night sky with golden drone light formations above a festival park, Dubai UAE, night, cinematic, photorealistic, 35mm, warm golden light, sand gold, deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "لين 4 يناير",
+          "body": "العروض مستمرة لين 4 يناير.",
+          "visual_prompt": "Wide shot of drone light show reflecting over a plaza, Dubai UAE, night, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "الوقت والتذاكر",
+          "body": "التفاصيل في الرابط بالبايو.",
+          "visual_prompt": "Silhouettes of a crowd from behind looking up at glowing night sky, Dubai UAE, night, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "احفظ وشارك ربعك ✨",
+          "body": "احفظ المنشور وشاركه مع ربعك، وتابع وين اليوم لأحلى الوجهات.",
+          "visual_prompt": "Dubai skyline at blue hour with soft glowing lights, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sand gold, pearl white, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "caption_instagram": "عروض درون كل يوم في «القرية العالمية» بدبي ✨\nمستمرة لين 4 يناير.\nوين أحلى مكان تختم فيه الويكند؟\nالتفاصيل في الرابط بالبايو.\nاحفظ وشارك ربعك!",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#الامارات",
+        "#الخليج",
+        "#وجهات_سياحية"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "Hundreds of glowing drones forming light patterns over a festive park at night, Dubai UAE, blue hour, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sunset coral, sand gold, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "drone light show night",
+        "Dubai Global Village night",
+        "festival lights Dubai"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOHVwUGxMS1BBeF9kQWs5VTVsMnJPTWdQTkdrZFlJUV9nYWtVa21ZLS1jNDBTc3RSOGpxaEpaOVJodG9VM2NIVnVMaGtEdkxZenNwR2F2RC1CY3ZpcHJYbXFTclFtSWNpdEV2YVNXalV1M093NXhHZ2pzR3E0Y3V4V09zTUdWSldkbkFZMkZvcE1yX0VmT1IydkVBYy1neWxrMFBNbk02OGpmUXEydkHSAcABQVVfeXFMUFVVS0lCcXpubTlmSG9mblFEQW45S0o5ZFRucFVKMFBmLW5ic1I2cm1Mek5qQUl1Nnd3LWhNa2VfUXd6ekVBZzNCZXY0dDM2clFaeUNKTFE2dnozV0cxc2NzVFRGYlRHVlJmRDc0ZlZNWjR3Zk9PZmpBUk9pcTVGQXBlVFpnUDBVTVlQR2l5a2V5Qi1La1RnX2g1cXgzdHhKcVd4WkdoNlY2QWMybnpzRjFMZWhCSFhnM0RObHBZYUJE?oc=5"
+      ]
+    },
+    {
+      "post_id": "D50-05",
+      "format": "story",
+      "region": "bahrain",
+      "post_type": "info",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "18:00",
+      "topic_key": "uae-bahrain-air-bridges-tourism",
+      "title_internal": "UAE-Bahrain air bridges boost tourism",
+      "hook": "الإمارات والبحرين أقرب ✈️",
+      "frames": [
+        {
+          "n": 1,
+          "text": "الإمارات والبحرين أقرب ✈️",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "Airplane wing over turquoise sea and coastline at sunset, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, turquoise water, sunset coral, pearl white, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "الجسور الجوية بينهم\nتدعم السياحة والنمو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "Plane silhouette crossing a golden sky above city skyline, Bahrain, sunset, cinematic, photorealistic, 35mm, warm golden light, sunset coral, deep sea blue, sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "وين وجهتك الجاية؟\nقول لنا بالرسائل 👇",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Question box: وين وجهتك الجاية؟",
+          "visual_prompt": "Hands holding a passport-free travel map with a coffee cup on a sunlit table, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, pearl white, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "الجسور الجوية بين الإمارات والبحرين تدعم السياحة والنمو ✈️\nوين وجهتك الجاية؟",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#الامارات",
+        "#سياحة_البحرين"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "Airplane wing over turquoise sea and coastline at sunset, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, turquoise water, sunset coral, pearl white, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "airplane wing sunset",
+        "Bahrain coastline aerial",
+        "airport departures travel"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qZVZfZzBmTnhEdms0S21LbktSUWJoNHBTa1gxcVczMTA2bXNKdEdPaEptZzR0YW1YRkpwRXZPLU1HM2phU0lSX0ViYklYTzMxOGN1ME0tNTJNMUFONTNUV1JobVN2RERwWlNr?oc=5"
+      ]
+    },
+    {
+      "post_id": "D50-06",
+      "format": "reel",
+      "region": "bahrain",
+      "post_type": "international",
+      "platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "time_local": "20:30",
+      "topic_key": "bahrain-victorious-five-titles-2026",
+      "title_internal": "Bahrain Victorious five world titles",
+      "hook": "5 بطولات عالم في 2026 🏆",
+      "script": [
+        {
+          "t": "0-4s",
+          "on_screen": "5 بطولات عالم في 2026 🏆",
+          "vo": "خمس بطولات عالم في 2026.. تعرف مين؟",
+          "visual": "Slow push-in on Bahrain skyline at golden hour, warm light on glass towers, sea in the foreground"
+        },
+        {
+          "t": "4-10s",
+          "on_screen": "Bahrain Victorious يكتب التاريخ\nالبطولات | 5 في 2026",
+          "vo": "فريق Bahrain Victorious حقق خمس بطولات عالم في 2026.",
+          "visual": "Gold trophy close-up on sand-gold surface with warm light flares, slow orbit, no faces"
+        },
+        {
+          "t": "10-17s",
+          "on_screen": "معيار جديد 🥇",
+          "vo": "وحط معيار جديد.",
+          "visual": "Empty podium steps in sunset light, confetti-free, slow tilt up, silhouettes from behind out of focus"
+        },
+        {
+          "t": "17-24s",
+          "on_screen": "اسم بحريني على منصة العالم\nنفتخر فيه",
+          "vo": "اسم بحريني على منصة العالم، ونفتخر فيه.",
+          "visual": "Bahrain flag colors in soft-focus fabric rippling over sunset sea, dhow sail silhouette"
+        },
+        {
+          "t": "24-30s",
+          "on_screen": "شارك الفخر 🇧🇭\nتابع وين اليوم",
+          "vo": "شارك الفخر مع ربعك، وتابع وين اليوم.",
+          "visual": "Wide golden-hour Bahrain coastline with dhow sails, gentle camera drift"
+        }
+      ],
+      "caption_instagram": "خمس بطولات عالم في 2026 🏆\nفريق Bahrain Victorious حط معيار جديد.\nاسم بحريني على منصة العالم، ونفتخر فيه 🇧🇭\nشارك الفخر مع ربعك وتابع وين اليوم.",
+      "caption_tiktok": "5 بطولات عالم في 2026 🏆 Bahrain Victorious حط معيار جديد، ونفتخر فيه 🇧🇭 شارك وتابع!",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#إيجابية_البحرين",
+        "#Bahrain",
+        "#الخليج"
+      ],
+      "audio_suggestion": "upbeat khaleeji percussion remix, triumphant and uplifting",
+      "visual_prompts": [
+        "Gold trophy on sand-gold surface with Bahrain skyline softly blurred behind, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, deep sea blue, sunset coral, no people faces, no text, no logos --ar 9:16",
+        "Empty winners podium at sunset with blurred crowd silhouettes from behind, Bahrain, cinematic, photorealistic, 35mm, warm golden light, sunset coral, pearl white, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "golden trophy close up",
+        "podium sunset stadium",
+        "Bahrain skyline golden hour",
+        "dhow sail sunset"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOT0l0N0wzajdSRW1udmRIYUEwWGdya3lUQk9ZWkd6ZTBGaF80dF9vUy1iNndUNmJBTTN5UEptZHVXM0xJSXRyUm1tdUVwNDF0MmhIMWFUTFlaLUlWdHJJREppVzJKV1loYTkyMWZoZThVaWk2ZTUxZTlreE04eHRMbnQwS0xGQVVTOElDOWZYTTNOUS1lZFJ2VzdaS1JYSS1pbGVtUFNhaktWY3czQXJGanFudWVsVklUTEpXWFBzOEowN0M5S2JoV2RPWnNHaWpBQTNjWnlB?oc=5"
+      ]
+    },
+    {
+      "post_id": "D50-07",
+      "format": "story",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "21:30",
+      "topic_key": "qatar-national-day-lusail-boulevard-2026",
+      "title_internal": "Qatar National Day at Lusail Boulevard",
+      "hook": "قطر: احتفال اليوم الوطني 2026 🇶🇦",
+      "frames": [
+        {
+          "n": 1,
+          "text": "قطر – لوسيل 🇶🇦\nاحتفال اليوم الوطني 2026",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "Wide boulevard with festive maroon and white lights and palm trees at dusk, Lusail Qatar, blue hour, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sunset coral, pearl white, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "في لوسيل بوليفارد\nوين تكون الفرحة هالسنة؟ التفاصيل بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: لوسيل | مكان ثاني",
+          "visual_prompt": "Blurred festive crowd silhouettes from behind along a lit promenade, Lusail Qatar, night, cinematic, photorealistic, 35mm, warm golden light, sand gold, deep sea blue, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "احتفال اليوم الوطني 2026 في لوسيل بوليفارد بقطر 🇶🇦\nوين تكون الفرحة هالسنة؟\nالتفاصيل في الرابط بالبايو.",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#قطر",
+        "#الخليج"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "Wide boulevard with festive maroon and white lights and palm trees at dusk, Lusail Qatar, blue hour, cinematic, photorealistic, 35mm, warm golden light, deep sea blue, sunset coral, pearl white, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "Lusail boulevard night",
+        "Qatar festive lights",
+        "Doha skyline dusk"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxQak5hSHhuTzhzcFJoS01fTnl0Mm5wV2ZxMTQzN1BxRzhlazUwRC1pRzFSbHZFNWFZTUItSDRrVU1NSXNLajRvNnk3WkhKeWYxaTdlVm9LeWNKT3JwMjZFNmpJUmlhcjBjWnNWci04Y3AzWFRvbTNYSlNwNGI5RFctcEprWTBLanFGSkg5LTZ4SDZ2S003WEloT3lQd2c?oc=5"
+      ]
+    }
+  ],
+  "day_theme": "weekend guide + countdowns (applies to the Bahrain posts)",
+  "held_topics": [
+    {
+      "topic": "Heritage behind Bahrain's traditional dress",
+      "reason": "unverified names: ['الزي التقليدي البحريني']"
+    }
+  ]
+}
