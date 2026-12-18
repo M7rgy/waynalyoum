@@ -1,0 +1,378 @@
+[
+  {
+    "id": "d5e52b8c",
+    "decision": "approve",
+    "reason": "Positive Bahrain festival listing; dates unconfirmed, so write around them.",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Muharraq Nights festival takes place on the Pearling Path, December 2026; dates TBC.",
+        "source_url": "https://www.bahrain-confidential.com/bahrain-events-2026-guide/"
+      }
+    ],
+    "event_date": null,
+    "venue": "Pearling Path",
+    "angle": "ليالي المحرق على طريق اللؤلؤ هذا الشهر… التواريخ بالبايو"
+  },
+  {
+    "id": "69fb07f8",
+    "decision": "reject",
+    "reason": "Government hosting-fee stance; political and financial dispute",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "F1 return: govt yet to commit, says hosting fee a long-term burden; eyes cost sharing, rotation - Paul Tan's Automotive News",
+        "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaVhPbXZkMWtrUmo4NnUyeElzT053XzU4UHVmWkNJd0I1MEI2ZmRkVGFmTFFUYklzVzd2QlR1M0M1c1ZqcFlndzR6RHFVZE5zc0w2TDdrd3hkclk3bC1GVFZjZUdNRW1Xako4QUItMm9LdnVtSXB5ZVRkN3ltUERBa3Z1LXhBX1hVUXEwUzZBbk1GN3pqaTlKdkZZRElVSlVZSV80?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "eab54c40",
+    "decision": "reject",
+    "reason": "Celebrity wedding news; no Bahrain event",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Carlos Yulo and Chloe San Jose reveal secret June wedding in Melbourne - The Global Filipino Magazine",
+        "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPenZwSzFGOHlXMGxsUjkwc3lxWjdSS0pLY19YS0wycEhOcmhfNTBKSXVZLVA5cEM2YUdxYkE1VlhfRklNMFZ5cVBON0k3NmI4TWlNNlYtckFvQmRJR0huTFdQOVF3MGx6b3V5Z0tkdVY5T2VZdGJxcFlnb0JIODM2SDN2cmlSRFd1YVJhZUZ6TW96YWFLeTU3U0hqT2wzYVFlelpqUDR3bEF5WGk0bEE?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "c89c6008",
+    "decision": "approve",
+    "reason": "Positive community achievement in Bahrain; education and recognition focus.",
+    "category": "community",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "A Filipina entrepreneur based in Bahrain received global recognition for helping OFWs through education.",
+        "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSkhidHhGMEFfTmN0ZThMekFnb3FFRjdXc2h5akdEUjcyOEdWUjVmN2V3eGF6VFdQRVJVUjE3R3RzZ0FueDFybmZTeGZraWhXX2NiZWJZUXBuWHFfaVpHME00THpRUmR0UDVmSGpfQmpob3RZckwwbkRscnB4X1h5M0pHRnpWZF96ZHQ1UUZkZmdaUU50eklkbTctMVZCNzdKZVVYVlJqUUR2OXVDS0ExZ2k5OGczRk5SV3RFZ1VnUnJuamU3Mld2Njl3?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "قصة إلهام من البحرين: تعليم يغيّر حياة العاملين في الخليج"
+  },
+  {
+    "id": "76f544c3",
+    "decision": "reject",
+    "reason": "Bilateral diplomatic relations framing; national-day statements",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "من عمّان إلى المنامة أخوّة راسخة وعلاقات تتجدد في رحاب اليوم الوطني البحريني - وكالة عمون الاخبارية",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hYW9jbWhubW9va1hhdWpuMWFGdFhEcDUwUDcyalR6bDE3R1JGb3dJQ3E0V2JCOHFrc2pqOGZmUVRWQUxKVV9uZHRMR2I5ZnZYbnlR?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "7d618017",
+    "decision": "reject",
+    "reason": "Government-level Hajj coordination between countries; religious and diplomatic",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Indonesia, Saudi Arabia Discuss 2027 Hajj Preparations - Tempo.co English",
+        "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTdrcFBqcldlSkh1SnMyWFVkTGRSdGduZEh5YkE2ajNYRHVmTlI2M1hFZndHQUJaUi1qX3QyVm9iR2UybXNKeC0tYlJ0bTROaDlpSGc2ejN2YmhYdnU2TnNlQzMyQjFLR0JDcUZxS0UxRW1RR2l5dmUtY2hyTllVN2ZBTU44LUdBVHB3MmJ3?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "6d878c60",
+    "decision": "approve",
+    "reason": "Positive Bahrain motorsport news; named driver's test performance.",
+    "category": "sport",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Daniel Ricciardo topped both morning test sessions in Bahrain and is eager for a McLaren night run.",
+        "source_url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNWkV1Sl9Ma2xQUmtwQ2NmR0RMQ2o3SDNodHFnZFR0TE1YczZDaGV2RHY1ZHlURGRDaXk5ZTFtRDNud014bHEwbGg0OElNaU5vc2tZOFRoc3FwZzFlbDZyMXFxajRfaTFGWTctRjZ3aXJISktYOFdYRWxhOG01MUgtazhnUUJ0Uy16WWQ2MnY0UVZzUHJ5S3ZPS0NGNW1teGM0b2FmVERkbXIzemlLSlQ4dE00Rm9lMmlsUm1aaXZpa2NDVzJwQWUyYW92d2ZSUWdHLXZ2cElmMWlUQVhLRmw5QUIycUlObFEyUF9CY3RHLUZ6aTBzY0NheWpLRDNkeGlPSzZOUmtaSllHMEk1MmJDazBBLTlVSFBOam5SX2h1alZxVWhrb3FSbFVERkFkZVlsaFlRZ1M3aw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "Bahrain",
+    "angle": "الفورمولا 1 ترجع تشتغل بالبحرين… ريكاردو يقود بالمرور الصباحي"
+  },
+  {
+    "id": "ec673e39",
+    "decision": "approve",
+    "reason": "Positive Dubai weekend events roundup for GCC audience.",
+    "category": "event",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Time Out Dubai lists 11 things to do in Dubai, December 18th to 20th 2026.",
+        "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTHozek42a21TcGIzbmk2ZkhodzBCV1RoWUthQzNlSndQTC1nS2d3MTdlSXlvZzJvQzctWXZ0WG5VVkVrWTI3YTZackpkLTRuOWp3STdMazdPTHoxYk9MTkVIQjRiUXJfeUg3WVFqeUs3LXE5LTVmT0preEZMcXVXU3h0TlljY3pKQlQ0?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "ويكند دبي: ١١ شي تستاهل تجربها هالخميس للأحد"
+  },
+  {
+    "id": "74c24e30",
+    "decision": "approve",
+    "reason": "Positive Bahrain motorsport coverage; race-weekend Friday session.",
+    "category": "sport",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Mercedes' Russell beat Verstappen in FP2 on Friday at the Sakhir GP, completing a clean sweep.",
+        "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZmJNaFlFMGJZWlp3dEk1bFFmcnBGRVVFSFdSXzFLeDZoNi1wS3IzR0hHY25UZ0RRRHVyTVJ2UTA0QzhSMUJDWmtvU2F3N2V0MkgyaGR2d1YxZkJJUk42OUljRVRtSmdzQ3pvbkRHcXUyUFlkaHBSTVdNWkpwVXJ6WTdmbEdBV0pTdjluOUtHemROd1otYlRuNXJuQ3N1NEQzbnlHLXR6VVkzdnl4cEJMVDFQY0NaWHRnQmo3YVBXazA4OF9oSnVMSmE5aHNzckFRVHZMakEzNkVQYUVoel84ZnZiUXVIMW51c09OQjhJbDZUaVdQbzRoYnRLNA?oc=5"
+      }
+    ],
+    "event_date": "2026-12-18",
+    "venue": "Sakhir",
+    "angle": "جمعة سخير: مرسيدس تكتسح الجلسة الثانية والمتابعين على أعصابهم"
+  },
+  {
+    "id": "8aeb8d48",
+    "decision": "reject",
+    "reason": "Virtual sim-racing event; no Bahrain place",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "How Event 1 of the Sim Racing World Championship panned out - Formula 1",
+        "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOc2sxSlROOXliREVOYzZnaHh4Nlp0Yjd3QklSRTBLZDVrSnYtSnByWTgtdWhZdm5CV0hFSFFaQkh1QkxOUlBJM1Y2c3Q1WndiNWNkR0Z0RzJKTExUckJHbDdZejhJeFI0UWFaYzlqX1VJVGNtX0k3cE5jWVhTQXhMd2lMTUtYaVg3YnZrTFlYc3dKM1l3Y0U2OWlsNHo3XzVLM0Q1VElZSXlGMm9ZM19OWGp4dDlKSkVQNTFBcXgxYjU2M3h3VDkybzZGZHhUc2pmb3UxRGowRnphbzl4QmpiYWNNX3h6dzAzTGJPYzY5VTMyX3RfQ2c?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "c7cac813",
+    "decision": "reject",
+    "reason": "Outside scope: Las Vegas restaurant opening.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "NORI Opens Kosher Sushi and Tapas Bar in Las Vegas, NV - YeahThatsKosher",
+        "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRjl2REVyRXlyZzRZS3JWUnpZZWgxTUtZWTJRUGhSZ2dBTDZSSXc0b3ZvSWhjOEJxbkpfOERmN1ZzT3YzZ3FiRmNTN1d6bHdMcHNVZGVJTk5NTFRQekhwdWZMdE9BOV9mQ1M5a0w3SHFONTl4SmR3d3BYVkUyZl9OZE5KcXZXeEVuTFZubV8wNC1EUzl3?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "a7938f86",
+    "decision": "reject",
+    "reason": "Outside scope: personal career story, not Bahrain or GCC.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "From coding coach in Brunei to elementary STEM teacher in Albuquerque, she keeps learning - The Global Filipino Magazine",
+        "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObExsanlWRmVwLUZmSzFKSVJPdk5ZRndDUzRPNXJoejVndjlyRExLX1pWTlNqMXVVYlFQRHNIY1V4T0hLOUNYazRCYVdGeThmUnVFXzRUVUU4MkVVMFN1UmNzRFp3bnJ3bUlLaVdpN1drdnlGTm1fNHBCZXdwaFA3cmg1QTNySzJSRkIxQTJBZ1dvYWxGQ0R3Yjc3NGFoWGFYMGlZUnZrTlA0RlI1U1Vka2VBU25rZGppRU1yWHBZZFd4MEJVRUE?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "37a9f53c",
+    "decision": "reject",
+    "reason": "Outside scope: Thai short film awards.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Chula Short Film on Lifelong Learning Wins Three International Awards - 巴士的報",
+        "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX1c2bm9NOUdxYWpoSUtjRnowbjJiNWY4dGxNdDZzWjlMcVJ6Q0NjeE5nSU9qLTRiRVdGMVlGbGlFVGQwbGVoNVgzcUY1M1JPdlNtZjF4ZHJrTlhwUXdaZXFWQXFNb0RkYUo5eGxja0lWUC16aUxrSE4zWlhRd1kwTUl2b1FVUldVUjl3N1BhSkNrUk5pckNXdGNQb0FMeUNqTERNZnpLRG5EMlBsZXp6LTZjZG9mdFF0a2VpLXln?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "2f802f29",
+    "decision": "reject",
+    "reason": "Vague corporate franchise PR, no specific GCC venue.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Sides Heads to the Middle East with 51-Restaurant Franchise Deal - ScottishNews.com",
+        "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUHVhX2FzSTgzeVNCOTBiNV8zSGF0aWhTQ0RvMTNsZXNBV2ROazF4a0ptdWFOZE5JNGVoX3p3dWRtLVJIRGk5R3d1YkF1M2dCUjBlMXFyLVpVdGp2aGxNYXhUbXZuNnp6NXlCbUQ4enJxYUN6VHBqZ09vYmNNTElfQ1Z1S3JRd2EwQVlOSzVGQnBiSkFzcFR5dG42YlZoendLY2VIMw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "6f1079ef",
+    "decision": "reject",
+    "reason": "Outside scope: Denton, Texas restaurant roundup.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "What’s Open, What’s Closed: Roller skates, three bookstores and the Denton area’s newest restaurants - Denton Record-Chronicle",
+        "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQa2Z6WXRPc2doVC1zQS1XT25Zd0ZLRDdXeUt4djFiYXNHemtuaDczNXlpNm9hMlVfS0FtX0M1d1liQkQ3RGp5ZDB6SE9iVWstbmxWM2xLb0EySWJncHQweThqZFFZUGpCZjBCcnpTZGIzWmZwcloyMUtTeE1pbVo1QzJSVHgteXVmTGlYb1h2RHpBY0s0TThGVnBrQmlyWmloQm9JdXdTUTQzWHNQLWxVWjBRUGZyT3IyNVgwLW1iMlFXUS1qSFlJWk1pUEhFYkZJR25DemNabWhjekp1THhhOXlYSUJiblF5SHBUbkVYWQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "f7c2afa3",
+    "decision": "reject",
+    "reason": "Team commentary, no Bahrain event or achievement.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "2026 work ‘biggest project we’ve ever done’ – Mercedes - Formula 1",
+        "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSS1rWUExVENrd20wbXpxcW5zR1RmN1BISGlia1Y0QVVJOUpzTUtZUU10SXNQNmxITWM2VXJ1cVY0b1F5b2F3Nm0tVnlSd0NmcFI4TDE2SkQ5bV96RXJCTkJnREVqRFF4MVFFUmFHSnlESWpIYUtabWVJYjFuUXRpOUFxalhyODg4ME9jekRYZXd2OUd2WXJjWV83X2xzU1ZHTlZqR3NXSkpNVDR4V1U3YkROUXJUa095ODJUN094ODN1Yl9JLVl2WUhvWWFtMnFCY0JCVHZldXBEXzg?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "43bc2992",
+    "decision": "reject",
+    "reason": "Driver gossip and team commentary, not a place or event.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "‘It hurt a lot’ – Alonso explains why Aston Martin missed Stroll so much at pre-season testing - Formula 1",
+        "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbWpvYjFRYkN3bV9YZHp1OTkxVERuN3UtUW84TXVJLUxVWDNtdFJQMWNMN054RTFxYXpuX2wtNzVna09TZ2xyMnZ1RnZxSVZUSDd5Ukk4T3lSc0xwZzZHVk9HMVhLVERGd3M2X0FTeHRSVzdLOXI2YVhhWmk2UnRWcGQ0Z19scXlFZ3Nqc2JEUk91ck9IMERxT2N5RE5nU1QwYUJucUJULWJWNWg2dGU3ejY1MDEwSHFzWjU2Wm9QNzEtTkl1WkFwWGU5OE8xdG5sbVVmRVNhQ04xMXRU?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "2071774d",
+    "decision": "reject",
+    "reason": "Outside scope: Sherman, Texas diner news.",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Another new option for Sherman diners - KTEN",
+        "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT2VtM0RHa0dLRFFXcnlyTk9hTTZ4NUZSVnR6WFpHMTJjbE9MVmN2bWZpRkFLMV8wUEcxZmoyTXRlZnluMmxneU9qanBQVXBqcUFPU1JOYlcyb1Z2YVNrQU9pYVJ1aDRuV1RxdHhYLXByTEhqUnFVaWJJd3dGQ1FDYzY2RGRxU1Iya2laWGhwQmhJRzlQMEs1TV82ZnRCWVdnVjVxdW5Rc29CZ3RVcXpBZjlaTQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "923299a8",
+    "decision": "approve",
+    "reason": "Positive Riyadh Season concert recap with full-capacity audience.",
+    "category": "event",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Elissa sang «شتا الرياض» before a full-capacity audience at موسم الرياض",
+        "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84eXI3NW9NVktLdkpDc1dwNmlHZmY3RWgwQm1UVVVReDhGUEtnMjg3TkJvOEZZTG5MU3E5TEdIV1pDbEVZaDgzblJadTgzbExOV1F6S0hqSEEtaFhUanMw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "موسم الرياض يجمع النجوم والجمهور.. والسهرة كانت كاملة العدد"
+  },
+  {
+    "id": "bf4a90fa",
+    "decision": "reject",
+    "reason": "Outside scope: Hyderabad, India theatre festival.",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Hyderabad Theatre Festival season 2: Dates, plays, ticket prices - The Siasat Daily",
+        "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZnJOdkMtZHYzdzdlZ2RRYnZWazNOS2ZQME1vNS16bkc5am5VSDhpTklraDN1Mi1fc3FWQURaSVNxUUowdzJyRU5PNnk2M2oyUGczSlZIZWswTDNnaWItdHBXWmVCUkYtTHNjY3BCa1FpRUxjcWZzUkE5LUpzdGtrSVV2cmxCd0puWkVqNUw2X2dMZjBpSDJnRNIBngFBVV95cUxOUXBrX0w3eWRaZmpuTFR5Y2FTOEFuOXFlMHl4X2JQU1BWUzRsSW05SUZMcFJUX2U3WEs3VnF0OHItek1sb0RiRl9rYmZCc0g1VjNvQzBXeFUwdlpWeXlYQnMyY0Q0NGhmSWNZbGhtVlJ2MElDRnJWNkNrMk9YX1BVdTBITDZrTE0zcVc1NnhmWGpzNjNoU01yU0FLTmRPUQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "0d4a2e26",
+    "decision": "reject",
+    "reason": "Celebrity news without concrete event details",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "كريم عبد العزيز يشارك في موسم الرياض بالعمدة - صدى البلد",
+        "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8yM0g3ZWYybDBHV3ZuRVhfeFQ4d2pINFNyU2sxcF8tSXF1Qldhd19NV3FPUFJ2Sk1iR09mVUZPQTVxbWVTRkVN?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "ee06e253",
+    "decision": "approve",
+    "reason": "Positive Riyadh Season concert coverage with live audience",
+    "category": "event",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "إليسا تغني «شتا الرياض» أمام جمهور كامل العدد في موسم الرياض",
+        "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05ekFhbzVHbGw0YUJRV2ZqM1d3cUg2YWgxZXdNb2VaWUtNajN0UFA5b0drN3pfNmVzc1FnWWNoX1Z4Vy1hWE5DdWJldzBZVG5fc2I5cA?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "ليلة غنا فيها الرياض مع إليسا.. التفاصيل بالبايو"
+  },
+  {
+    "id": "e5bdd8a1",
+    "decision": "reject",
+    "reason": "Celebrity emotional moment, gossip-style coverage",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "آدم يبكي تأثرًا بـ\"قال فاكرني\" في الكويت.. وتامر حسني يواسيه - بيلبورد عربية",
+        "source_url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPalFlV2FWMjBxVDFZSml6R01RMzNTX2hQLV81OXlKb05KT1E1LVFoZ0hqcHJYWjQ3WHV1enl6YVR1Skw4Ymt4eTk1UnpqazVrX21YWjNOWDdLWmhFb29Qd25JbFF4Qktvdk4zd0FJZDczOURacDM1QzV1R1VWdVNKeVhxdG01anVRTTNjeGhNNXREb3J6MXNPdHBqM21mYzBPeE5jY2xPbjltVmdCcjNwQ3dhd0F4c2xrNmxjdG9ndW8yQXBReWlZMlZwZ2RkSmg1TGhtcnpPa1MyVVNKQ2JWbEdwZTZuRUQwOWpLUnUzdmNyUndzNzM4Tkl4Mnk5SEVNZWtCbzREZkpuNWEta1lUUFJNd1U0dXRlc2hTYVgxT2pteUNEamlITF93VFhsNTFfbkhiNERFMWxlS1NUaEpvUkxoQWlZczQwX0szMDNaZFUzM0E4OXhIWmx1VElZc185Z3FVcTRrMFp0MGhOTFFQNEdnTFlHZVZqLXB1eGVwd0VWZzBPeXZMbVR3czF1ZVdoN00yVTI4LWFrQlFWOVFabEVSbFRWMlNxMG9WZkFvRmk1d0RmNWE4aFFQaHZKeEltalI0b0kwMXpZMzNZcXJId0haSnhZVHh1cTlkRllkTDRZUkFzdXRkejhFbkhMa2FEUVd4WWppeVEyYzFqcUVfOW1ONVBkMVhxV2t2ekdMTzZoNW5QTThoaGppYmVyejhQU2x2Y2Vn?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "1a91f6b7",
+    "decision": "reject",
+    "reason": "Duplicate of approved Elissa Riyadh Season story",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "إليسا تغني “شتا الرياض” أمام جمهور كامل العدد في موسم الرياض - Howl.Link",
+        "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9GaHBfRDRMd1hOaFowcnloYjFaYWxEZlFpTVFRWUpSVnNOczNuc1JQaVQycEFLN0pPMXI0?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "1e0e508b",
+    "decision": "reject",
+    "reason": "Vague corporate PR, no concrete event",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "SC shares operational expertise with AFC member associations for future events - The Peninsula Qatar",
+        "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdGtJa3JidHJNWDJNTUh1QWJUb0lDVUVhakJ4aVhveHdoM05laEI5QTgtUGIya19sR3BTNFdObXdTdGxpR1lxZnc0UXE3R1NtUVFPRzRxVzNkd1ZVd3JucVZyemlybk1HX2tHRElOVUYwSGpiYU4xQ2hPZlV3dmJsSXZYbHZZLWZ4TlZoNFBwajdBMUJVQWFiUmpZZE1uSERxam1UNTN5MU85ZmdiQi1ndVpBSVJHR3ZDeUlwSk5DTUhFUDRQV1E?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "7f249782",
+    "decision": "approve",
+    "reason": "Positive Kuwait culinary cultural event after UNESCO listing",
+    "category": "food",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Kuwait event showcases China's culinary heritage after UNESCO listing",
+        "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNU3dJSVNaQzVCVEdJbjBFQk9CdWlHNjEwZVU2V25tMlAzUlZwb2Y4Z3pNRVhLQl9ScVNJeDMyR0NDNjZpWnZ3eThkRWhuUXEzZS1EZ2NKRmVBREhRLVBtb0hDb0tYZUNORnFub1JYenQ0QmdfRDQ1bTJjOXphYTJNSEZ3?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "طعم الصين في الكويت.. تراث مأكولات يستاهل الزيارة، التفاصيل بالبايو"
+  },
+  {
+    "id": "7795b8b2",
+    "decision": "reject",
+    "reason": "Duplicate of approved Elissa Riyadh Season story",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "إليسا تتألق في موسم الرياض وتغني \"شتا الرياض\" للمرة الأولى في السعودية وسط تفاعل جماهيري كبير - www.hiamag.com",
+        "source_url": "https://news.google.com/rss/articles/CBMikAVBVV95cUxPZXRYT2NFRXRrX0RxR3laMGhiYUp1SW5BYXBxd1kybnVjei1NYUNtQzM2aFRhdDY5U0p4dkdmQnFvMlVMeEZURk5NZzFYdGtvcWpwM29sLTFBTllsU29JaFFOYWFNdFFSS1ZUc1o5eHoyNERVZXNWY21yQURKQmZqMnh2OWswQzBJakItTzUzNVJ3VWkwRjg3TDdtUTBXekFscmtjQkt0amFNcVJ1enRJQlVfazdtdktJM2VRRnRJNG5FaHVvLXl6OHBNU2hzLXZGWDdlRm1hNjduel8tRWctcm5Cb3BIWjNfZUZQSzhmcXY3WW5ZSTVRZWZRWTNmRi14aEJsLUVyTmhEeU9OUFNXWUh2czZHZndfT1hXd1VpY2dybENtRFVRTjRxMVJwZm11SXlJajNLZURkU3l4XzVKelFXN3FKOS1TUTlrNldPMTVISno5WjZjT2YzUU9PWUk3R081OF9uQ0JzY29XWm9tSTBSbl9OU0hyWVZrcFZXWGV6dzhFTzlvR1pKLW9MV3F4Qlg2NFhFck1URTVRdTdBcHhSUFlVZVpMcnlHYlRmczF5LTZmRW95WFcwV0Y3UlIxZ2hLZUptWmp6ZFhPRjNnNFcwa3FsdExYZ0NIWmZHWkpta21PdHZWZi02SEdLVmVRQUhFSWw0UXhrZktuamh1LUl5aEFueURuTUJPVHlSNXVialN6SXY2WFVNZnpOcnFjVWJmdGdtZVZOLWRjbEJfUDlCb3NJRGlBY1Q0ZmFwOHpMdDl5Q3RmM2pnNGRfWW1UM3UxaVQ3TkhBeXo4b2RnM1dEVDZ1QmJWNkl2Wm9rcVdZaUR5T2VZd0VVeEN1MDFjSEVWeHAtWk1MUTdURDlYNQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "c77a3b21",
+    "decision": "reject",
+    "reason": "Ministry-led initiative, government subject, patronage-adjacent",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "تجسيداً للهوية وإعداد «ذخر الوطن» للمستقبل.. «التعليم» تتجمل بالعرضة والفعاليات التراثية - حال الخليج",
+        "source_url": "https://news.google.com/rss/articles/CBMiogVBVV95cUxNQmI0aFUxWGZ4ZXVvY1g5a01yYnMyYzN5Vnk1VEVBOVpnMWFta0xoSXNKaUR1emJBRXhFcDdpM3NIUlBKaG5vQ0NOcEhJLVRWZ1k4Y2tQQzBVQlJwNWxISFU0Z0VBdFJwdFlGQjZCTXdjSFhnZGJfVXlCeXRZNVp6czBrMjRZTUF2blNDMUN3R3hqaVdOeFdnOWEzMkUzT0N6ZG1qUGZRWWpfWFl6R09Ed2s2YVljYmRWU092VXJuM3BFdW5VNEo5VUNXVm5ITVBxMC1SbTVGQVNYMlVrdVUtZVF2enI5Y1RCSE5OSkUwaXItMVdSWUlwS19nM1lTTjZwbEgtWmNOdlE2SGZDdUtieTNBSWlnOGoyVXZWaktMaTFkX1htRWJQOFlVOVRzM1RPRmJTcllJLXJ1QVlMcHZxQV9IQXVLQWFvUkZZUzVzYnZhVzMxTnE4UlNEWVpST0FuOTI3OWV1dTJYX3l0dDYzbVlzQkEwQ1FjdFZ4WkEtUmdOX1owdm4wT1lid3RmbXBMa1JqZ29mRUpwN3Y4c1M4R3A0d3BCdlQ5andSZWdGZjJfLTlMcG9vemo3b3R6bXc5RFhqaHdydGRzUnQ5Yi1yaGtQTTJibHlIVEtSNHJmQXQycGJMYWk0YkVSNEhLWmVVbmphRzVBUm9haHYxeHBXTTc1dndhOG41YnJQblowbFBfdjRRZFVOWVZRRnhnSGxRU3ZLREg2TG5SNVFpNTVsN0F5bjh5X09DOU9raWhmUC1DQmFRdkVtM0FEbENJQTljbk5VVzdndjFFU0lUQ01QT3pyUURHUUxlUm1WQW91YlpzNVFWTTEwM3V1cTZ6UEUtSDJva0xNZnNEUXZQUlotVlFTVmRFaUxrcFUzX1pfZmI5UdIBUkFVX3lxTFAwb1NNMFJ2Q19WRjItQ2xLOHdFdXBIT2ZVMnpWZWVoZVZQRGg3MXo5cy02Qm1SbzhhY3c1SERjNTRwLVI1b1JaUV9KRDJERjAyaFE?oc=5"
+      }
+    ]
+  }
+]
