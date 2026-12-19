@@ -1,13 +1,12 @@
 {
   "D52-01": {
-    "frames_done": [
+    "status": "published",
+    "at": "2026-12-19T12:05:59.937775+03:00",
+    "ig_media_id": [
       "18145029601657805",
-      "18089035901346170"
-    ],
-    "status": "failed",
-    "attempts": 1,
-    "error": "Graph API 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"The media is not ready for publishing, please wait for a moment\",\"error_user_title\":\"Cannot Publish\",\"fbtrace_id\":\"A8sG5U-7H5DlNV7MvvXytO_\"}}",
-    "at": "2026-12-19T12:03:20.771798+03:00"
+      "18089035901346170",
+      "18108698768650068"
+    ]
   },
   "D52-02": {
     "status": "published",
