@@ -1,0 +1,405 @@
+[
+  {
+    "id": "d5e52b8c",
+    "decision": "approve",
+    "reason": "Positive Bahrain festival listing; dates still unconfirmed, so write around them.",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Muharraq Nights festival on the Pearling Path, December 2026",
+        "source_url": "https://www.bahrain-confidential.com/bahrain-events-2026-guide/"
+      },
+      {
+        "fact": "Festival dates are listed as to be confirmed",
+        "source_url": "https://www.bahrain-confidential.com/bahrain-events-2026-guide/"
+      }
+    ],
+    "event_date": null,
+    "venue": "Pearling Path",
+    "angle": "ليالي المحرق على طريق اللؤلؤ — وين تروح الويكند الجاي؟ التفاصيل بالبايو"
+  },
+  {
+    "id": "8e279865",
+    "decision": "reject",
+    "reason": "Regional conflict and displacement, outside scope",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Recovery efforts gather pace in Lebanon’s Nabatieh Al-Fawqa to bring displaced residents home - PressTV",
+        "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeG9QTEgtMXRobEdMMGpfWF9MNGVqYVpYcjhOWGNhS0t4T0VESHlYc0w5SzJHZ2JnaWFZQXl0aGRMT0YxNjlaVUZKLXNrMHZicndwSVlYTlMxYmxIcDBNV2lHTndnWFFsMVhNMndrZGhQbGViNFlRX1JBSEtIYl93LS12aVpDZnZCWDlPa0d0T0hRYXpHc2dWQi00eUd1SlR0OC1oQ1BxOUZ1MGZQSWFaMFNVVXV1bG9oblk1bUNVVFhzUThxbmM3YW51akF5N1pqYkF2WG9tTGs1c2c?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "09e98acb",
+    "decision": "reject",
+    "reason": "Fuel quality issue, not positive news",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Petrol quality ‘back to normal’ - News of Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82cHpVUjBXZmVvVjJWSWp3NDJFZm45em1pdVFXWUlMekpqRzNpUi1LSXYwQmpTZE04NDg0NHJkY3luNUE2Rm5MZWllN3dhajVuYm1vQWNYRUg2UlpqWThFQTNvLUduTUQxUnNWRWd5cVFSLUUwVzl6b2F3?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "c6c4f9ca",
+    "decision": "reject",
+    "reason": "Government decree and ministry enforcement",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Decrees to decide which ministries enforce laws - News of Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdVh6bzJkaWpPYm5tb2Jmcng5LUhKNVVZWFJ6cVh1dTNwdW5GR3RMaHRuVTNQcnA4YVdJbGpVM0VYelhpaVU0aEtROWFHX3Y2QktkU3B1YXN6RVpNeHhLenVPYzdjTmtSbXpwWkIxTDhKblk1ODZ3V0hWUTdBdmdoOVBjWGtMenhaM3hDRFJISHhVQQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "6e8d3592",
+    "decision": "reject",
+    "reason": "Truncated headline, content unverifiable",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Long before modern boats transformed the maritime industry, Bahrain's - News of Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSThJVUZ5YmxSaklxdHlKRFkyRlhvbVNnMV9uM1U5dVJLbWJDR002RklSR3FhS0FXUGdaRkw5bGQ4d0FycWFMT1NERXNrWHhxTlZsWHkwV1h0MUtpN3g1Y3BfZnUtbzRhM3BOTjZOZzZCMndIREROYnBQTEhuWFdsS0c3VWxPdHhzYmotOFNrcThCM283UGhCR2FLLVZNd3A1WUE?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "705d690b",
+    "decision": "reject",
+    "reason": "Generic motivational quote, no event or place",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "‘Don’t wait for leadership – prepare to deserve it’ - News of Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTENremRDa0syTHVuNDRGaDYyRDRsWmxYMVRwbnJMS0hOd0owQ096cUlEM3NFdXVVWGtmemVXaktGZnVRZ2FUUHRJb2xhN1Zoc21odlp5VFJGN0hNcFNBaW5kR192akpPVm9oRE5xVVM2ZkxtMnF2aU5SYUJGdVdpZ1gyX0hqTG02VnpleVNRbDgtbml4SXJidy1n?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "38d93756",
+    "decision": "reject",
+    "reason": "Nigeria, outside GCC scope",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "LEADERSHIP Award Will Spur NSC To Do More For Nigerian Athletes – Dikko - LEADERSHIP Newspapers",
+        "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQWpGQjVqRHE3UUpGcFR1TjhPVHFOdExIVzNzQlNtZlBodk40ZHFfb2NLX0t4aGF0bG1nNkRnUjRYMEVrYWF0aEhPTVBNTm5QZE1OSVdNd05sbDU4M2Zpc1h3dkpVbTg3Mkx2dVd0YU1ISVJ4UnVOV0pEeXQ0WjhHUElEQ2d0OWN5aVRDLXNyY2NuWUdfbExV?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "7171df8a",
+    "decision": "approve",
+    "reason": "Positive UAE early-learning award call for nominations; no date given.",
+    "category": "youth",
+    "region": "gcc",
+    "risk": 2,
+    "facts": [
+      {
+        "fact": "International award for early learning has nominations open until end of December",
+        "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUWZkZ0I0NUdPUzJLbXdvRTUtSl9RUjdYdkhROXlvODRpd3JKRDVuWjRlNzZRS2JtQTN6dmxSNmJsekxwUXJPZ3Fwb1FfNnpWcF9xUERoR0FUWnlUbDZYRmotMjJQMjY2bGwzY0hlYTk3R3BmclNLRnJIYkhCVVpYQi00RjJNeFpaZXBGUVVEN1ZNNzBsaVQ5S3VNNXhWV1FWejNSa2M1TGdaNk5hdjdUUEkxYk1wYmh3V2NxNWNMN0FSVlc1SWhjdUZqVQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "جايزة عالمية لتعليم الطفولة المبكرة — ترشيحات مفتوحة لين نهاية ديسمبر"
+  },
+  {
+    "id": "50193957",
+    "decision": "approve",
+    "reason": "Bahrain culture feature on its sound; no event, low risk.",
+    "category": "art",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Feature article titled 'What Does Bahrain Sound Like?'",
+        "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxZUJ0TngyNkZjVVE3SnQ5WU82RUFDdV96Q2VSRUhPYUY2d0lmbkFIbzlPd1ZWekl4QUFWbmVhSTBQU3JDbDZuZXVZanpsQ0NvamVLQXh3Y3dEWmIyVVlEdXQ5clB1cUVWMXBlSXJLeElZejREcW5PaA?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "شنو صوت البحرين؟ سمعنا الكل وش يقول عنها"
+  },
+  {
+    "id": "9a97bed1",
+    "decision": "reject",
+    "reason": "Texas, United States, outside GCC scope",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Tamale Joe serving tamales, coffee at new restaurant in New Braunfels - Herald-Zeitung",
+        "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZnF5aURHbTFlZzZGeUFpbkdUOFJsZXhSWXBWRDc4Y1F6czd5MVFBNUVjeGhuUWY5b285Ul9hOFRlX1lnTHpvTzZaOERjeTVXTFFRdlBUNEowNmVsWF9nZ0pTc2xmNE9LczVpU1pkaHV3S3M1UDdKdXRpblpPenh2WllKWkgwVW5BaDg1eFo0SEc5a2F4dEVqVE5JY2JUNTg5WjBndFMzeFFGVTN4S3ZzZ2pWdThnTEJJWlB2S1JTa2NnVlVtcWJJTlJlSXlnYVpPTjRXbVMtd1ZaS2tjdVBIVFFDUVc?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "2f802f29",
+    "decision": "reject",
+    "reason": "Vague corporate franchise PR, no Bahrain or GCC event",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Sides Heads to the Middle East with 51-Restaurant Franchise Deal - ScottishNews.com",
+        "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUHVhX2FzSTgzeVNCOTBiNV8zSGF0aWhTQ0RvMTNsZXNBV2ROazF4a0ptdWFOZE5JNGVoX3p3dWRtLVJIRGk5R3d1YkF1M2dCUjBlMXFyLVpVdGp2aGxNYXhUbXZuNnp6NXlCbUQ4enJxYUN6VHBqZ09vYmNNTElfQ1Z1S3JRd2EwQVlOSzVGQnBiSkFzcFR5dG42YlZoendLY2VIMw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "6048fbb1",
+    "decision": "reject",
+    "reason": "Driver commentary, no Bahrain or GCC event",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Haas explain Hulkenberg's impact ahead of his 200th GP - Formula 1",
+        "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPYzQxemMxTXB3UGxTb0FCV0FNRkZHaHROOEZkM2oxWWstdnJkRWdUQUhZbWIzRmRLZG1aRUFMZks4YVVIVS1aN1lXTXd3eTNmVDlOSEMyY2hHU0txdTBYUWZlSUJobEFOTHdPbUNqNEFreXhlY2pub3NiX1Jlc2thWEUtSk9wNzAzLWZhWVZFVTA1NElVS3E0VF82SkEzMDhxTktTaENqdDBFNkJhdGZXVmM5Q3RxeXBpTmlrOFhES1RDVUdhbDFEcGR1Rm16dUtuOFl4cWRydG5jTF9taG1yd2VVR21GS2JzTjRWeDd4ekFOZDQtcFJwclhkWQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "8fd8479d",
+    "decision": "reject",
+    "reason": "Driver commentary, no Bahrain or GCC event",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "‘10 years ago I’d be panicking’ – Vettel unfazed by lack of mileage ahead of Aston Martin debut - Formula 1",
+        "source_url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNbldZSmdXLWZ3d3E5Ymp2d3FURjBTYjF4ZW5MZmFQNkthbGFTTUN5RzVHSnFhM0MwTzFtSnA0NzRIQW40eWRudmx4S1EzdTBCTXZMY2hTWXJRWWJ1ejg4d0pRT1JYUy1jaktDM0FhdVlOVGpTTEl0ZXJndS1uT1AwQXNveXVyeThhOXhiLXVrMHRfbV9UVzV3Z29ETlpIOWN6SktNTWVhTjFxZkVMRzV2bjZEYkJkZWZEYW9ydl82VHdaeGNiSFdOSTR1elR4QThydHFjYlowRjdhSlJ1Ulh1V1c4ZXVSQ1BYekhJY3NIRXJxZnc4R0dFVndjX3hQR0ladzl6X0t6eEVlTFpQQ0l0YkdEQmI?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "8aeb8d48",
+    "decision": "reject",
+    "reason": "Sim racing recap with no GCC place or event",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "How Event 1 of the Sim Racing World Championship panned out - Formula 1",
+        "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZmN4enZvWHg3WmM1X3ZJeTFQZmpTM2VfVnVBTWhLb3RyVE9sc3JkN1R6ZkN2SWdXclgxNTk3dnRuV0N1NnFDcGRoZTVwWnNnckFwMHExZG1IOHhxRUd4TUx2OTMyQUhmbWNabV9oLTFhMHpDYzliRXdYaWtEYVNmX0tGcGJvT2J4OUxVa3ROTzBhQWFuTGl5N1FtYy1aSVpUY3dCNFNGUWlRWnFLaEZWYktVYl80cG5ZalhaNFpMNVdIbTIwaDNEbnNYaDFNTWE2RVQ0cTRzbWtFYml0LXNUbkY5dEc0TU9NM0NuOWdIbFVSX0VzRnc?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "0fbac0a6",
+    "decision": "approve",
+    "reason": "Positive sport news: squad chasing a cup in Dubai",
+    "category": "sport",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Falconry squad eyeing cup glory in Dubai, per Gulf Daily News (Bahrain).",
+        "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbXFJb1JRTzNiUlpwU0l0bm5fNkdsU2tBTGEwRGxHeUlBYjl1LWtzb0lDNDJTQm44TklMV3lNMm5xQThfNFd1NDhQMlRBYm93UzA1WjRTWE5jcDhpdTYxcDNxUHRZbHM1dDBaTDNFNWd4andEekN2LVpRVmR4SlNobmVIMGh3Zw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "Dubai",
+    "angle": "فريق الصقور يطارد الكأس في دبي، وأنتم وين بتشجعونهم؟"
+  },
+  {
+    "id": "bb34f38e",
+    "decision": "approve",
+    "reason": "Positive sport achievement from a Bahrain outlet",
+    "category": "sport",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Marshals Club celebrates BMF success, per Gulf Daily News (Bahrain).",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pNHRhQTNFTWNTVTFwNThWWEJSNEtPZDJJNnl0bFJtYnBhZ095X2M2U3RxMGpUUzRCZ2s2R1poR0hTMm9SZEFEcGlkVnVqcm1wUlBj?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "نادي المارشالز يحتفل بإنجاز جديد، التفاصيل بالبايو"
+  },
+  {
+    "id": "db66b0f3",
+    "decision": "reject",
+    "reason": "Royal figure is the subject; patronage-led news",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "سمو الشيخ عيسى بن سلمان بن حـمـد يشهد ختام فعـاليات ومنافسات مـهـرجــان العيـد الوطنـي وانطــلاقـة بطــولة البحــرين الــدوليـة - أخبار الخليج",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14NWh5amxuNm9RV2QyWEJuZmlDYm93cUl0bkp3TWs5RXhQZWVlbktrcndYalRKODVGQ2RKSlU5MmpkeW41ZkV0bHFGYjBwZmlnTHdMeHFCS3pYaFV6T0E?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "172eb481",
+    "decision": "approve",
+    "reason": "Positive event news: sponsorship renewal for Bahrain Grand Prix",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 2,
+    "facts": [
+      {
+        "fact": "Gulf Air renews title partnership for the Bahrain Grand Prix.",
+        "source_url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNOXFOLWVPcEJBNHBjclo0Y1VuZ05YdXZfdi1sWVZTUW1pbGhBSk1aX1YzdjF1c2hlSE1IdlFocmtGelpmZFU1UXVBVUpWdnNDdWRzTjB0M2Vha3RWVWRlTV91YkxZa0FfNjRUOWRuOThtalNQbmd1a25sazNKZUZ3c3BQaU5IVVY2S3VHV04wVFFnWXdtdUFMT0lkUkFybkJmelN1ZWFwSzZSMjFBZXhMSkZXanpSMzNRYlBxOXhGM1NRc1BVT3laZHdjWGRPcWdwaVI3SnUtNTFvNG5xSXRFN3Z5OGhMSVhJNC0tb05nR2ZwY1B0aVpnblhKRDF0d2xlM3hGR0JuSHFaMVdadnNnWTIwaw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "الجائزة الكبرى تكمل مع طيران الخليج، التفاصيل بالبايو"
+  },
+  {
+    "id": "391e439a",
+    "decision": "approve",
+    "reason": "Positive Qatar event recap: Doha Tattoo 2026 concluded",
+    "category": "event",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Doha Tattoo 2026 concluded on a high note, per The Peninsula Qatar.",
+        "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa1FoNTFWbnJ3Ul9jck5KYkRvM0ZfZjh4VF9QaWttcTRVVTRxTDR6OS1qQ21obDNRS3JwaDc3MHN5THRQLWU5R3RZVksxVERQdExlcDFDOEdkX3BWNkRyc0JGLXc5RFNUSzJEcVZjc0FzMGtGdmRNbkpPUE5vX05uVGRIc1BhR0xYdDlNWFFFSzYtUQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "Doha",
+    "angle": "دوحة تاتو 2026 يختتم بروح عالية، التفاصيل بالبايو"
+  },
+  {
+    "id": "6886a1de",
+    "decision": "reject",
+    "reason": "Celebrity gossip and official-led announcement",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "تركي آل الشيخ يعلن عودة كريم عبد العزيز إلى المسرح - annahar.com",
+        "source_url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxPbzZFRnNSYjI4dXoyVUVhQ2FwNHliWG9PRjRWWEpsanFPb3VtczliN1VtUXlzLXpQN2JhLXRVYTRnVzVabWctQ3dkdDJORTlJMUVDcWx0bndIUklTdDZaREU3MFZGVVlpUjVYUUNIOHpyTDdtTXkxY1lzcFJOclFGOTUxcVE4ZDVrcDJuM01KWnpkWU5LUnpHTUxIM0YzT0R0Ui1XLXJPejRHZFJmbVNkUXVDRGdpZDdBZTNiVjVuS25Pdy1xQlRneHA3S0RRcjFCTVVQSWdNMERVWmRfWWFzMndoOUZWRWkxa0dFUHJVNW1sYndCdGZuUGtONS1XNGpGMzQzOEpVRmhBVFFuXzdPWHF4VHhPWEt6T0NfLWhZZU1sbXdveUpoZDRYdGtfOUs0Sk9NNk03RmtzNnQtYmxDVElyYTVqVVdOR2tjVDJHSEtBTEt6aFg2a1VDMERyWlNVejV6U1c3bTBMWm1OSHhTVG85RGpCOFRQVmxaSU1lWHNtTXdiVnIwanZla2pOZHRNdXZmeXYzb1VsY2daOGl3cjk3SnJVUjZwZTAxWVVBdVBCMTljWHF6TGlqUzB4dzB6ZEFFSDFSTU0yYW5RZkpWNThuQzFVOFNPTmlIeURWYjNHRk92MkZsQVQ3QTFOLVNr?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "d0719174",
+    "decision": "approve",
+    "reason": "Concert lineup announcement at Riyadh Season; positive cultural event, no red-line topics",
+    "category": "art",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "جورج وسوف يجدد لقاءه بجمهور موسم الرياض في خامس مشاركاته",
+        "source_url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxQcklvWlBzQXVlbEM1V25OQUx6MkxpTWZnSVc1TjhFT21WZDZyN3ZoU3ZfazVvZDZaVF9SaGRjVDVDRV90U1NKZlZrOF9JcGk3cWdfd3F0dE1LYmlRYVBuRkxDUDYtcFZ2NUZ6aHBSSDZSRDFhZzhnelFoOW42RWNXejQ3bGFLV19sb3lsTmRRZl9tN215Sk9RREZvNUhWQ0pMRWhad19Db1RNclhrVWlvVHpoUW1kdl9NcDFtamFMWmlnNW1Lc3ZNbmhqZFQzbWp0aUdYdkJfZkJXWmhZY3lIYU1QNlB0TDVneTQ0dXlXRjRLQ0p5R3NYV1VvaHZtSzR5bUJ0b2VuY2ZsZTdGeXRiRlIxX2NzcFdsLThfdlJudTJqVkppdUh3b2JJSkl5MFJCVnBGRVZjSTJYb3hCSzRSdHctSENDQjAxN0dGNms0MEhQWkRJTlphblJRc3Awa2doUW5IbDdBa2l0aWdXbFVNaWRVX0h5NjJ3cmlzaXZSY21ua1ZScS01SWw2U0pGQnZLTFVqamVfVVlvNmlvY1dGTndmTTNJQ1lwbm9yb21uVkhZTkpEZzFmWUFOVnBjWUIyQnVocG9BUGg4QTVYb1B0ZlpuNkFRTEVXUnYzamwxWVFIOXB2VmhYSTV4NkFfLU1GbzllUWhYcGZQTm1OcGtTWXZOZXBKb0UwQlBjT1ZWNm9BU29WVWhoY01IOXdhQVJfMjRBajVqeUZJTWQzZm5GVXlrWmZCRkxkMExBTXFHVW1zTjk1Y0hXdGJRbUNqNU5aU3MwSGsyR1o0VHpIamhQN2lQN2JNWW1HY3pWZTRESWdpc0tLQVhSZXVGZFEzVm9ueWJ4MnFxdzJpaktWUGQ0WVIzVW5oNDJBdkx4VnlEcGNiMnZIelpocg?oc=5"
+      },
+      {
+        "fact": "صلاح الكردي يستعيد دويتو إليسا وفضل شاكر",
+        "source_url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxQcklvWlBzQXVlbEM1V25OQUx6MkxpTWZnSVc1TjhFT21WZDZyN3ZoU3ZfazVvZDZaVF9SaGRjVDVDRV90U1NKZlZrOF9JcGk3cWdfd3F0dE1LYmlRYVBuRkxDUDYtcFZ2NUZ6aHBSSDZSRDFhZzhnelFoOW42RWNXejQ3bGFLV19sb3lsTmRRZl9tN215Sk9RREZvNUhWQ0pMRWhad19Db1RNclhrVWlvVHpoUW1kdl9NcDFtamFMWmlnNW1Lc3ZNbmhqZFQzbWp0aUdYdkJfZkJXWmhZY3lIYU1QNlB0TDVneTQ0dXlXRjRLQ0p5R3NYV1VvaHZtSzR5bUJ0b2VuY2ZsZTdGeXRiRlIxX2NzcFdsLThfdlJudTJqVkppdUh3b2JJSkl5MFJCVnBGRVZjSTJYb3hCSzRSdHctSENDQjAxN0dGNms0MEhQWkRJTlphblJRc3Awa2doUW5IbDdBa2l0aWdXbFVNaWRVX0h5NjJ3cmlzaXZSY21ua1ZScS01SWw2U0pGQnZLTFVqamVfVVlvNmlvY1dGTndmTTNJQ1lwbm9yb21uVkhZTkpEZzFmWUFOVnBjWUIyQnVocG9BUGg4QTVYb1B0ZlpuNkFRTEVXUnYzamwxWVFIOXB2VmhYSTV4NkFfLU1GbzllUWhYcGZQTm1OcGtTWXZOZXBKb0UwQlBjT1ZWNm9BU29WVWhoY01IOXdhQVJfMjRBajVqeUZJTWQzZm5GVXlrWmZCRkxkMExBTXFHVW1zTjk1Y0hXdGJRbUNqNU5aU3MwSGsyR1o0VHpIamhQN2lQN2JNWW1HY3pWZTRESWdpc0tLQVhSZXVGZFEzVm9ueWJ4MnFxdzJpaktWUGQ0WVIzVW5oNDJBdkx4VnlEcGNiMnZIelpocg?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "موسم الرياض",
+    "angle": "جورج وسوف يرجع لموسم الرياض للمرة الخامسة.. وين تحجز لسهرتك؟"
+  },
+  {
+    "id": "d2e3c567",
+    "decision": "reject",
+    "reason": "Generic media index page, no specific event or achievement",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "MENA Broadcast, Media Technology & Satellite News - BroadcastPro ME",
+        "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTXByeW1vZXkyWlQ0THJMbEx6OWplcWZ5WTBPY0d1dWM4U0w0bmpOZmNLdEgzbDhmOUxrRWI0NUdwbl9rMVpMb0ZyOXJMQUpCTVNIUDQ0bm5EUkxCYnYwbWR3ZnhxbThvbjM0Y0J1RjBVVUJpYU1sc3Y0eHRDSFRmZ28xZ3hZYU5GTEpBUUVzbzlqcTlrazNsSXJfZGRtLVZIVlJjeXI1eEFaaXpmdUNV?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "89d7e00c",
+    "decision": "approve",
+    "reason": "Qatar National Day nationwide heritage activities; positive cultural news, no red-line topics",
+    "category": "heritage",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Nationwide activities bring Qatar's heritage and national pride to life at QND",
+        "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNm5MaTAxc2Q2VmE4ZWxOR2YtX2NuSUNMNFFSY3VWdno0aFNkRmd0ZTFNRklYY1RLTk5YUGdzd3ZkS2U0WGg4ZGpWWlNJMnlZaTdoUGkwX1hxQkV1VEdwWjczUEdxMWNRTEFvV05xQnZEa0Ita1Y1ZXN5ZktrdWJqcVd2WkllMTVtNlZoeG1CalJLanY2cUZTMVlyX2RkdnVoRzBpVG8yelFEU1R3dmNzRmhrTk5OcmZIX2RjaS1raEZ0Zlph?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "قطر تحتفل بتراثها في فعاليات وطنية تعيش فيها الروح.. التفاصيل بالبايو"
+  },
+  {
+    "id": "b61405e9",
+    "decision": "approve",
+    "reason": "Dubai Miracle Garden special event today; dated, verifiable, positive family outing",
+    "category": "event",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Dubai Miracle Garden holds a special Christmas celebration on December 19",
+        "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV3oyWnN0Q1VfUk52MFBId1gweFVOQVlqRDE3RWNDVTdzZDJyN3BOYTQ2ai1BSzRONGNEdGJoYjE3R2Z0V2ZSTjU5NE9vV2NhSGRjYklscmx2M2U3N21ockhjNlZJaGpWUzJJZHl2ZlVJLWI2OGdTbEloOXZHcHFUTi14cTRLZTJmTnFpMm11NDlKekNFX0tJQk9ZSDNWSmNlVXV4d3NFbkxOMUpJczJBdEpEQzZJZmV1Tk130gHDAUFVX3lxTE1GMjdrV2l2dkE4cVVocm4tblF4N0lNQlhtdFhSMDFCOUtmSURaeHo4ZDk3cDNDZDYyaDZvVS1rVGVWYmRCOVdoLWl3amplX3Y2dFdlSGEyemRPaTk1ODhSNVVVbEhaS3lPX1RBdVl4TDJ6UWZLZEFDcFlLTURXVTRmby1uWUpVb3c1UUo4cnhFY05iWFJ0UDBIOUpLczlmMFhYVWxtNlo2TmRPU252YV84b0dNUEV1WjJFS3VvdkJXcG12QQ?oc=5"
+      },
+      {
+        "fact": "Tickets are priced at Dh30 for the celebration",
+        "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV3oyWnN0Q1VfUk52MFBId1gweFVOQVlqRDE3RWNDVTdzZDJyN3BOYTQ2ai1BSzRONGNEdGJoYjE3R2Z0V2ZSTjU5NE9vV2NhSGRjYklscmx2M2U3N21ockhjNlZJaGpWUzJJZHl2ZlVJLWI2OGdTbEloOXZHcHFUTi14cTRLZTJmTnFpMm11NDlKekNFX0tJQk9ZSDNWSmNlVXV4d3NFbkxOMUpJczJBdEpEQzZJZmV1Tk130gHDAUFVX3lxTE1GMjdrV2l2dkE4cVVocm4tblF4N0lNQlhtdFhSMDFCOUtmSURaeHo4ZDk3cDNDZDYyaDZvVS1rVGVWYmRCOVdoLWl3amplX3Y2dFdlSGEyemRPaTk1ODhSNVVVbEhaS3lPX1RBdVl4TDJ6UWZLZEFDcFlLTURXVTRmby1uWUpVb3c1UUo4cnhFY05iWFJ0UDBIOUpLczlmMFhYVWxtNlo2TmRPU252YV84b0dNUEV1WjJFS3VvdkJXcG12QQ?oc=5"
+      }
+    ],
+    "event_date": "2026-12-19",
+    "venue": "Dubai Miracle Garden",
+    "angle": "حديقة الأعاجيب بدبي تحتفل بالكريسماس اليوم.. بـ30 درهم بس؟"
+  },
+  {
+    "id": "a4c3e822",
+    "decision": "approve",
+    "reason": "Saudi creativity festival announced for 2027; positive arts news, no date detail",
+    "category": "art",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Athar – Saudi Festival of Creativity is scheduled for 2027",
+        "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNDg1Y0hPMnZCaTdmekFZZFRtc2ZZakE5M1AyREl1RWRNVlFIVnlRclo0eXhVQ09CUlpNbXhsQlRNc0lHQnJReFVLSWVIM0Jhd1ZXamJQYnpaaExLZjVscUp1UkU2dHVXWXVROVRvREpUOV8xMWM2c2o5dFg4bTZna3lB?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "مهرجان أثر للإبداع السعودي جاي في 2027.. تابعونا عشان ما يفوتكم"
+  },
+  {
+    "id": "1714981e",
+    "decision": "reject",
+    "reason": "Generic travel listicle, no verifiable GCC event",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "The Future of Travel: 10 Countries to Watch Before Everyone Else Does (Video) - Raleigh News & Observer",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wVEkzQzNzZGp6RHVGeHNqU0ZLWVkzbnhnM2ZLVmkzanBLZmlvTl85dmc5dURmbFEtdVBob2p4blN0LXZjeTlXUTUxbWJLT25XZ0dZcHFJeUpqN0Y0UHBYZlZIX0dHaVB1VHpGUWstcE5mdw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "7bb70c74",
+    "decision": "reject",
+    "reason": "Country and location unclear; cannot verify GCC scope",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "«الريادة للبنات» يحتفي باليوم الوطني بفعاليات تراثية وثقافية - حال الخليج",
+        "source_url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPOHlDZ1JiZG5vYTFwZzJ2NS1GdmhRTWo3M2M4aHdrSXIxb1RBXzQ3UnZmQmNYQWdiNVRIdy0zalVHV0hMZF90OGQwbHhjYTZTY3RTNXJBWVlhVkowWVB0bFhZSmFsNE1rSlViVG5BeDN3NE1ib0o0cDNDaU8tZzVfVzhIbFpma1VWejV4dms0WmpRV1hmdkdTZ19KdU5hY2Vvb0pfQmpWYTlYbGs3XzRiV1dvWi00YklmZGNya3VGWFc2Qk9wRjVjcFBJcnlXXzM1TklwelRjZ3A1Z29jV1M4VWpIajFNZzZNTTVqVjZpb0JWWE0wMGlzM05xV3hnbk40X054bV96MUxrMDdvamxIczhZalVvY1ZQaEpyY3JWdU5FaUE1VXI5TWhMb1lHV1RwOTlYamVVQ3JNWnh3WnJBbFViWDEzeW1oTjVNZ2p2dUlVazJGWkwwUXNjbTQ4bVRaRHphb0NJY0EtQlRMM1NKaG1GV1dmTEVHX2UzUzlVdy1jaWYtLWY3SHZkdk1vbFJzRm1XOE5nSElLRnBpemZEeU9lQ1RZSlRlYnEyUUQ3cVVrQWo2RkRXZDh4SEotZUN1aWJLRGVjZFhDbmpMZmg5b2p3R2pMbEthNXVnMU5OcmNTYVl1YXFHdmdXYi1MblpRVXNqMmRB0gFSQVVfeXFMTzZxTWlpZlAzdWhubUN1ejRHSUxGcENvYUZ0d2tVLW9vZTYyNDVEbkFKQTJxU0FCVnhzU1E3a0I2LWZ1anFpMUpweEdrU21PTEE5Zw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "8e1f6440",
+    "decision": "reject",
+    "reason": "Outside GCC scope (US theme park)",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Disneyland’s Bold New Tomorrowland & The Future of Autopia - MiceChat",
+        "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT200WWtBR21PQ2RYWXpRdEoxSjlTSWR2dWhOSjBOa0JoUEwwLXdsMW5NU243MGFvWUtNZldkMHdfbjZGOE53LUM5d3BHYUJzMjZTMEg5cEN4c1ZycFBnZS1TZzNweXdCSFdZdlk4SThjMld6V0RWdFBZNE5UWFB3bE1DWnVPR0Q2RWJsam5ITDJGQQ?oc=5"
+      }
+    ]
+  }
+]

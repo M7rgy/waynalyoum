@@ -1,0 +1,350 @@
+{
+  "date": "2026-12-19",
+  "posts": [
+    {
+      "post_id": "D52-01",
+      "format": "story",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "10:00",
+      "topic_key": "marshals-club-bmf-success",
+      "title_internal": "Marshals Club celebrates BMF success",
+      "hook": "نادي المارشالز يحتفل بنجاح BMF",
+      "frames": [
+        {
+          "n": 1,
+          "text": "نادي المارشالز يحتفل بنجاح BMF 🎉",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "golden confetti falling over a clean modern Bahrain skyline, sunrise, cinematic, photorealistic, 35mm, warm golden light, pearl white, deep sea blue and sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "إنجاز رياضي جديد من البحرين 🇧🇭\nالتفاصيل في الرابط بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "silhouette of a sports trophy on a table against a turquoise sea window, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, sunset coral and sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "تتابعون الأخبار الرياضية في البحرين؟\nقولوا لنا من تشجعون",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: أتابع الرياضة المحلية دايم / أحيانًا",
+          "visual_prompt": "empty stadium seats at golden hour, Bahrain, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and palm green, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "نادي المارشالز يحتفل بنجاح BMF 🎉\nإنجاز رياضي جديد من البحرين.\nالتفاصيل في الرابط بالبايو.\nمن تشجعون؟ قولوا لنا.\n#وين_اليوم #البحرين #إيجابية_البحرين",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#إيجابية_البحرين"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "golden confetti falling over a clean modern Bahrain skyline, sunrise, cinematic, photorealistic, 35mm, warm golden light, pearl white, deep sea blue and sand gold, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "sports trophy golden light",
+        "confetti celebration slow motion",
+        "Bahrain skyline sunrise"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pNHRhQTNFTWNTVTFwNThWWEJSNEtPZDJJNnl0bFJtYnBhZ095X2M2U3RxMGpUUzRCZ2s2R1poR0hTMm9SZEFEcGlkVnVqcm1wUlBj?oc=5"
+      ]
+    },
+    {
+      "post_id": "D52-02",
+      "format": "story",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "12:00",
+      "topic_key": "wassouf-riyadh-season-fifth-participation",
+      "title_internal": "George Wassouf returns to Riyadh Season",
+      "hook": "السعودية: جورج وسوف يرجع لموسم الرياض",
+      "frames": [
+        {
+          "n": 1,
+          "text": "جورج وسوف يرجع لموسم الرياض 🎤",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "empty concert stage with warm spotlights and haze, Riyadh, dusk, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sunset coral, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "الرياض – السعودية\nفي خامس مشاركاته مع جمهور «موسم الرياض»",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "Riyadh modern skyline at sunset from a distance, cinematic, photorealistic, 35mm, warm golden light, sand gold and sunset coral, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "تراها سهرة تستاهل!\nمن بياخذ ربعه معه؟ التفاصيل بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: بحضر السهرة / ما أقدر هالمرة",
+          "visual_prompt": "crowd out of focus with raised glowing phone lights seen from behind, Riyadh, night, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sand gold, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "السعودية: جورج وسوف يرجع لموسم الرياض 🎤\nفي خامس مشاركاته مع جمهور «موسم الرياض».\nالتفاصيل في الرابط بالبايو.\nمن بياخذ ربعه معه؟\n#وين_اليوم #البحرين #السعودية #الخليج",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#السعودية",
+        "#الخليج"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "empty concert stage with warm spotlights and haze, Riyadh, dusk, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sunset coral, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "concert stage lights empty",
+        "Riyadh skyline sunset",
+        "crowd phone lights from behind"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiqAVBVV95cUxQcklvWlBzQXVlbEM1V25OQUx6MkxpTWZnSVc1TjhFT21WZDZyN3ZoU3ZfazVvZDZaVF9SaGRjVDVDRV90U1NKZlZrOF9JcGk3cWdfd3F0dE1LYmlRYVBuRkxDUDYtcFZ2NUZ6aHBSSDZSRDFhZzhnelFoOW42RWNXejQ3bGFLV19sb3lsTmRRZl9tN215Sk9RREZvNUhWQ0pMRWhad19Db1RNclhrVWlvVHpoUW1kdl9NcDFtamFMWmlnNW1Lc3ZNbmhqZFQzbWp0aUdYdkJfZkJXWmhZY3lIYU1QNlB0TDVneTQ0dXlXRjRLQ0p5R3NYV1VvaHZtSzR5bUJ0b2VuY2ZsZTdGeXRiRlIxX2NzcFdsLThfdlJudTJqVkppdUh3b2JJSkl5MFJCVnBGRVZjSTJYb3hCSzRSdHctSENDQjAxN0dGNms0MEhQWkRJTlphblJRc3Awa2doUW5IbDdBa2l0aWdXbFVNaWRVX0h5NjJ3cmlzaXZSY21ua1ZScS01SWw2U0pGQnZLTFVqamVfVVlvNmlvY1dGTndmTTNJQ1lwbm9yb21uVkhZTkpEZzFmWUFOVnBjWUIyQnVocG9BUGg4QTVYb1B0ZlpuNkFRTEVXUnYzamwxWVFIOXB2VmhYSTV4NkFfLU1GbzllUWhYcGZQTm1OcGtTWXZOZXBKb0UwQlBjT1ZWNm9BU29WVWhoY01IOXdhQVJfMjRBajVqeUZJTWQzZm5GVXlrWmZCRkxkMExBTXFHVW1zTjk1Y0hXdGJRbUNqNU5aU3MwSGsyR1o0VHpIamhQN2lQN2JNWW1HY3pWZTRESWdpc0tLQVhSZXVGZFEzVm9ueWJ4MnFxdzJpaktWUGQ0WVIzVW5oNDJBdkx4VnlEcGNiMnZIelpocg?oc=5"
+      ]
+    },
+    {
+      "post_id": "D52-04",
+      "format": "carousel",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "16:00",
+      "topic_key": "dubai-miracle-garden-christmas-19-dec-2026",
+      "title_internal": "Dubai Miracle Garden Christmas celebration Dec 19",
+      "hook": "دبي: احتفال كريسماس بـ30 درهم؟",
+      "slides": [
+        {
+          "n": 1,
+          "headline": "دبي: احتفال كريسماس بـ30 درهم؟",
+          "body": "19 ديسمبر.. اسحب وشوف وين",
+          "visual_prompt": "colorful floral sculptures with warm festive lights, Dubai, golden hour, cinematic, photorealistic, 35mm, warm golden light, pearl white, palm green and sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "«Dubai Miracle Garden»",
+          "body": "الحديقة تقيم احتفال خاص بالكريسماس في دبي.",
+          "visual_prompt": "flower-covered archway in a garden at golden hour, Dubai, cinematic, photorealistic, 35mm, warm golden light, palm green and sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "التاريخ: 19 ديسمبر",
+          "body": "الاحتفال الخاص بتاريخ 19 ديسمبر.",
+          "visual_prompt": "close-up of festive string lights among flowers at dusk, Dubai, cinematic, photorealistic, 35mm, warm golden light, sand gold and palm green, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "التذكرة: 30 درهم",
+          "body": "سعر التذكرة للاحتفال 30 درهم.",
+          "visual_prompt": "hand holding a blank paper ticket in front of a blurred flower garden, Dubai, golden hour, cinematic, photorealistic, 35mm, warm golden light, pearl white and sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "المكان: دبي",
+          "body": "حديقة الأعاجيب بدبي، الإمارات.",
+          "visual_prompt": "wide view of a flower garden with modern Dubai skyline in the background, golden hour, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and palm green, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "كيف تحجز؟",
+          "body": "التفاصيل في الرابط بالبايو.",
+          "visual_prompt": "hand holding a phone at a garden entrance, blurred flowers behind, Dubai, golden hour, cinematic, photorealistic, 35mm, warm golden light, pearl white and sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 7,
+          "headline": "احفظ المنشور وشاركه مع ربعك",
+          "body": "لا يفوتك الويكند في دبي!",
+          "visual_prompt": "festive garden path glowing with warm lights seen from behind, Dubai, dusk, cinematic, photorealistic, 35mm, warm golden light, sand gold and palm green, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "caption_instagram": "دبي: احتفال كريسماس بـ30 درهم؟ 🎄\n«Dubai Miracle Garden» يقيم احتفالاً خاصاً بالكريسماس.\nالتاريخ: 19 ديسمبر.\nالتذكرة: 30 درهم.\nكيف تحجز؟ التفاصيل في الرابط بالبايو.\nاحفظ المنشور وشاركه مع ربعك.\n#وين_اليوم #البحرين #الامارات #ويكند #الخليج",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#الامارات",
+        "#ويكند",
+        "#الخليج"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "colorful floral sculptures with warm festive lights, Dubai, golden hour, cinematic, photorealistic, 35mm, warm golden light, pearl white, palm green and sunset coral, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "Dubai Miracle Garden flowers",
+        "festive lights garden dusk",
+        "flower sculptures golden hour"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV3oyWnN0Q1VfUk52MFBId1gweFVOQVlqRDE3RWNDVTdzZDJyN3BOYTQ2ai1BSzRONGNEdGJoYjE3R2Z0V2ZSTjU5NE9vV2NhSGRjYklscmx2M2U3N21ockhjNlZJaGpWUzJJZHl2ZlVJLWI2OGdTbEloOXZHcHFUTi14cTRLZTJmTnFpMm11NDlKekNFX0tJQk9ZSDNWSmNlVXV4d3NFbkxOMUpJczJBdEpEQzZJZmV1Tk130gHDAUFVX3lxTE1GMjdrV2l2dkE4cVVocm4tblF4N0lNQlhtdFhSMDFCOUtmSURaeHo4ZDk3cDNDZDYyaDZvVS1rVGVWYmRCOVdoLWl3amplX3Y2dFdlSGEyemRPaTk1ODhSNVVVbEhaS3lPX1RBdVl4TDJ6UWZLZEFDcFlLTURXVTRmby1uWUpVb3c1UUo4cnhFY05iWFJ0UDBIOUpLczlmMFhYVWxtNlo2TmRPU252YV84b0dNUEV1WjJFS3VvdkJXcG12QQ?oc=5"
+      ]
+    },
+    {
+      "post_id": "D52-06",
+      "format": "reel",
+      "region": "bahrain",
+      "post_type": "info",
+      "platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "time_local": "20:30",
+      "topic_key": "what-does-bahrain-sound-like",
+      "title_internal": "What does Bahrain sound like?",
+      "hook": "شنو صوت البحرين؟ 🎧",
+      "script": [
+        {
+          "t": "0-4s",
+          "on_screen": "شنو صوت البحرين؟ 🎧",
+          "vo": "شنو صوت البحرين؟",
+          "visual": "Hands putting on headphones, soft golden light, Bahrain coastline blurred behind, no faces"
+        },
+        {
+          "t": "4-10s",
+          "on_screen": "مقال يسأل نفس السؤال\nمقال عن صوت البحرين",
+          "vo": "فيه مقال كامل يسأل نفس السؤال عن البحرين.",
+          "visual": "Slow pan over a phone screen held by a hand, blurred sea in the background"
+        },
+        {
+          "t": "10-16s",
+          "on_screen": "موج؟ سوق؟ ذكريات؟",
+          "vo": "موج البحر؟ أو زحمة السوق؟ كل واحد وله جواب.",
+          "visual": "Waves rolling on turquoise water at golden hour; crowd silhouettes out of focus in a market lane"
+        },
+        {
+          "t": "16-23s",
+          "on_screen": "كل واحد يسمعها بطريقته",
+          "vo": "وكل واحد يسمع البحرين بطريقته.",
+          "visual": "Dhow sails moving gently at sunset, heritage stone wall textures in close-up"
+        },
+        {
+          "t": "23-29s",
+          "on_screen": "«What Does Bahrain Sound Like?»\nعنوان المقال",
+          "vo": "عنوان المقال: What Does Bahrain Sound Like؟",
+          "visual": "Hand scrolling an article on a phone, warm light, skyline blurred behind"
+        },
+        {
+          "t": "29-35s",
+          "on_screen": "احفظ الفيديو 🔖\nالرابط في البايو",
+          "vo": "احفظ الفيديو وقل لنا: شنو صوت البحرين بالنسبة لك؟ الرابط بالبايو.",
+          "visual": "Golden hour Bahrain skyline slowly fading to pearl white"
+        }
+      ],
+      "caption_instagram": "شنو صوت البحرين؟ 🎧\nمقال بعنوان «What Does Bahrain Sound Like?» يسأل هالسؤال.\nموج؟ سوق؟ ذكريات؟\nقولوا لنا: شنو صوتها بالنسبة لكم؟\nالمقال في الرابط بالبايو.\n#وين_اليوم #البحرين #إيجابية_البحرين #Bahrain",
+      "caption_tiktok": "شنو صوت البحرين؟ 🎧 مقال بعنوان «What Does Bahrain Sound Like?» يسأل هالسؤال. قولوا لنا جوابكم! الرابط بالبايو #وين_اليوم #البحرين #Bahrain",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#إيجابية_البحرين",
+        "#Bahrain"
+      ],
+      "audio_suggestion": "ambient lo-fi with soft oud and gentle sea-wave textures, calm khaleeji vibe",
+      "visual_prompts": [
+        "hands putting on headphones in front of a blurred turquoise Bahrain coastline, golden hour, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sand gold, no people faces, no text, no logos --ar 9:16",
+        "dhow sails at sunset over calm water, Bahrain, cinematic, photorealistic, 35mm, warm golden light, sunset coral and deep sea blue, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "headphones golden hour sea",
+        "dhow sail sunset",
+        "ocean waves turquoise slow motion",
+        "traditional market lane blurred crowd",
+        "hand scrolling phone article"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxZUJ0TngyNkZjVVE3SnQ5WU82RUFDdV96Q2VSRUhPYUY2d0lmbkFIbzlPd1ZWekl4QUFWbmVhSTBQU3JDbDZuZXVZanpsQ0NvamVLQXh3Y3dEWmIyVVlEdXQ5clB1cUVWMXBlSXJLeElZejREcW5PaA?oc=5"
+      ]
+    },
+    {
+      "post_id": "D52-07",
+      "format": "story",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "21:30",
+      "topic_key": "doha-tattoo-2026-wrap",
+      "title_internal": "Doha Tattoo 2026 concludes",
+      "hook": "قطر: «Doha Tattoo 2026» يختتم بأجواء عالية",
+      "frames": [
+        {
+          "n": 1,
+          "text": "قطر – الدوحة\n«Doha Tattoo 2026» يختتم بأجواء عالية 🎨",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "modern Doha skyline at dusk with warm light on the water, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sunset coral, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "ختام حلو للنسخة 2026\nالتفاصيل في الرابط بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "artistic hands holding a brush over a canvas in a studio, warm light, Doha, cinematic, photorealistic, 35mm, warm golden light, pearl white and sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "تتابعون فعاليات الدوحة؟\nقولوا لنا وش تبون نغطي",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "Poll: فنون / رياضة / مطاعم",
+          "visual_prompt": "Doha waterfront promenade at golden hour seen from behind, cinematic, photorealistic, 35mm, warm golden light, turquoise water and sand gold, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "قطر – الدوحة: «Doha Tattoo 2026» يختتم بأجواء عالية 🎨\nختام حلو للنسخة 2026.\nالتفاصيل في الرابط بالبايو.\nوش تبون نغطي بعد؟\n#وين_اليوم #البحرين #قطر #الخليج",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#قطر",
+        "#الخليج"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "modern Doha skyline at dusk with warm light on the water, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sunset coral, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "Doha skyline dusk",
+        "artist hands painting studio",
+        "Doha corniche golden hour"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa1FoNTFWbnJ3Ul9jck5KYkRvM0ZfZjh4VF9QaWttcTRVVTRxTDR6OS1qQ21obDNRS3JwaDc3MHN5THRQLWU5R3RZVksxVERQdExlcDFDOEdkX3BWNkRyc0JGLXc5RFNUSzJEcVZjc0FzMGtGdmRNbkpPUE5vX05uVGRIc1BhR0xYdDlNWFFFSzYtUQ?oc=5"
+      ]
+    }
+  ],
+  "day_theme": "sports & achievements / week recap (applies to the Bahrain posts)",
+  "held_topics": [
+    {
+      "topic": "Gulf Air renews Bahrain Grand Prix partnership",
+      "reason": "unverified names: ['جائزة البحرين الكبرى']"
+    }
+  ]
+}
