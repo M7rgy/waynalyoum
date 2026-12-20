@@ -1,0 +1,129 @@
+[
+  {
+    "post_id": "D53-01",
+    "platform": "instagram",
+    "format": "story",
+    "schedule_utc": "2026-12-20T07:00:00Z",
+    "time_local": "10:00",
+    "content": "",
+    "assets": [
+      "D53-01_1.jpg",
+      "D53-01_2.jpg",
+      "D53-01_3.jpg"
+    ],
+    "settings": {
+      "post_type": "story"
+    },
+    "manual_on_phone": false
+  },
+  {
+    "post_id": "D53-03",
+    "platform": "instagram",
+    "format": "carousel",
+    "schedule_utc": "2026-12-20T11:00:00Z",
+    "time_local": "14:00",
+    "content": "تدري كم زائر حضر «وندر فستيفال»؟ 🎡\n«وندر فستيفال» اختتم نسخته السابعة.\nوعدد الزوار وصل 120 ألف.\nكنت هناك؟ قل لنا شنو أحلى لحظة عندك.\nاحفظ البوست وشاركه مع ربعك.\n\n#وين_اليوم #البحرين #فعاليات_البحرين #Bahrain #إيجابية_البحرين",
+    "assets": [
+      "D53-03_1.jpg",
+      "D53-03_2.jpg",
+      "D53-03_3.jpg",
+      "D53-03_4.jpg",
+      "D53-03_5.jpg",
+      "D53-03_6.jpg",
+      "D53-03_7.jpg"
+    ],
+    "settings": {
+      "post_type": "post"
+    },
+    "manual_on_phone": false
+  },
+  {
+    "post_id": "D53-04",
+    "platform": "instagram",
+    "format": "carousel",
+    "schedule_utc": "2026-12-20T13:00:00Z",
+    "time_local": "16:00",
+    "content": "دبي تفكر قبل لا توصل 🤖\n«طرق دبي» تستخدم الذكاء الاصطناعي.\nتتوقع حركة 70 ألف زائر لإحدى الفعاليات.\nتقنية تخدم الزوار وتنظم الحركة.\nتتمنى تشوف نفس الفكرة في مدينتك؟ قل لنا.\nاحفظ وشارك ربعك.\n\n#وين_اليوم #البحرين #الخليج #الامارات",
+    "assets": [
+      "D53-04_1.jpg",
+      "D53-04_2.jpg",
+      "D53-04_3.jpg",
+      "D53-04_4.jpg",
+      "D53-04_5.jpg",
+      "D53-04_6.jpg",
+      "D53-04_7.jpg"
+    ],
+    "settings": {
+      "post_type": "post"
+    },
+    "manual_on_phone": false
+  },
+  {
+    "post_id": "D53-05",
+    "platform": "instagram",
+    "format": "story",
+    "schedule_utc": "2026-12-20T15:00:00Z",
+    "time_local": "18:00",
+    "content": "",
+    "assets": [
+      "D53-05_1.jpg",
+      "D53-05_2.jpg",
+      "D53-05_3.jpg"
+    ],
+    "settings": {
+      "post_type": "story"
+    },
+    "manual_on_phone": false
+  },
+  {
+    "post_id": "D53-06",
+    "platform": "instagram",
+    "format": "reel",
+    "schedule_utc": "2026-12-20T17:30:00Z",
+    "time_local": "20:30",
+    "content": "«طبقات خفية» 🎨\nالفنانة إيمان الجار تطلق عملها الفني الجديد «طبقات خفية».\nفي معرض جمعية البحرين للفنون التشكيلية.\nتعال شوف الفن البحريني من قريب.\nالتفاصيل في الرابط بالبايو.\nاحفظ وشارك ربعك.\n\n#وين_اليوم #البحرين #فعاليات_البحرين #Bahrain #إيجابية_البحرين",
+    "assets": [
+      "D53-06.mp4"
+    ],
+    "settings": {
+      "post_type": "post"
+    },
+    "manual_on_phone": false
+  },
+  {
+    "post_id": "D53-06",
+    "platform": "tiktok",
+    "format": "reel",
+    "schedule_utc": "2026-12-20T17:30:00Z",
+    "time_local": "20:30",
+    "content": "«طبقات خفية» 🎨 الفنانة إيمان الجار تطلق عملها الفني الجديد في معرض جمعية البحرين للفنون التشكيلية. التفاصيل في الرابط بالبايو.\n\n#وين_اليوم #البحرين #فعاليات_البحرين #Bahrain #إيجابية_البحرين",
+    "assets": [
+      "D53-06.mp4"
+    ],
+    "settings": {
+      "privacy_level": "PUBLIC_TO_EVERYONE",
+      "duet": true,
+      "stitch": true,
+      "comment": true,
+      "content_posting_method": "DIRECT_POST"
+    },
+    "manual_on_phone": false
+  },
+  {
+    "post_id": "D53-07",
+    "platform": "instagram",
+    "format": "story",
+    "schedule_utc": "2026-12-20T18:30:00Z",
+    "time_local": "21:30",
+    "content": "",
+    "assets": [
+      "D53-07_1.jpg",
+      "D53-07_2.jpg",
+      "D53-07_3.jpg"
+    ],
+    "settings": {
+      "post_type": "story"
+    },
+    "manual_on_phone": false
+  }
+]

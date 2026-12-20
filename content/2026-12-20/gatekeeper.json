@@ -1,0 +1,415 @@
+[
+  {
+    "id": "d5e52b8c",
+    "decision": "reject",
+    "reason": "Duplicate of the ليالي المحرّق item (810c4fd4)",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Muharraq Nights festival on the Pearling Path, December 2026 (dates TBC — check before posting)",
+        "source_url": "https://www.bahrain-confidential.com/bahrain-events-2026-guide/"
+      }
+    ]
+  },
+  {
+    "id": "ed1bf9b0",
+    "decision": "reject",
+    "reason": "Street-racing 'rempit' topic; crime-adjacent risk",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Motorsports more than just F1, 'rempit' activities, says organiser - NST Online",
+        "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd2xPUk9DR2N1X3NuSVU3V21wT3NFNWUwa0xaYjJUN0RMeVRyUHZLU05FZmFTemRZM2dYLUhjM0txSlFuMG4tZ0oyVnpzS2c2dmU5dGsyZTVZdUtEUGxTaGV2LTlmdHlfTTVNTVZ2Q20xbGU1cGRhZzJGMEQybHNrMkxMWUdRMHRkZWdydTl0alhMYk91empfVHhuX1hJYkxpM0ZXTHU1bUxXQTFwUl9BMXBKblgtNzjSAbwBQVVfeXFMTlQxWDVqTmZyUEVicHlvTUs4ZEkyRVVleXdkLUJPRVB0SjhjNDliRTFwSTI1dXd6R0JNTWxlTFZWaDBIOVpkUDk4RDBVY19BS3VKVVp5NVI3MF8wTDN2SnRQbG42SndiNzBjY3ZubFQ3VzFlTk5Tc0RmUTA1X21jTGFHXzdDSkdxNEtKNV96dEJFclRndW43cGRCdHlKclo4RjdxdWtaT19STXZybWNHMHhEODJzYkpaVFEwbzU?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "5ab6ce6e",
+    "decision": "reject",
+    "reason": "Outside Bahrain and GCC: Algerian film festival",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Syrian film among 19 entries competing at Algeria’s Oran Arab Film Festival - سانا",
+        "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mS1NvcUhKVWwzeE9HUFZoaEVIdGhYWjVRYzZmUWQ1ZXJFb25pZ2oyaV9oQnRpQkJIaEpYNi1EaUVVcHlLYlBvdXIxWWZWdWRKT3BTUVA2RQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "a44cdb9d",
+    "decision": "reject",
+    "reason": "Minister is the subject; official-participation news",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "وزير التنمية الاجتماعية يشارك في مهرجان \"هذه هي البحرين\" احتفاءً بالأعياد الوطنية - جريدة البلاد",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FR1lFazdyQU1ZQXNvSUdVVlozaFNGbm5mVjJtOWpJUGdRUk1sazR2MndOVTJKbjhMQjdOS0lJcFZGWS04S0VyVGh4V0d0dk14OEJ1OEhBTDZVdW4yeWM5aFgzdHNHSU9XQ2VZY09EV1JtUQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "9ea78421",
+    "decision": "reject",
+    "reason": "Royal figure is the subject; patronage-led headline",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "HH Shaikh Nasser leads Bahrain to silver at FEI Endurance World Championship 2026 - News of Bahrain",
+        "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOVc2Sjh3R0l3NEFBNkdNN0o2SG9meW5JTVF3YUl6emE0LXRtNjdjMzdmcTB0MEpfdmVMUjZQbXBWQlhOb2RIYnVBaWVxOEg1RDhsQS0xa2xULTF6V0tidThqT2p3NGdacDJEUjRpRm9zeE9JR25FZzRnS1NmcW51czFvMVBwbHJFa0E0LURHWlpKSS1RU1FlY1RxMUFxZG9iZU4wT3ltRU1sQmlWUUFsUUIwQ19BZDV5bnJNelpRWQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "810c4fd4",
+    "decision": "approve",
+    "reason": "Muharraq heritage-and-arts festival; cultural event, no date given",
+    "category": "art",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "«ليالي المحرّق» celebrates musical heritage and the diversity of contemporary artistic experiences.",
+        "source_url": "https://www.alayam.com/"
+      }
+    ],
+    "event_date": null,
+    "venue": "المحرّق",
+    "angle": "ليالي المحرّق: موسيقى تراثية وفنون معاصرة في قلب المحرّق. وين تروح هالويكند؟"
+  },
+  {
+    "id": "18d3cad1",
+    "decision": "approve",
+    "reason": "Verified sports result: Hidd beat Malkiya 4-0 in King's Cup",
+    "category": "sport",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Hidd beat Malkiya 4-0 in the King's Cup.",
+        "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcnVoSHZINzYxVDMtcmlzcm80NS10Q2ZQQlFfQUdaT3RyNzFhdXdFSFg3ZlRQNjFHbkNUSzMybmdPaDByWXRsWUpOY2tqZFVNaGpiX1VKVTZSNHZVd1ozOE1rWW0zZjdRYjA2UXlaQTZyVjJ5XzFkcnNkZUQ3UlRrUXRjX2c4T0lKR3k0RGRDWE9CUUNHd2o4OTVEcGxkX1QzZjZrZlI1VQ?oc=5"
+      },
+      {
+        "fact": "Mubarak Mohamed inspired the Hidd team in the win.",
+        "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcnVoSHZINzYxVDMtcmlzcm80NS10Q2ZQQlFfQUdaT3RyNzFhdXdFSFg3ZlRQNjFHbkNUSzMybmdPaDByWXRsWUpOY2tqZFVNaGpiX1VKVTZSNHZVd1ozOE1rWW0zZjdRYjA2UXlaQTZyVjJ5XzFkcnNkZUQ3UlRrUXRjX2c4T0lKR3k0RGRDWE9CUUNHd2o4OTVEcGxkX1QzZjZrZlI1VQ?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "حيد يكتسح مالكية 4-0 في كأس الملك. مين اللي يستاهل الشكر؟ عطونا رأيكم"
+  },
+  {
+    "id": "dd9a1b3d",
+    "decision": "approve",
+    "reason": "Verified league result; Muharraq stay unbeaten in league",
+    "category": "sport",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Muharraq beat Manama 104-86 in the Bahrain Basketball League.",
+        "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNTYwbDYxeXJhVWlIN0gzbW1HZkR0eVc5X080MU5IcExFRVVsUTFoRGFMRzhCMFdHcHdaM2JOTGhmMnVrMEFSTl9TaXdTWTc3YTBMRXhZMU1yYjBFU1MteTcwZHpwbE00V2VoYlc4ck9QTnY5N19lZjJvZTZzQTZaZlpvNEhpTW1DM1JZQ2ttbDhFczhRNTIwcVZEX1RTVmJjZTE1Q21NRWhIdTNfYTlXWms0LVM?oc=5"
+      },
+      {
+        "fact": "Muharraq remain unbeaten in the Bahrain Basketball League this season.",
+        "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNTYwbDYxeXJhVWlIN0gzbW1HZkR0eVc5X080MU5IcExFRVVsUTFoRGFMRzhCMFdHcHdaM2JOTGhmMnVrMEFSTl9TaXdTWTc3YTBMRXhZMU1yYjBFU1MteTcwZHpwbE00V2VoYlc4ck9QTnY5N19lZjJvZTZzQTZaZlpvNEhpTW1DM1JZQ2ttbDhFczhRNTIwcVZEX1RTVmJjZTE1Q21NRWhIdTNfYTlXWms0LVM?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "المحرق يفوز 104-86 على المنامة ويبقى بلا خسارة. الدوري وايد حامي هالموسم"
+  },
+  {
+    "id": "2062fc63",
+    "decision": "approve",
+    "reason": "Upcoming Sakhir GP F1 preview; sport, Bahrain circuit",
+    "category": "sport",
+    "region": "bahrain",
+    "risk": 2,
+    "facts": [
+      {
+        "fact": "Ricciardo says the team underachieved in Bahrain and wants to fix that before the Sakhir Grand Prix.",
+        "source_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNmxVOXpuWEoxMFc3VmhPZmtxZFhWZU1wczEyaHh5UkVNSE5rYjdCU0otUFlxZ0laRTlsclFRVXFuT1VxbXA0UldyRXBvMW9QTTVDRUQwNHR4dUJRcTVYR2NNYjB4TU9YTVdYVmpTNDFmd1VBbHYyNC16bF9SUG9QOXJYSUpXRDVLb21JSHBMUE1kQXg0d3g4WkU0a1lnRzhpZUhvczhnTHdYcnE2MV9vQVZFbXpaRDBOb1BzZnZNcmsyRzRkQjVjODlsNXRiWEpubEY1T3BWSXVxRWxPa29ZbnIwcExTRlBiLUtHTjJiREpWTzlJaVZuZEVB?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "Sakhir",
+    "angle": "فورمولا 1 ترجع للسخير قريب. شنو يتوقع الفريق؟ تابعونا لين يجي السباق"
+  },
+  {
+    "id": "9c68b924",
+    "decision": "approve",
+    "reason": "Recap of seventh edition with attendance figure; community event",
+    "category": "event",
+    "region": "bahrain",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Wonder Festival concluded its seventh edition with 120,000 visitors.",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15QnlGLUF6WGVSb2JkV2REMWxEVldiTHNpOGI1ZkhzNU5CVkU2eGFyS0VIU0l2VmdCZkxYNFdVWEJYV1VzMkJ3cmpjX25kc2gxTzN1QVVib0FJSWh5TmdDSko5Zmg5c0FVbWVCVWFUSEFVdw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "وندر فستيفال يختتم نسخته السابعة وجذب 120 ألف زائر. الموسم الجاي لا يفوتكم"
+  },
+  {
+    "id": "c42a4c76",
+    "decision": "reject",
+    "reason": "Title only, no verifiable event or achievement details",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "صُنَّاع التغيير - Alayam.com",
+        "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OLXA5V3BtdldtS09lQnNiQWYyMW0xaEVoZkJvUGxLX3RxMzdtb1hQQ0NDNzVtZV8zNS1xSW93S1pxM0FTM0lKUjRWeHY3anRKSFd1cmxHcEl0Zlg0QlYyQXpNWi15LTBPSG1OWUI0dEQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "393e0021",
+    "decision": "reject",
+    "reason": "Royal-patronage and official-led news, outside positive-only scope",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "تحت رعاية الملك الأمين العام للمؤسسة الملكية للأعمال الإنسانية يشارك في مهرجان «هذه هي البحرين» - أخبار الخليج",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fMF94M3hvSTdKNjJSWjdGb29VcTN5aFBOLUZoc3VOY2lEM0l0OE03NTRwbnQzMVlEWjJTVnN1LWZ3Vkw3d0JOYUx5dHE4c2VzOXYycm9IVU1KOXZldVE?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "3186eec9",
+    "decision": "approve",
+    "reason": "Verifiable Bahraini art exhibition launch",
+    "category": "art",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "الفنانة إيمان الجار تطلق عملها الفني الجديد «طبقات خفية» في معرض جمعية البحرين للفنون التشكيلية",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2UnJtS0VjejBhMy1qdnRqdm5YVnlRWF9lNDQ3X0FmaFVGX3o5SEJzYzdoY0o1TzBQQnFDc09vZS1pcE81aERkSllZT3JuWTFlVHI2SE1jenh0UExuemc?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": "جمعية البحرين للفنون التشكيلية",
+    "angle": "عمل جديد بعنوان «طبقات خفية»... تعال شوف الفن البحريني من قريب"
+  },
+  {
+    "id": "d2e68fa9",
+    "decision": "approve",
+    "reason": "Bahrain-based combat sports award news, positive achievement",
+    "category": "sport",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "BRAVE CF unveiled the nominees for its Knockout of the Year award",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYcTg0TG1vTTZGeWRlTF9WR1l0RXVUNzg2d2pHMGZnb24xUnVza2RraFZXUHVEQ1ZwUHJBclVNd3BuTWc1ZHVpZmRvMHlKNW12RlU0?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "أقوى ضربة في السنة؟ شوف المرشحين وصوّت في رأيك"
+  },
+  {
+    "id": "2fc43315",
+    "decision": "reject",
+    "reason": "Vague opinion headline, no concrete event",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "نربح الكثير من الفعاليات - صحيفة الوطن",
+        "source_url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPdWVUM2p2N2JKMVVyZmxlWHRqWnlzMlRxdjBQSzd4NHNJWS1vTERGMDU2Ykdpa1VuZ2g0TXdPR2dlVHdyWVQ1M1BiWVVDNU92YjVOYmtNcDJtNkdPMUhkZ2gtQkN3T2Roc0g0N29BdlFqYVFGUC1FZnRSdkFpV2tiZ0JPYnJyMDh3NkpHVHdRTUZpcVd3VEpkR1dndEYzOUFWRlp0NWJWWWx3alY3MW0zUndZZnhjVUgzQWl4MWkzMWllZlRKYTEzX1hFeTZFZkQ0amFIWUxyNkN4TjRrdVdyMzRMZXdfcTBybU0xUXA4ZDZERC1PVVQ0SHc0YlZkMzYzczJJb1dySGnSAVRBVV95cUxOWHlGU0dCbFB3WkxCMmpvUHpIN2ZyVXVIX2FGUXlwWHRNYmJTaVZJdXN1U0hEQ3kxU2dmbjFOalRVUzBwcHQ0czVRWGRnMWZ2a3dLMlA?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "26de4d8f",
+    "decision": "reject",
+    "reason": "Out of scope: United States restaurant opening",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "New Chipotle Mexican Grill set to open its doors in South Charleston next week - Charleston Gazette-Mail",
+        "source_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPYjZvVVlYNXR6eV9DcTJVWHRZRGVlczVjMVh1MFo1Vi1VLTJ1UGFBMk1MN1YzRmJETk1KLUJ1NEVIdFFKUlowNTBLbkIwdGR3RVhGbmtDazh2akdqdjRneDdmMkh1dDhtdVIwTnhwSGg5ZUUtOWI0MHQtbnIxVE10ZnBXR1VCWWNZZmZmS21NNGhLLUxPVHJIdnJXMW91eU9TWWZxSGppX0pUOEh2b25Makg2MXozUmljMHl2UERxSzk4N3dqMVJuQWJmVjlXRTM4VWdvdEluOXB3MFR0SGdmTGxQbmMwb1MxbzdSYUNDZmktVWtYLTF1ZXpTS0JadHBYSmU4YW0wV2M5dw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "ffa61234",
+    "decision": "reject",
+    "reason": "Out of scope: Philippines festival",
+    "region": "bahrain",
+    "facts": [
+      {
+        "fact": "Sinulog Festival 2027: Dates, Grand Parade and Where to Stay - Wego Travel Blog",
+        "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Za0VUdlU1VDdlSGRKVHg2UkVjRFhsblBSaVRwTVp0b1loNmFPN2RuZ1VtY0hxMWxRNl94b0FBSWxCdUEyU2RBd1lhcnFrbEdw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "7309506a",
+    "decision": "approve",
+    "reason": "Positive Bahrain motorsport testing news, verifiable result",
+    "category": "sport",
+    "region": "bahrain",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "Antonelli ended Day 2 of the second pre-season test in Bahrain on top, ahead of Piastri and Verstappen",
+        "source_url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQR1VZREh6eFFnVTdiSVNVTHduUThMalE3cHJEWEIyV0xSazhiSzZnM2M4djFJTUpWenR0VXQxbWVvdEFvcUpfaVdvZWcwQktFcFpoaS1BTEdHRnlTUjhZaS1PUnhxS05DczUxdEgyMWp3UVJXZlZNb0lnYjBwd0pDWGdyZUtuM3JOUHZ5dnIzNHhKWE56SnpNLXdrNmhjZDF5OG94MUdpaFVzeGJjZFNXRzBRSnJpOXdHNDlVNDRKa0gxbDk2WjFzVkNCeTgwclp3cGxfakJwMS1pRFBFeXd1SlRlRzNKRDVPcDBMZmNXbjF2clM4bUJUVVhoRnBVRDVwT1ZXRXdpOVd2amFOTXdjZ3JGU2NzcFZ3RXNHMHpNcDAzYmFkc1BoMXB2eWFKVW1UY0E?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "الحلبة تحمي السرعة... شوف من تصدّر أول أيام الاختبار في البحرين"
+  },
+  {
+    "id": "34be2e85",
+    "decision": "approve",
+    "reason": "Positive Saudi heritage festival news with international visitors",
+    "category": "heritage",
+    "region": "gcc",
+    "risk": 0,
+    "facts": [
+      {
+        "fact": "International visitors discovered Saudi heritage at the King Abdulaziz Camel Festival",
+        "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBLY216ZHhFTjVJSUlJb1pIYnFaSkVVcTRWYlNsWGthUGxJODlDNjJMQW9hNjNWVWV6UDA4X1FTQllBXzlBLUdaOWZB?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "زوار من كل مكان يتعرفون على تراث السعودية في مهرجان الإبل... التفاصيل بالبايو"
+  },
+  {
+    "id": "2bd9aa9c",
+    "decision": "reject",
+    "reason": "Commercial promo roundup, no verifiable event",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Special offers of the week: 20 - 26 December 2026 - ILoveQatar.net",
+        "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1EybUJYdzRfS193OHM0aHZlcWdPd1FXZW54OXhoTHRxem05R29aMHY3M1Jjd0dDNVJWajhzalV1d1dudkRLMWE4SnZ3dnU5NUZ2RmNrcnR5UG5rdTZXMzI1NVZzNWdvOUI1ei14ZVpOUmxWYnE1SGx0WHUweHVTTlhyY2U3MV9GTXltbjJuN2daQlVKV0d4RkJidkRJOVp4?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "0b7f5b1f",
+    "decision": "reject",
+    "reason": "Vague travel promo with no verifiable event details",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Abu Dhabi: Your Getaway to Welcome 2027! - safariindia.com",
+        "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sS3hHQ2RRaXZtektvZm9GQWJhQXVQc2dEZThqSUd5RmpNcGc0QWlOYi1kQkRyVlptU01keUdRUUotdFNxRkI1a1FkTS03NWxWTFdrNGlhVFFocllzaUt4b2E0UDhPeE5SandaRHVUbkM?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "a2808304",
+    "decision": "approve",
+    "reason": "Verified attendance achievement for a Qatar event",
+    "category": "event",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Doha Tattoo 2026 attracted over 36,000 visitors",
+        "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdFZXU2tEc0lfdDF6M0hYbVJqSm5xTVJIc09RQ0tYM2RaLXhiNmFBMlFweEhxRDdYWk1IX2FfYVRGbTVmZTZxQUNZakZHY2dJcHJFV093dHAwdDllSkx6dmlCZHdtUUJ5THY0dlVrd3M5MGJBYWQ2NFBaU2VDM0RBMURIa1BBU0xQUXFRaHdFVnBBTHRiY0JuTmE2MmZSb3Qya1BCR2JEWEJ0aVZrMkUwbmNYRWFkSHh4SUFZYjFpekQweXBPS0pwVmk4aUZJODBHOGFwc3hn?oc=5"
+      },
+      {
+        "fact": "The Tattoo added flavour to Qatar National Day celebrations",
+        "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdFZXU2tEc0lfdDF6M0hYbVJqSm5xTVJIc09RQ0tYM2RaLXhiNmFBMlFweEhxRDdYWk1IX2FfYVRGbTVmZTZxQUNZakZHY2dJcHJFV093dHAwdDllSkx6dmlCZHdtUUJ5THY0dlVrd3M5MGJBYWQ2NFBaU2VDM0RBMURIa1BBU0xQUXFRaHdFVnBBTHRiY0JuTmE2MmZSb3Qya1BCR2JEWEJ0aVZrMkUwbmNYRWFkSHh4SUFZYjFpekQweXBPS0pwVmk4aUZJODBHOGFwc3hn?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "36 ألف زائر! دوحة تاتو تضيف نكهة لاحتفالات اليوم الوطني"
+  },
+  {
+    "id": "160527fc",
+    "decision": "reject",
+    "reason": "Outside Bahrain and GCC scope (UK venue)",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "Look inside brand-new mini golf and interactive darts venue in Darlington - The Northern Echo",
+        "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU1lmVGFJMkhqQmJGQnlDSG1Mc0lMRHhJTHBvVHhYRGVwZjNzRlcwODc0NGZ3WXFocy0zelJfeGpzWkZDNmpIZTQ0VEVGOTRBbjhKWHFVQm5aMmNJQV9Pcnh5RDZqd3VMRVUzUTZmOVRxQ3lRT3VmNGtTU1dVWVNUUzAxMGxKbmdiZlQ5QkE0LVp3TWxCM2J3ZkZma2VQdW1VNld0dWZIZEs?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "8264899d",
+    "decision": "approve",
+    "reason": "Positive Saudi sports festival conclusion with winners",
+    "category": "sport",
+    "region": "gcc",
+    "risk": 2,
+    "facts": [
+      {
+        "fact": "Kings' and Princes' Cups Festival concluded with winners honored",
+        "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE43QWlua1RrQXZMc3ZKQWJfbmk3aDFjWFh6TGZ2V2VSUUVZVEc5RFpSLVVSSWppaTNNNEJ4UnVRWjB3LV9Fc0tmLXRB?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "ختام مهرجان كأس الملوك والأمراء وتكريم الفائزين"
+  },
+  {
+    "id": "815e3a03",
+    "decision": "reject",
+    "reason": "Official's statement on cybersecurity; security topic",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "محمد الكويتي: الأمن السيبراني ركيزة أساسية لنجاح الفعاليات - صحيفة الخليج",
+        "source_url": "https://news.google.com/rss/articles/CBMi-gRBVV95cUxPeHlfNGF0aUVRN0ZWZVI4c0RZcGdSVzJIc0w4SkZIeWY0UlNpcDFvRnluSU1xRXpwZHFubmVBa01ydmFham0xNHZBUTQ1T0NKTzhzNUxIeEhlcUZJTW9uSGdJVVV5Z081YmIzX0RVa3A3T2RNT0E1c2RMSVR2TllmUW9teC1VdDVhY0JSbnhhZnJtcDVSUG9PS2o2X0NhQllFaVFabzQ0N1pYNk9JVkd1aC1OVUFTSHBXazY2M3hOMmhwQ2FEN2k2UDhYcDM1SjhFcmtlRldPdXp5d1Y1Qklra1hFc2c5MWE1Ml9TbWdOVmFWcjI5UU4wZFBRS2VBQWVzYTNESngwSUtKakZRSVpZalBKeElUemQzbzRLT203VG9nNXJmRDFUR3o3NEcteWEwZlhHSW5ITDcxS0UxOGFILUJJQjB0cHcySDE0NExyQTdRcTNoNktNeFNINUhVMzNSdmNPUjJOZDRKcXBOa3JjUXQyVFpzbURnVUVWSjRhTzBMMDIzMkVIUjRlVWI2R21Ha25hQ2dJbnQ3ZUQ5R05pcVpMWDdaaEZzV1lqY3E3blBFeFNkbEttUzV2UTMyNDZZU1Rxd185Y01XblhpYzlaM1F6UDVrMlVaa3VRQUg0V0VIQ0hJcmdnalpRdzF3ZU1JbkVpbDJ3TTVXNGVvV3MyeFBGa2dUOE8tNjRqQVNpU1JiMlpWbmpURW9GSWNRcHU4QmhzRjVqc0ZRQW1HRWhveDJsaUhDVlRKZTVRazNWdDJRRERJVWVkTGlXSU5NazB0UFJpWWwxa29ick5nb3FTQWJOdU85VVNlRmVBTlhLMUt2NU1uZkRzcDhB?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "51f4db8f",
+    "decision": "approve",
+    "reason": "Positive smart-city tech story on event crowd management",
+    "category": "tech",
+    "region": "gcc",
+    "risk": 2,
+    "facts": [
+      {
+        "fact": "«طرق دبي» uses AI to forecast movement of 70,000 event visitors",
+        "source_url": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxPWFpCQmVvcVhIMnMxMzljUDd1VzFoZHl6UXhnd0F1QzdaNzE1NFpKcmNINjZ4M01aV3NReU1UYjdEOTBpemJvZVJWZUx3b1Y3NjA3cGVZeWZJQWJibnZjdnk3ZWJPR2kwSEhGNHFVVUtOdkVDdWJFczdBVHNUZDM0ekFFeEh0ZThKaW5UVnE4Yi1uTWJOaDlZU2FZZS1kb09GbU90c3lhcTlQV0ZnYWJMYVNpT0ZzVU1vcmlRVk1jQ0NCbUdJMnpYZV9JeDJrWVFZTUtZZlkwV0N1a1BLVko5ZWlGcEROOUkzcW9Lc2tTTENKSkkzRUVaWEFlVWVuMzR0X0I1cWFWQXZTV1Jxakp5YnZnWEV0eGJzaXpBbFJHVTZ0MlhsaWlkbE1XRVhITUd5WkJxcEpXcjN2aEo0UjhJVEFZRnlDZU5RWVJzRDQ1ZElobXFLaXRvSUZiUE9yMmZJejVBT2gzVllvR2FLNVB6N2lRVnJjblRsZncyYWg5TmZIclhuY3BNYVBJWlVPMUxFcmZDWkU2aXYzcTVJQVZOeUhSbXc0RzFsWTNRVDZqLXgtN3dRckNwakhrcFZ2R2UzdGUxbGxReHZjWkJlaVAtemRfVnlIb0F4Z3c3Vzh1U3NONFBvRUxKckNWa2tEMl9vWjl6ZWg4OG1OcnM1QVJhVjZlbWRNcHpaUDZpRmZTRGZJZGxxTEhnV3FiVE5uVS1CT1kxZlE1Y1o4Zw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "ذكاء اصطناعي يحسب حركة 70 ألف زائر... دبي تفكر قبلك"
+  },
+  {
+    "id": "25fc462e",
+    "decision": "reject",
+    "reason": "Event security coordination; security topic, vague PR",
+    "region": "gcc",
+    "facts": [
+      {
+        "fact": "«تأمين الفعاليات» في دبي توحّد جهود ممثلي الاتصال وقنوات التواصل الاجتماعي - الإمارات اليوم",
+        "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR1lmYU1fLXhaS1A2d3FtQmRUeDhEOXhneURVNURWZkNka2c4LWtCU09HVnpodVFkSWZ4OWxtY3Y3Z2tJZlZHb3dqLUc5NXlNTk9yOGtmM1NFd2NKdFpwZVM1U3h5VjVwOW9hbDZXSEZoc0VFRGVNTnB6d1BybWI2RXhR?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "2bf18caa",
+    "decision": "approve",
+    "reason": "Positive New Year's Eve events in Dubai",
+    "category": "event",
+    "region": "gcc",
+    "risk": 1,
+    "facts": [
+      {
+        "fact": "Dubai New Year's events include fireworks and concerts (فعاليات رأس السنة تشمل الألعاب النارية والحفلات)",
+        "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXJEWnVMdkNrMzdkQXF5a3FjQmpZLVF6d0J5UEw2X3QxUEtqeXlNYWU3anRMYlJiOVNqc0p1TXpYTHZYYWRwaTJBNGZvSmFRMlVjOTZsczNGUVA2LXVmSTA2LXlPWGI0VzJNT29NOTRGWlJMMHBVUWcxTXpZeS1HQ1VVeG0zUVFKZHBkNDRFcjVwOENYaHpmeWdEbE1aaXY1cU5hRGp5RU9SVGNEZW5xbw?oc=5"
+      }
+    ],
+    "event_date": null,
+    "venue": null,
+    "angle": "عد تنازلي لـ2027؟ دبي جاهزة بالألعاب النارية والحفلات"
+  }
+]
