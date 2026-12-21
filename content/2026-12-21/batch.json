@@ -1,0 +1,410 @@
+{
+  "date": "2026-12-21",
+  "posts": [
+    {
+      "post_id": "D54-01",
+      "format": "story",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "10:00",
+      "topic_key": "ajwa-ice-rink-bahrain",
+      "title_internal": "Ajwa Al Harbour Ice Rink story",
+      "hook": "حلبة تزلج على الجليد في البحرين ⛸️",
+      "script": [],
+      "slides": [],
+      "frames": [
+        {
+          "n": 1,
+          "text": "حلبة تزلج على الجليد في البحرين؟ ⛸️",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "empty indoor ice rink surface with soft reflections and a pair of ice skates resting on the edge, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, pearl white and deep sea blue with sunset coral accents, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "Ajwa Al Harbour Ice Rink\nوجهة جديدة تستاهل التجربة",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "close-up of ice skate blades gliding on smooth ice, silhouette from behind, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, pearl white and deep sea blue, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "مين يجرب أول مع ربعه؟\nالتفاصيل في الرابط بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "استطلاع: تجربها مع ربعك ولا مع العائلة؟",
+          "visual_prompt": "two pairs of hands lacing up ice skates, blurred rink in background, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, pearl white and sunset coral, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "حلبة تزلج على الجليد في البحرين ⛸️\nAjwa Al Harbour Ice Rink\nمين يجرب أول؟\nالتفاصيل في الرابط بالبايو\n#وين_اليوم #البحرين #وجهات_سياحية #إيجابية_البحرين",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#وجهات_سياحية",
+        "#إيجابية_البحرين"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "empty indoor ice rink surface with soft reflections, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, pearl white and deep sea blue, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "ice rink empty",
+        "ice skates close up",
+        "ice skating blades"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc1Z0eld4OTNtc0xRUHp4WjhORzA0SnByY1Y4WTh1TEJGT1c1Q2twbnBEVG5yaXlyNzBXSFZFRmtGMmxDSFcwcHBqVXBqWjlTVWM1M2NnazRpU1VLZE9mNm1LVDdIdmk1U3RaaDQ2SDlwREFPWEQ4LUJackR6OUE4MXhNU3hqbVFjU1BUWGVjakI?oc=5"
+      ]
+    },
+    {
+      "post_id": "D54-02",
+      "format": "story",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "12:00",
+      "topic_key": "qatar-camel-racing-festival-begins",
+      "title_internal": "Qatar camel racing festival begins",
+      "hook": "انطلق سباق الهجن في قطر 🐪",
+      "script": [],
+      "slides": [],
+      "frames": [
+        {
+          "n": 1,
+          "text": "انطلق سباق الهجن في قطر 🐪",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "racing camels running on a desert track, Qatar, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "مهرجان سباق الهجن الكبير\nتراث أصيل يجمع الناس",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "row of camels silhouetted against a sunset desert horizon, Qatar, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold and sunset coral, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "تحب سباق الهجن؟ قولنا رايك\nالتفاصيل في الرابط بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "استطلاع: تتابع سباق الهجن؟ إي / لا",
+          "visual_prompt": "dust trail behind running camels on a desert racing track, Qatar, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "انطلق سباق الهجن في قطر 🐪\nتراث أصيل يجمع الناس\nالتفاصيل في الرابط بالبايو\n#وين_اليوم #البحرين #الخليج #قطر",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#الخليج",
+        "#قطر"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "racing camels running on a desert track, Qatar, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "camel racing Qatar",
+        "camels desert sunset",
+        "camel race track"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaENSZzZtMXdIZHBjVUx0aHAyYWxFQmNUZ2locjdjSVhWOGVzeTJJTmV1d09VX015VjZ2N1c5S0RjLVk1R2xtdjRJdkpXYlIwd1VhSHFoMk5aZGxYcDZ1OGNINFlIeW1OS0kyMHkyOFFJRmJJVTRjbjRrZUFNWjI1eE85Ri1QZ3R1LVE?oc=5"
+      ]
+    },
+    {
+      "post_id": "D54-04",
+      "format": "carousel",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "16:00",
+      "topic_key": "museum-of-the-future-three-exhibitions",
+      "title_internal": "Museum of the Future gets three exhibitions",
+      "hook": "متحف المستقبل في دبي يتجدد",
+      "script": [],
+      "slides": [
+        {
+          "n": 1,
+          "headline": "متحف المستقبل في دبي يتجدد",
+          "body": "شنو الجديد؟ اسحب 👈",
+          "visual_prompt": "futuristic oval-shaped museum building exterior, Dubai, golden hour, cinematic, photorealistic, 35mm, warm golden light, pearl white and deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 2,
+          "headline": "3 معارض جديدة",
+          "body": "متحف المستقبل في دبي – الإمارات يستعد لثلاثة معارض جديدة.",
+          "visual_prompt": "modern museum gallery interior with soft glowing light and empty space, Dubai, cinematic, photorealistic, 35mm, warm golden light, pearl white and sand gold, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 3,
+          "headline": "الأكبر منذ 2022",
+          "body": "هذا أكبر تجديد في المتحف منذ 2022.",
+          "visual_prompt": "sleek futuristic architecture detail with curved lines, Dubai, late afternoon, cinematic, photorealistic, 35mm, warm golden light, pearl white and deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 4,
+          "headline": "وين التفاصيل؟",
+          "body": "أسماء المعارض ومواعيدها في الرابط بالبايو.",
+          "visual_prompt": "Dubai skyline at golden hour with modern towers and calm sky, cinematic, photorealistic, 35mm, warm golden light, sunset coral and deep sea blue, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 5,
+          "headline": "حط دبي على قائمتك",
+          "body": "المتحف الجديد يستاهل مكان في خطة الويكند الجاي.",
+          "visual_prompt": "silhouette of a visitor from behind walking toward a glowing museum entrance, Dubai, dusk, cinematic, photorealistic, 35mm, warm golden light, pearl white and sunset coral, no people faces, no text, no logos --ar 4:5"
+        },
+        {
+          "n": 6,
+          "headline": "احفظ وشارك",
+          "body": "احفظ المنشور وشاركه مع ربعك اللي يحب دبي.",
+          "visual_prompt": "Dubai waterfront at sunset with soft reflections, cinematic, photorealistic, 35mm, warm golden light, sunset coral and sand gold, no people faces, no text, no logos --ar 4:5"
+        }
+      ],
+      "frames": [],
+      "caption_instagram": "متحف المستقبل في دبي يتجدد 🏙️\nثلاثة معارض جديدة في الطريق.\nوهذا أكبر تجديد منذ 2022.\nالتفاصيل في الرابط بالبايو.\nاحفظ المنشور وشاركه مع ربعك.\n#وين_اليوم #البحرين #الخليج #الامارات #وجهات_سياحية",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#الخليج",
+        "#الامارات",
+        "#وجهات_سياحية"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "futuristic oval-shaped museum building exterior, Dubai, golden hour, cinematic, photorealistic, 35mm, warm golden light, pearl white and deep sea blue, no people faces, no text, no logos --ar 4:5"
+      ],
+      "broll_search": [
+        "Dubai museum architecture",
+        "Dubai skyline golden hour",
+        "modern museum interior"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZXBjM2FNbm9ENDFxNWYwengwVG04NXZKYUs3Vkl6RXF3aGhiZzc2VVNVRG9fRnNfdjB1RFg4eHdOeEpxQUJvcWdhaUxoalRvdDhsazNZYkZJMER6X3dYcTg3OGI3X3dLSFdCMExNUnBxZERUSUZQS21MUVVFTzRmNlpoRER2aGhMRHMzdHhIRFozOFBQcUdoYnFyN0w2b2d6a2U1bFZzbDBOM013N2UyOFZEZzZaOE1pQ0kzeDNma2NaSDM1aWduWDFn0gHcAUFVX3lxTE9TaWk2OHNmODhWMG1NRDRVZGlLQ091blctZWRMQ3QxWkVFZGtEQmEtRG55eHR1QWRhTlctaXJpTl8tTk1KX2JfQ3dqRjMtWlJvMzhOM0NxYmhoU2JSckVMQmVUa1NZNTlVbUkzb014TVRLQXJCM1E2UmZob2JNRG1vajFkb0o3RVRpZmZUREhEQlRzdDljdTktLVhvdWJ2b3MyeUV3U1pYNlVSMUUtZmdQRmxzbi0tZFRYYTRBTW92Qm5Cd2xwREZfQl84aE9LSWdnUlIwVW1Wb0MxRHY?oc=5"
+      ]
+    },
+    {
+      "post_id": "D54-05",
+      "format": "story",
+      "region": "bahrain",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "18:00",
+      "topic_key": "faisal-almalki-nine-ball-bronze",
+      "title_internal": "Faisal Al Malki Arab billiards bronze",
+      "hook": "برونزية تستاهل التصفيق 🎱",
+      "script": [],
+      "slides": [],
+      "frames": [
+        {
+          "n": 1,
+          "text": "برونزية تستاهل التصفيق 🎱",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "billiard table with scattered balls under a warm overhead lamp, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "فيصل المالكي يحقق برونزية التسع كرات في البطولات العربية للبلياردو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "close-up of a cue tip aiming at a nine-ball rack, hands only, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, palm green felt and sand gold, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "مبروك فيصل! 👏\nمين لاعب البلياردو المفضل عندك؟",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "سؤال مفتوح: شاركنا لاعبك المفضل",
+          "visual_prompt": "bronze medal resting on a billiard table edge with blurred balls behind, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "فيصل المالكي يحقق برونزية التسع كرات في البطولات العربية للبلياردو 🎱\nمبروك، إنجاز يستاهل التصفيق 👏\n#وين_اليوم #البحرين #إيجابية_البحرين",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#إيجابية_البحرين"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "billiard table with scattered balls under a warm overhead lamp, Bahrain, evening, cinematic, photorealistic, 35mm, warm golden light, deep sea blue and sand gold, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "billiards nine ball",
+        "pool table close up",
+        "bronze medal"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRzlVZnVlX0cwNExaUzZHeUVZUzdVbzRTZDZfMUJKblpFd2ljQmNwR3BtaXBEZlVHOFZpT0RWbFd3S2FxTklleU80QXdKclJET1Z1ZVVPMWl5bDh1dG5SSERaUldjMXFvRy1qZzQ2Y3ZxQVpqVHlydTU1UkJUR1V2RlphRVk1THFDZU9zZHhOQU9KX1pKY0lWNFQ3M1NVckRSMG9Fc0wyUTY5UDJGQXRSWFE4R3FKd0lzeTRZ?oc=5"
+      ]
+    },
+    {
+      "post_id": "D54-06",
+      "format": "reel",
+      "region": "bahrain",
+      "post_type": "local",
+      "platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "time_local": "20:30",
+      "topic_key": "bfa-national-day-youth-festival",
+      "title_internal": "Bahrain FA youth football festival",
+      "hook": "مهرجان كرة للواعدين ⚽",
+      "script": [
+        {
+          "t": "0-4s",
+          "on_screen": "مهرجان كرة للواعدين ⚽",
+          "vo": "في البحرين، الواعدين في الكرة لهم مهرجانهم الخاص!",
+          "visual": "football rolling slowly across green grass at golden hour, low angle, Bahrain"
+        },
+        {
+          "t": "4-10s",
+          "on_screen": "ينظمه الاتحاد البحريني لكرة القدم",
+          "vo": "الاتحاد البحريني لكرة القدم ينظم هذا المهرجان.",
+          "visual": "football pitch with goal nets and floodlights at dusk, empty stadium feel, warm light"
+        },
+        {
+          "t": "10-17s",
+          "on_screen": "«مهرجان العيد الوطني للواعدين»",
+          "vo": "الاسم: «مهرجان العيد الوطني للواعدين».",
+          "visual": "close-up of feet in football boots from behind kicking a ball, silhouettes, golden hour, no faces"
+        },
+        {
+          "t": "17-24s",
+          "on_screen": "مواهب الكرة تستاهل منصة 🌟",
+          "vo": "مواهب الكرة الواعدة تستاهل منصة تبرز فيها.",
+          "visual": "blurred crowd silhouettes in stands waving flags out of focus, warm light, Bahrain"
+        },
+        {
+          "t": "24-30s",
+          "on_screen": "التفاصيل في الرابط بالبايو | احفظ وشارك",
+          "vo": "التفاصيل في الرابط بالبايو. احفظ وشارك مع ربعك الرياضيين!",
+          "visual": "football resting on grass with sunset sky over the Bahrain skyline in the background"
+        }
+      ],
+      "slides": [],
+      "frames": [],
+      "caption_instagram": "مهرجان كرة للواعدين ⚽\nالاتحاد البحريني لكرة القدم ينظم «مهرجان العيد الوطني للواعدين».\nمواهب الكرة تستاهل منصة تبرز فيها.\nالتفاصيل في الرابط بالبايو.\nاحفظ وشارك مع ربعك 👇\n#وين_اليوم #البحرين #فعاليات_البحرين #إيجابية_البحرين",
+      "caption_tiktok": "الاتحاد البحريني لكرة القدم ينظم «مهرجان العيد الوطني للواعدين» ⚽ التفاصيل في الرابط بالبايو #وين_اليوم #البحرين #فعاليات_البحرين",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#فعاليات_البحرين",
+        "#إيجابية_البحرين"
+      ],
+      "audio_suggestion": "upbeat khaleeji percussion remix, light and youthful energy",
+      "visual_prompts": [
+        "football rolling across green grass, Bahrain, golden hour, cinematic, photorealistic, 35mm, warm golden light, palm green and sand gold, no people faces, no text, no logos --ar 9:16",
+        "football pitch with floodlights at dusk, Bahrain, cinematic, photorealistic, 35mm, warm golden light, palm green and deep sea blue, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "youth football training",
+        "football ball on grass sunset",
+        "football pitch floodlights"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tYmhHR0hMYmpFOVZ5S0M4WjFDU3dIU3lZRkt1VFpvWlM0TkVQUFNIMy1YWEpYeDlvODNOZnhzaTBZM3dFUUNVM19IRDBSOGFRR3JtQmNnemlsNFRRQS1Cd2F3OVctcWk1clZqX0FNcw?oc=5"
+      ]
+    },
+    {
+      "post_id": "D54-07",
+      "format": "story",
+      "region": "gcc",
+      "post_type": "international",
+      "platforms": [
+        "instagram"
+      ],
+      "time_local": "21:30",
+      "topic_key": "saudi-camel-festival-heritage-visitors",
+      "title_internal": "Saudi Camel Festival draws visitors",
+      "hook": "مهرجان الإبل في السعودية يجمع العالم",
+      "script": [],
+      "slides": [],
+      "frames": [
+        {
+          "n": 1,
+          "text": "مهرجان الإبل في السعودية يجمع العالم 🐪",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "line of camels walking across golden desert dunes, Saudi Arabia, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold and sunset coral, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 2,
+          "text": "زوار من حول العالم\nيحتفون بتراث الجزيرة العربية",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "",
+          "visual_prompt": "camel silhouette against a desert sunset sky, Saudi Arabia, cinematic, photorealistic, 35mm, warm golden light, sand gold and deep sea blue, no people faces, no text, no logos --ar 9:16"
+        },
+        {
+          "n": 3,
+          "text": "زرت مهرجان الإبل قبل؟\nالتفاصيل في الرابط بالبايو",
+          "sticker": {
+            "type": "none"
+          },
+          "phone_sticker_idea": "استطلاع: زرت مهرجان الإبل؟ إي / لا",
+          "visual_prompt": "traditional desert tent and camels resting at dusk, Saudi Arabia, cinematic, photorealistic, 35mm, warm golden light, sand gold and sunset coral, no people faces, no text, no logos --ar 9:16"
+        }
+      ],
+      "caption_instagram": "مهرجان الإبل في السعودية يجمع الزوار من حول العالم 🐪\nيحتفون بتراث الجزيرة العربية.\nالتفاصيل في الرابط بالبايو.\n#وين_اليوم #البحرين #الخليج #السعودية",
+      "caption_tiktok": "",
+      "hashtags": [
+        "#وين_اليوم",
+        "#البحرين",
+        "#الخليج",
+        "#السعودية"
+      ],
+      "audio_suggestion": "",
+      "visual_prompts": [
+        "line of camels walking across golden desert dunes, Saudi Arabia, golden hour, cinematic, photorealistic, 35mm, warm golden light, sand gold and sunset coral, no people faces, no text, no logos --ar 9:16"
+      ],
+      "broll_search": [
+        "camels desert Saudi Arabia",
+        "camel festival",
+        "desert sunset camels"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWkpDOFNRQWhFYlA5cWRPWkJLd1lkazE2bEpOMWNGa3JxQUFGRW5ZZ1lRYnN6UzlfUEZWSWQ3bnFFNVMtZ253X2IxaG8tY1BFMzVQQ2t6LVNOeWFxdzFtS2VmZTdVYkU1SWw0SnVTNWJ2ZWxEM3l0RFBYMVpDUkZzUG5vMXRGQ0pYQTFWcXhScGpQZTNiemxKdU9IdXFjMVNpZ013NkpSVHpaQQ?oc=5"
+      ]
+    }
+  ],
+  "day_theme": "innovation, startups, youth success (applies to the Bahrain posts)",
+  "held_topics": [
+    {
+      "topic": "Dubai’s Global Village Called Off 600-Drone Show On Dec. 20; Here’s What Happened - Curly Tales",
+      "reason": "Drone show cancelled; no confirmation it is back on"
+    }
+  ]
+}
